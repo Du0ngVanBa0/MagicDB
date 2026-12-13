@@ -1,0 +1,142 @@
+@import "tailwindcss";
+
+:root,
+[data-theme="night"] {
+  --canvas: hsl(240 13% 10%);
+  --surface: hsl(230 15% 13%);
+  --surface-elevated: hsl(232 15% 17%);
+  --surface-hover: hsl(232 15% 20%);
+  --border: hsl(234 13% 22%);
+  --border-hover: hsl(232 14% 31%);
+
+  --text-primary: hsl(206 30% 92%);
+  --text-secondary: hsl(216 16% 66%);
+  --text-muted: hsl(218 13% 50%);
+  --text-inverse: hsl(240 13% 10%);
+
+  --accent: hsl(285 59% 72%);
+  --accent-hover: hsl(285 65% 78%);
+  --accent-soft: hsl(285 59% 72% / 0.14);
+
+  /* Game Star Rarity Tokens */
+  --rarity-1: hsl(215 16% 62%);
+  --rarity-2: hsl(152 58% 58%);
+  --rarity-3: hsl(213 94% 68%);
+  --rarity-4: hsl(270 65% 76%);
+  --rarity-5: hsl(45 96% 64%);
+  --rarity-6: hsl(0 84% 66%);
+  --rarity-7: hsl(328 86% 68%);
+  --rarity-8: hsl(186 92% 62%);
+
+  /* Difficulty Mode Tokens */
+  --mode-normal: hsl(152 62% 54%);
+  --mode-normal-soft: hsl(152 62% 54% / 0.14);
+  --mode-hard: hsl(28 94% 62%);
+  --mode-hard-soft: hsl(28 94% 62% / 0.15);
+  --mode-sss: hsl(285 68% 72%);
+  --mode-sss-soft: hsl(285 68% 72% / 0.16);
+}
+
+[data-theme="light"] {
+  --canvas: hsl(34 28% 93%);
+  --surface: hsl(0 0% 100%);
+  --surface-elevated: hsl(34 24% 96%);
+  --surface-hover: hsl(34 22% 89%);
+  --border: hsl(32 18% 82%);
+  --border-hover: hsl(32 20% 70%);
+
+  --text-primary: hsl(236 22% 16%);
+  --text-secondary: hsl(232 12% 40%);
+  --text-muted: hsl(230 10% 54%);
+  --text-inverse: hsl(0 0% 100%);
+
+  --accent: hsl(280 54% 48%);
+  --accent-hover: hsl(280 58% 42%);
+  --accent-soft: hsl(280 54% 48% / 0.11);
+
+  --rarity-1: hsl(215 14% 46%);
+  --rarity-2: hsl(152 58% 36%);
+  --rarity-3: hsl(215 80% 46%);
+  --rarity-4: hsl(268 58% 50%);
+  --rarity-5: hsl(36 88% 42%);
+  --rarity-6: hsl(0 74% 48%);
+  --rarity-7: hsl(328 76% 48%);
+  --rarity-8: hsl(192 84% 38%);
+
+  --mode-normal: hsl(152 64% 34%);
+  --mode-normal-soft: hsl(152 64% 34% / 0.12);
+  --mode-hard: hsl(24 88% 44%);
+  --mode-hard-soft: hsl(24 88% 44% / 0.13);
+  --mode-sss: hsl(280 58% 48%);
+  --mode-sss-soft: hsl(280 58% 48% / 0.12);
+}
+
+@theme inline {
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-elevated: var(--surface-elevated);
+  --color-surface-hover: var(--surface-hover);
+  --color-border: var(--border);
+  --color-border-hover: var(--border-hover);
+
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-text-inverse: var(--text-inverse);
+
+  --color-accent: var(--accent);
+  --color-accent-hover: var(--accent-hover);
+  --color-accent-soft: var(--accent-soft);
+
+  --color-rarity-1: var(--rarity-1);
+  --color-rarity-2: var(--rarity-2);
+  --color-rarity-3: var(--rarity-3);
+  --color-rarity-4: var(--rarity-4);
+  --color-rarity-5: var(--rarity-5);
+  --color-rarity-6: var(--rarity-6);
+  --color-rarity-7: var(--rarity-7);
+  --color-rarity-8: var(--rarity-8);
+
+  --color-mode-normal: var(--mode-normal);
+  --color-mode-normal-soft: var(--mode-normal-soft);
+  --color-mode-hard: var(--mode-hard);
+  --color-mode-hard-soft: var(--mode-hard-soft);
+  --color-mode-sss: var(--mode-sss);
+  --color-mode-sss-soft: var(--mode-sss-soft);
+
+  --font-sans: "Be Vietnam Pro", "Inter", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "Be Vietnam Pro", "Inter", system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    scrollbar-gutter: stable;
+  }
+
+  html,
+  body {
+    font-family: var(--font-sans);
+    font-variant-numeric: tabular-nums;
+    background-color: var(--canvas);
+    color: var(--text-primary);
+    overflow-x: clip;
+  }
+
+  * {
+    border-color: var(--border);
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--canvas);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--border-hover);
+    border-radius: 9999px;
+  }
+}
