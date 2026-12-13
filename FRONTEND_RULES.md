@@ -26,6 +26,7 @@
    - Modals, drawers, and mobile bottom sheets MUST use a fixed viewport height (`h-[85dvh] md:h-dvh`) rather than auto-shrinking `max-h-*` when inner accordions expand or collapse.
    - Always apply `scrollbar-gutter: stable` on `html` and scrollable containers, lock `min-w-*` on stateful buttons/dropdowns (`Copy` / `Copied!`, sort select, locale pill), and avoid hover vertical transforms (`translate-y-*`) on dense grids.
 6. **No Raw Native `<select>` for Themed Controls:** Always use the shared `<SelectDropdown>` primitive in `src/components/ui/SelectDropdown.tsx` instead of native `<select>` to guarantee identical vertical alignment, typography, and dark/light theming across all browsers and OSes.
+7. **Strict Modal Focus & Scroll Lock:** Every detail modal/drawer MUST lock background page scrolling (`html`/`body` overflow hidden + `touch-none` backdrop + `overscroll-contain` on inner scroll areas) and close ONLY via its explicit Close button (no accidental backdrop-click dismissal).
 
 ## 3. Component Quality & Anti-Spaghetti Rules
 1. **Max Component Length:** Keep every React component file under **220 lines**. Extract cohesive subcomponents before a file grows monolithic.

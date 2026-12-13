@@ -31,12 +31,15 @@ export function StageDrawerModal({
 
   useEffect(() => {
     if (!item) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') onClose();
+    const prevHtmlOverflow = document.documentElement.style.overflow;
+    const prevBodyOverflow = document.body.style.overflow;
+    document.documentElement.style.overflow = 'hidden';
+    document.body.style.overflow = 'hidden';
+    return () => {
+      document.documentElement.style.overflow = prevHtmlOverflow;
+      document.body.style.overflow = prevBodyOverflow;
     };
-    window.addEventListener('keydown', onKey);
-    return () => window.removeEventListener('keydown', onKey);
-  }, [item, onClose]);
+  }, [item]);
 
   if (!item) return null;
 
@@ -53,10 +56,10 @@ export function StageDrawerModal({
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end justify-end md:items-stretch">
+    <div className="fixed inset-0 z-50 flex items-end justify-end overflow-hidden md:items-stretch">
       <div
-        onClick={onClose}
-        className="fixed inset-0 bg-canvas/75 backdrop-blur-xs"
+        aria-hidden="true"
+        className="fixed inset-0 touch-none bg-canvas/75 backdrop-blur-xs"
       />
 
       <div
@@ -127,7 +130,7 @@ export function StageDrawerModal({
         </div>
 
         {/* Stages List */}
-        <div className="flex-1 space-y-2 overflow-y-auto p-3 [scrollbar-gutter:stable] sm:p-4">
+        <div className="flex-1 space-y-2 overflow-y-auto overscroll-contain p-3 [scrollbar-gutter:stable] sm:p-4">
           {stages.map((st) => {
             const expanded = expandedQid === st.qid;
             const farmDrops = st.allDrops.filter((d) => !d.bonus);
