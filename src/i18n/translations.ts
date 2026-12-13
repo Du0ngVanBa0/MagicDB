@@ -72,6 +72,13 @@ export interface TranslationDict {
   themeToLight: string;
   themeToNight: string;
   openMenu: string;
+  pagePrev: string;
+  pageNext: string;
+  pageFirst: string;
+  pageLast: string;
+  pageOf: string;
+  perPage: string;
+  showingRange: string;
 }
 
 export const TRANSLATIONS: Record<Locale, TranslationDict> = {
@@ -147,6 +154,13 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     themeToLight: 'Switch to Light theme',
     themeToNight: 'Switch to Night theme',
     openMenu: 'Open navigation menu',
+    pagePrev: 'Previous page',
+    pageNext: 'Next page',
+    pageFirst: 'First page',
+    pageLast: 'Last page',
+    pageOf: 'of',
+    perPage: '/ page',
+    showingRange: 'Showing',
   },
   vi: {
     brandTitle: 'MagicDB',
@@ -220,5 +234,12 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     themeToLight: 'Chuyển giao diện Sáng',
     themeToNight: 'Chuyển giao diện Tối',
     openMenu: 'Mở thanh điều hướng',
+    pagePrev: 'Trang trước',
+    pageNext: 'Trang sau',
+    pageFirst: 'Trang đầu',
+    pageLast: 'Trang cuối',
+    pageOf: '/',
+    perPage: '/ trang',
+    showingRange: 'Hiển thị',
   },
 };

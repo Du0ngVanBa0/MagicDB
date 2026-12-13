@@ -11,6 +11,8 @@ interface SelectDropdownProps<T extends string> {
   options: DropdownOption<T>[];
   onChange: (next: T) => void;
   icon?: ReactNode;
+  direction?: 'down' | 'up';
+  compact?: boolean;
 }
 
 export function SelectDropdown<T extends string>({
@@ -18,6 +20,8 @@ export function SelectDropdown<T extends string>({
   options,
   onChange,
   icon,
+  direction = 'down',
+  compact = false,
 }: SelectDropdownProps<T>) {
   const [open, setOpen] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
@@ -49,9 +53,9 @@ export function SelectDropdown<T extends string>({
         onClick={() => setOpen((v) => !v)}
         aria-haspopup="listbox"
         aria-expanded={open}
-        className={`inline-flex h-9 min-w-[164px] cursor-pointer items-center justify-between gap-2 rounded-lg border bg-canvas px-3 text-xs font-semibold text-text-primary transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-accent ${
-          open ? 'border-accent' : 'border-border hover:border-border-hover'
-        }`}
+        className={`inline-flex h-9 cursor-pointer items-center justify-between gap-2 rounded-lg border bg-canvas px-3 text-xs font-semibold text-text-primary transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-accent ${
+          compact ? 'min-w-[104px]' : 'min-w-[164px]'
+        } ${open ? 'border-accent' : 'border-border hover:border-border-hover'}`}
       >
         <span className="inline-flex items-center gap-2 truncate">
           {icon && <span className="shrink-0 text-text-muted">{icon}</span>}
@@ -67,7 +71,9 @@ export function SelectDropdown<T extends string>({
       {open && (
         <div
           role="listbox"
-          className="absolute right-0 z-30 mt-1.5 min-w-44 overflow-hidden rounded-xl border border-border bg-surface p-1 shadow-xl"
+          className={`absolute right-0 z-30 overflow-hidden rounded-xl border border-border bg-surface p-1 shadow-xl ${
+            compact ? 'min-w-28' : 'min-w-44'
+          } ${direction === 'up' ? 'bottom-full mb-1.5' : 'mt-1.5'}`}
         >
           {options.map((opt) => {
             const active = opt.value === value;

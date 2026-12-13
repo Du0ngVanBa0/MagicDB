@@ -1,8 +1,9 @@
 import { Database, Loader2 } from 'lucide-react';
-import { useCallback, useDeferredValue, useEffect, useMemo, useState } from 'react';
+import { useCallback, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { FilterToolbar } from '../components/drops/FilterToolbar';
 import { ItemGrid } from '../components/drops/ItemGrid';
 import { StageDrawerModal } from '../components/drops/StageDrawerModal';
+import { Pagination } from '../components/ui/Pagination';
 import { SearchInput } from '../components/ui/SearchInput';
 import { SectionCard } from '../components/ui/SectionCard';
 import { loadDropEngine, type WasmDropService } from '../engine/wasmBridge';
@@ -32,7 +33,11 @@ export function DropLookupPage({ kind, onKindChange }: DropLookupPageProps) {
   const [sortMode, setSortMode] = useState<SortMode>('star_desc');
   const [includeBonus, setIncludeBonus] = useState(false);
   const [viewMode, setViewMode] = useState<ViewMode>('grid');
+  const [page, setPage] = useState(1);
+  const [pageSize, setPageSize] = useState(24);
   const [selectedItem, setSelectedItem] = useState<ItemQueryResult | null>(null);
+
+  const sectionTopRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     let alive = true;
@@ -55,16 +60,34 @@ export function DropLookupPage({ kind, onKindChange }: DropLookupPageProps) {
     return engine.queryItems(deferredQuery, kind, star, diff, includeBonus, sortMode);
   }, [engine, deferredQuery, kind, star, diff, includeBonus, sortMode]);
 
+  const totalPages = Math.max(1, Math.ceil(queryRes.items.length / pageSize));
+  const safePage = Math.min(page, totalPages);
+
+  useEffect(() => {
+    setPage(1);
+  }, [deferredQuery, kind, star, diff, includeBonus, sortMode, pageSize]);
+
+  const pagedItems = useMemo(() => {
+    const start = (safePage - 1) * pageSize;
+    return queryRes.items.slice(start, start + pageSize);
+  }, [queryRes.items, safePage, pageSize]);
+
   const selectedStages = useMemo(() => {
     if (!engine || !selectedItem) return [];
     return engine.getItemStages(selectedItem.key, diff, includeBonus);
   }, [engine, selectedItem, diff, includeBonus]);
+
+  const handlePageChange = useCallback((next: number) => {
+    setPage(next);
+    sectionTopRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, []);
 
   const handleResetFilters = useCallback(() => {
     setQuery('');
     setStar(0);
     setDiff(0);
     setIncludeBonus(false);
+    setPage(1);
     onKindChange(7);
   }, [onKindChange]);
 
@@ -109,35 +132,46 @@ export function DropLookupPage({ kind, onKindChange }: DropLookupPageProps) {
 
       <SearchInput value={query} onChange={setQuery} />
 
-      <SectionCard
-        title={`${t('resultsSectionTab')} (${queryRes.items.length})`}
-        icon={<Database className="h-4 w-4" />}
-      >
-        <div className="space-y-4">
-          <FilterToolbar
-            kind={kind}
-            onKindChange={onKindChange}
-            diff={diff}
-            onDiffChange={setDiff}
-            star={star}
-            onStarChange={setStar}
-            sortMode={sortMode}
-            onSortChange={setSortMode}
-            includeBonus={includeBonus}
-            onIncludeBonusChange={setIncludeBonus}
-            viewMode={viewMode}
-            onViewModeChange={setViewMode}
-          />
+      <div ref={sectionTopRef} className="scroll-mt-20">
+        <SectionCard
+          title={`${t('resultsSectionTab')} (${queryRes.items.length})`}
+          icon={<Database className="h-4 w-4" />}
+        >
+          <div className="space-y-4">
+            <FilterToolbar
+              kind={kind}
+              onKindChange={onKindChange}
+              diff={diff}
+              onDiffChange={setDiff}
+              star={star}
+              onStarChange={setStar}
+              sortMode={sortMode}
+              onSortChange={setSortMode}
+              includeBonus={includeBonus}
+              onIncludeBonusChange={setIncludeBonus}
+              viewMode={viewMode}
+              onViewModeChange={setViewMode}
+            />
 
-          <ItemGrid
-            items={queryRes.items}
-            viewMode={viewMode}
-            selectedKey={selectedItem?.key ?? null}
-            onSelect={setSelectedItem}
-            onResetFilters={handleResetFilters}
-          />
-        </div>
-      </SectionCard>
+            <ItemGrid
+              items={pagedItems}
+              viewMode={viewMode}
+              selectedKey={selectedItem?.key ?? null}
+              onSelect={setSelectedItem}
+              onResetFilters={handleResetFilters}
+            />
+
+            <Pagination
+              page={safePage}
+              totalPages={totalPages}
+              totalItems={queryRes.items.length}
+              pageSize={pageSize}
+              onPageChange={handlePageChange}
+              onPageSizeChange={setPageSize}
+            />
+          </div>
+        </SectionCard>
+      </div>
 
       <StageDrawerModal
         item={selectedItem}
