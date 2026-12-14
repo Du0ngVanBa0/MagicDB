@@ -5,12 +5,13 @@ import {
   ExternalLink,
   Globe,
   Trophy,
+  Users,
   X,
 } from 'lucide-react';
 import { useI18n } from '../../i18n/useI18n';
 import { DiscordIcon, FacebookIcon } from '../ui/BrandIcons';
 
-export type AppRoute = 'drops' | 'rankings' | 'calculator';
+export type AppRoute = 'drops' | 'heroes' | 'rankings' | 'calculator';
 
 interface SidebarProps {
   activeRoute: AppRoute;
@@ -21,12 +22,13 @@ interface SidebarProps {
 
 interface MainNavItem {
   route: AppRoute;
-  labelKey: 'navDropDb' | 'navRankings' | 'navCalculator';
+  labelKey: 'navDropDb' | 'navHeroesCodex' | 'navRankings' | 'navCalculator';
   icon: typeof Database;
 }
 
 const MAIN_NAV: MainNavItem[] = [
   { route: 'drops', labelKey: 'navDropDb', icon: Database },
+  { route: 'heroes', labelKey: 'navHeroesCodex', icon: Users },
   { route: 'rankings', labelKey: 'navRankings', icon: Trophy },
   { route: 'calculator', labelKey: 'navCalculator', icon: Calculator },
 ];

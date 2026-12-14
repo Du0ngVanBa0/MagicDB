@@ -71,7 +71,7 @@ export function SelectDropdown<T extends string>({
       {open && (
         <div
           role="listbox"
-          className={`absolute right-0 z-30 overflow-hidden rounded-xl border border-border bg-surface p-1 shadow-xl ${
+          className={`absolute right-0 z-30 max-h-72 overflow-y-auto rounded-xl border border-border bg-surface p-1 shadow-xl ${
             compact ? 'min-w-28' : 'min-w-44'
           } ${direction === 'up' ? 'bottom-full mb-1.5' : 'mt-1.5'}`}
         >

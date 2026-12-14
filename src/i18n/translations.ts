@@ -7,6 +7,7 @@ export interface TranslationDict {
   pageSubtitle: string;
   navHome: string;
   navDropDb: string;
+  navHeroesCodex: string;
   navRankings: string;
   navCalculator: string;
   navOfficialSite: string;
@@ -165,6 +166,72 @@ export interface TranslationDict {
   calcPresets: string;
   calcBreakdown: string;
   calcCardsUnit: string;
+  heroesTitle: string;
+  heroesSubtitle: string;
+  heroesSectionTab: string;
+  heroesUnit: string;
+  heroesSearchPlaceholder: string;
+  heroesEmptyTitle: string;
+  heroesEmptyDesc: string;
+  heroCareerAll: string;
+  heroCareerAttack: string;
+  heroCareerMagic: string;
+  heroCareerDefense: string;
+  heroCareerPower: string;
+  heroCareerOther: string;
+  heroSortHp: string;
+  heroSortAtk: string;
+  heroSortDef: string;
+  heroSortMp: string;
+  heroAwakenShort: string;
+  heroFateShort: string;
+  heroFormsLabel: string;
+  heroDetailHint: string;
+  heroCopyInfo: string;
+  heroSecStats: string;
+  heroSecSkills: string;
+  heroSecAwaken: string;
+  heroSecFate: string;
+  heroSkillUltimate: string;
+  heroSkillTalent: string;
+  heroSkillNormal: string;
+  heroSkillChance: string;
+  heroNoAwaken: string;
+  heroNoFate: string;
+  heroAwakenTypeAura: string;
+  heroAwakenTypeTrigger: string;
+  heroAwakenTypePassive: string;
+  heroFateEquipTag: string;
+  heroFateHeroTag: string;
+  heroFateEquipPrefix: string;
+  heroFateDeployPrefix: string;
+  heroSkillTypeHeal: string;
+  heroSkillTypeBuff: string;
+  heroSkillTypeControl: string;
+  heroScaleMagic: string;
+  heroScaleAtk: string;
+  heroScope1: string;
+  heroScope2: string;
+  heroScope3: string;
+  heroScope4: string;
+  heroScope5: string;
+  heroScope6: string;
+  heroScope7: string;
+  heroScope7Ally: string;
+  heroScope8: string;
+  heroScope9: string;
+  heroScope9Ally: string;
+  heroScope10: string;
+  heroScope11: string;
+  heroScope12: string;
+  heroScope12Ally: string;
+  heroScope12Enemy: string;
+  heroScope13: string;
+  heroScope14: string;
+  heroScope15: string;
+  heroScope16: string;
+  heroScope17: string;
+  heroScope18: string;
 }
 
 export const TRANSLATIONS: Record<Locale, TranslationDict> = {
@@ -175,6 +242,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     pageSubtitle: 'Search every hero fragment, hero card, equipment, and material across Normal, Hard/Elite, and Nightmare (SSS).',
     navHome: 'Drop Overview',
     navDropDb: 'Stage Drops',
+    navHeroesCodex: 'Hero Info',
     navRankings: 'Rankings',
     navCalculator: 'Upgrade Calculator',
     navOfficialSite: 'Official Website',
@@ -333,6 +401,72 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     calcPresets: 'Quick Presets',
     calcBreakdown: 'Step-by-Step Breakdown',
     calcCardsUnit: 'cards',
+    heroesTitle: 'Hero Codex & Skills',
+    heroesSubtitle: 'Inspect base stats, growth, Ultimate/Talent/Normal skills, Awaken passives (1–10), and Fate bonds for every hero.',
+    heroesSectionTab: 'Hero Roster',
+    heroesUnit: 'heroes',
+    heroesSearchPlaceholder: 'Search hero, skill, Awaken, Fate bond, or ID...',
+    heroesEmptyTitle: 'No matching heroes found',
+    heroesEmptyDesc: 'Try clearing the star or career filter, or searching a different keyword.',
+    heroCareerAll: 'All Careers',
+    heroCareerAttack: 'Attack',
+    heroCareerMagic: 'Magic',
+    heroCareerDefense: 'Defense',
+    heroCareerPower: 'Power',
+    heroCareerOther: 'Other',
+    heroSortHp: 'HP (High → Low)',
+    heroSortAtk: 'ATK (High → Low)',
+    heroSortDef: 'DEF (High → Low)',
+    heroSortMp: 'Magic (High → Low)',
+    heroAwakenShort: 'Awaken',
+    heroFateShort: 'Fate',
+    heroFormsLabel: 'Star Forms',
+    heroDetailHint: 'Full stats, skills, Awaken & Fate bonds',
+    heroCopyInfo: 'Copy Info',
+    heroSecStats: 'Base Stats & Growth',
+    heroSecSkills: 'Skills',
+    heroSecAwaken: 'Awaken Passives',
+    heroSecFate: 'Fate Bonds',
+    heroSkillUltimate: 'Ultimate',
+    heroSkillTalent: 'Talent',
+    heroSkillNormal: 'Normal',
+    heroSkillChance: 'Trigger',
+    heroNoAwaken: 'This hero has no Awaken passives.',
+    heroNoFate: 'This hero has no Fate bonds.',
+    heroAwakenTypeAura: 'Team Aura',
+    heroAwakenTypeTrigger: 'Battle Trigger',
+    heroAwakenTypePassive: 'Passive Stat',
+    heroFateEquipTag: 'Equip',
+    heroFateHeroTag: 'Hero',
+    heroFateEquipPrefix: 'Equip',
+    heroFateDeployPrefix: 'Deploy with',
+    heroSkillTypeHeal: 'Heal',
+    heroSkillTypeBuff: 'Buff',
+    heroSkillTypeControl: 'Control',
+    heroScaleMagic: 'Magic',
+    heroScaleAtk: 'ATK',
+    heroScope1: 'Single Target',
+    heroScope2: 'Random 1 Target',
+    heroScope3: 'Front Row Random',
+    heroScope4: 'Back Row Random',
+    heroScope5: 'Lowest HP',
+    heroScope6: 'Random 2 Targets',
+    heroScope7: 'Random 3 Targets',
+    heroScope7Ally: '3 Allies',
+    heroScope8: 'Back Row',
+    heroScope9: 'Front Row',
+    heroScope9Ally: 'Front Row Allies',
+    heroScope10: 'Vertical Column',
+    heroScope11: 'Lowest HP (2 Targets)',
+    heroScope12: 'All Targets',
+    heroScope12Ally: 'All Allies',
+    heroScope12Enemy: 'All Enemies',
+    heroScope13: 'All Male Targets',
+    heroScope14: 'All Female Targets',
+    heroScope15: 'Self',
+    heroScope16: 'Same-Column Allies',
+    heroScope17: 'Allies',
+    heroScope18: 'Back Row First',
   },
   vi: {
     brandTitle: 'MagicDB',
@@ -341,6 +475,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     pageSubtitle: 'Tra cứu toàn bộ mảnh tướng, tướng nguyên con, trang bị và nguyên liệu trên tất cả ải Normal, Hard/Elite và Ác Mộng (SSS).',
     navHome: 'Tổng Quan',
     navDropDb: 'Tra Cứu Rớt Ải',
+    navHeroesCodex: 'Thông Tin Tướng',
     navRankings: 'Bảng Xếp Hạng',
     navCalculator: 'Tính Tài Nguyên',
     navOfficialSite: 'Trang Chủ Game',
@@ -499,5 +634,71 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     calcPresets: 'Mốc nhanh',
     calcBreakdown: 'Chi tiết từng bước',
     calcCardsUnit: 'thẻ',
+    heroesTitle: 'Thông Tin Tướng Chi Tiết',
+    heroesSubtitle: 'Tra cứu đầy đủ chỉ số, tăng trưởng, kỹ năng, nội tại Thức Tỉnh (Awake) và Kích Duyên (Fate) của toàn bộ tướng trong game.',
+    heroesSectionTab: 'Danh Sách Tướng',
+    heroesUnit: 'tướng',
+    heroesSearchPlaceholder: 'Tìm tên tướng, kỹ năng, nội tại Awake, kích duyên hoặc ID...',
+    heroesEmptyTitle: 'Không tìm thấy tướng phù hợp',
+    heroesEmptyDesc: 'Hãy thử bỏ bộ lọc sao/hệ tướng hoặc tìm bằng từ khóa khác.',
+    heroCareerAll: 'Tất cả hệ',
+    heroCareerAttack: 'Attack',
+    heroCareerMagic: 'Magic',
+    heroCareerDefense: 'Defense',
+    heroCareerPower: 'Power',
+    heroCareerOther: 'Khác',
+    heroSortHp: 'HP (Cao → Thấp)',
+    heroSortAtk: 'ATK (Cao → Thấp)',
+    heroSortDef: 'DEF (Cao → Thấp)',
+    heroSortMp: 'Magic (Cao → Thấp)',
+    heroAwakenShort: 'Awake',
+    heroFateShort: 'Duyên',
+    heroFormsLabel: 'Bậc sao',
+    heroDetailHint: 'Chỉ số, kỹ năng, Awake & Kích duyên',
+    heroCopyInfo: 'Sao chép',
+    heroSecStats: 'Chỉ Số Cơ Bản & Tăng Trưởng',
+    heroSecSkills: 'Kỹ Năng (Skills)',
+    heroSecAwaken: 'Thức Tỉnh / Nội Tại Awake',
+    heroSecFate: 'Kích Duyên (Fate Bonds)',
+    heroSkillUltimate: 'Ultimate',
+    heroSkillTalent: 'Talent',
+    heroSkillNormal: 'Đánh thường',
+    heroSkillChance: 'Tỉ lệ',
+    heroNoAwaken: 'Tướng này không có kỹ năng Thức Tỉnh (Awake).',
+    heroNoFate: 'Tướng này không có kích duyên.',
+    heroAwakenTypeAura: 'Hào quang đội',
+    heroAwakenTypeTrigger: 'Hiệu ứng chiến đấu',
+    heroAwakenTypePassive: 'Nội tại chỉ số',
+    heroFateEquipTag: 'Trang bị',
+    heroFateHeroTag: 'Tướng',
+    heroFateEquipPrefix: 'Trang bị',
+    heroFateDeployPrefix: 'Cùng ra trận',
+    heroSkillTypeHeal: 'Hồi máu',
+    heroSkillTypeBuff: 'Buff',
+    heroSkillTypeControl: 'Khống chế',
+    heroScaleMagic: 'Magic',
+    heroScaleAtk: 'ATK',
+    heroScope1: '1 mục tiêu',
+    heroScope2: '1 mục tiêu ngẫu nhiên',
+    heroScope3: 'Ngẫu nhiên hàng trước',
+    heroScope4: 'Ngẫu nhiên hàng sau',
+    heroScope5: 'Ít máu nhất',
+    heroScope6: '2 mục tiêu ngẫu nhiên',
+    heroScope7: '3 mục tiêu ngẫu nhiên',
+    heroScope7Ally: '3 đồng đội',
+    heroScope8: 'Hàng sau',
+    heroScope9: 'Hàng trước',
+    heroScope9Ally: 'Đồng đội hàng trước',
+    heroScope10: 'Hàng dọc',
+    heroScope11: '2 mục tiêu ít máu nhất',
+    heroScope12: 'Toàn bộ mục tiêu',
+    heroScope12Ally: 'Toàn bộ đồng đội',
+    heroScope12Enemy: 'Toàn bộ địch',
+    heroScope13: 'Toàn bộ mục tiêu nam',
+    heroScope14: 'Toàn bộ mục tiêu nữ',
+    heroScope15: 'Bản thân',
+    heroScope16: 'Đồng đội cùng hàng dọc',
+    heroScope17: 'Đồng đội',
+    heroScope18: 'Ưu tiên hàng sau',
   },
 };

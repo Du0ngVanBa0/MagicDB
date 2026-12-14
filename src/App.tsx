@@ -5,10 +5,12 @@ import { AppPrefsProvider } from './i18n/I18nContext';
 import { useI18n } from './i18n/useI18n';
 import { CalculatorPage } from './pages/CalculatorPage';
 import { DropLookupPage } from './pages/DropLookupPage';
+import { HeroesPage } from './pages/HeroesPage';
 import { RankingsPage } from './pages/RankingsPage';
 import type { ItemKind } from './types/drops';
 
 function parseHashRoute(): AppRoute {
+  if (window.location.hash.startsWith('#/heroes')) return 'heroes';
   if (window.location.hash.startsWith('#/rankings')) return 'rankings';
   if (window.location.hash.startsWith('#/calculator')) return 'calculator';
   return 'drops';
@@ -28,11 +30,13 @@ function AppShell() {
 
   const handleSelectRoute = useCallback((route: AppRoute) => {
     const targetHash =
-      route === 'rankings'
-        ? '#/rankings'
-        : route === 'calculator'
-          ? '#/calculator'
-          : '#/';
+      route === 'heroes'
+        ? '#/heroes'
+        : route === 'rankings'
+          ? '#/rankings'
+          : route === 'calculator'
+            ? '#/calculator'
+            : '#/';
     if (window.location.hash !== targetHash) {
       window.location.hash = targetHash;
     }
@@ -52,7 +56,9 @@ function AppShell() {
       />
 
       <main className="mx-auto max-w-screen-xl px-3 pb-12 pt-20 sm:px-6 md:pl-22">
-        {activeRoute === 'rankings' ? (
+        {activeRoute === 'heroes' ? (
+          <HeroesPage />
+        ) : activeRoute === 'rankings' ? (
           <RankingsPage />
         ) : activeRoute === 'calculator' ? (
           <CalculatorPage />

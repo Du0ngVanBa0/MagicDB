@@ -7,6 +7,10 @@ interface RarityPillProps {
 }
 
 const RARITY_STYLES: Record<number, { idle: string; active: string }> = {
+  8: {
+    idle: 'text-rarity-8 ring-rarity-8/45 hover:bg-rarity-8/15',
+    active: 'bg-rarity-8 text-text-inverse ring-rarity-8',
+  },
   7: {
     idle: 'text-rarity-7 ring-rarity-7/45 hover:bg-rarity-7/15',
     active: 'bg-rarity-7 text-text-inverse ring-rarity-7',
@@ -52,5 +56,18 @@ export function RarityPill({ star, active, onClick }: RarityPillProps) {
       <span>{star}</span>
       <Star className="h-3 w-3 fill-current" />
     </button>
+  );
+}
+
+export function StarBadge({ star }: { star: number }) {
+  const palette = RARITY_STYLES[star] ?? RARITY_STYLES[1]!;
+
+  return (
+    <span
+      className={`inline-flex h-5 items-center gap-0.5 rounded-md bg-canvas px-1.5 text-[11px] font-bold ring-1 ${palette.idle}`}
+    >
+      <span>{star}</span>
+      <Star className="h-2.5 w-2.5 fill-current" />
+    </span>
   );
 }

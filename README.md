@@ -2,8 +2,8 @@
 
 # MagicDB — MagicOnline Companion Database
 
-**Tra cứu rớt ải, Bảng Xếp Hạng liên server và Tính Toán Tài Nguyên Nâng Cấp cho MagicOnline trên Điện thoại & Máy tính**  
-**Fast, mobile-friendly Stage Drop lookup, Cross-Server Rankings, and Upgrade Calculator for MagicOnline**
+**Tra cứu rớt ải, Thông Tin Tướng chi tiết, Bảng Xếp Hạng liên server và Tính Toán Tài Nguyên Nâng Cấp cho MagicOnline trên Điện thoại & Máy tính**  
+**Fast, mobile-friendly Stage Drop lookup, Hero Codex, Cross-Server Rankings, and Upgrade Calculator for MagicOnline**
 
 [![Open MagicDB](https://img.shields.io/badge/🌐_Mở_Web_MagicDB-du0ngvanba0.github.io%2FMagicDB-c084fc?style=for-the-badge)](https://du0ngvanba0.github.io/MagicDB/)
 [![Official Site](https://img.shields.io/badge/🎮_Trang_Chủ_Game-magiconline.net-16a34a?style=for-the-badge)](https://magiconline.net/)
@@ -18,13 +18,16 @@
 ### 1. Tra Cứu Rớt Ải (Stage Drops)
 ![MagicDB Desktop](docs/screenshots/magicdb-desktop.png)
 
-### 2. Bảng Xếp Hạng Liên Server (Rankings)
+### 2. Thông Tin Tướng Chi Tiết (Hero Codex & Skills)
+![MagicDB Hero Codex](docs/screenshots/magicdb-heroes.png)
+
+### 3. Bảng Xếp Hạng Liên Server (Rankings)
 ![MagicDB Rankings](docs/screenshots/magicdb-rankings.png)
 
-### 3. Tính Toán Tài Nguyên Nâng Cấp (Upgrade Calculator)
+### 4. Tính Toán Tài Nguyên Nâng Cấp (Upgrade Calculator)
 ![MagicDB Calculator](docs/screenshots/magicdb-calculator.png)
 
-### 4. Chi Tiết Ải Rớt & Giao Diện Điện Thoại
+### 5. Chi Tiết Ải Rớt & Giao Diện Điện Thoại
 ![MagicDB Stage Drawer](docs/screenshots/magicdb-drawer.png)
 
 <p align="center">
@@ -37,6 +40,7 @@
 
 ### ✨ Tính năng chính
 - **Tra cứu đầy đủ 2.358 ải chiến dịch:** Tìm nhanh mọi **Mảnh tướng**, **Tướng nguyên con**, **Trang bị** và **Đạo cụ / Nguyên liệu** trên cả 3 chế độ **Normal**, **Hard / Elite** và **Nightmare (SSS)**, kèm chi tiết Map, số lượt/ngày, thể lực, cấp yêu cầu, EXP, Gold và nút **Sao chép DS** chỉ với 1 bấm.
+- **Thông Tin Tướng Chi Tiết (230 tướng / 499 bậc sao 2★–8★):** Tra cứu đầy đủ **Chỉ số cơ bản & tăng trưởng** (`HP`, `ATK`, `DEF`, `Magic`, `SP`, `Crit`, `Dodge`, `Hit`, `Block`, `Tough`, `Parry`), **Kỹ năng** (`Ultimate`, `Talent`, `Đánh thường` kèm phạm vi chuẩn đồng đội/địch), **Thức Tỉnh / Awake (1–10)** và **Kích Duyên (1–6)**. Hỗ trợ chuyển nhanh giữa các bậc sao của cùng tướng, bấm trực tiếp tên tướng kích duyên để xem chi tiết, lọc theo sao/hệ tướng và sắp xếp theo chỉ số.
 - **Bảng Xếp Hạng Liên Server & Từng Server:** Xem Top người chơi mạnh nhất theo **Lực Chiến**, **Cấp Độ**, hoặc **VIP** trên cả chế độ **Liên Server** lẫn từng máy chủ riêng (`Magic`, `LUCY`, `WENDY`, `MAVIS`, `ZEREF`), hiển thị ảnh Leader dạng **7★ gốc** trong khung 7★ cùng thống kê tổng người chơi & hoạt động 24h.
 - **Tính Toán Tài Nguyên Nâng Cấp (dữ liệu chuẩn từ game):**
   - **Advance (7★, Max +25):** Tính chi tiết từng bậc từ `+0 → +25`, số thẻ phôi `7★` gốc, phôi trực tiếp (`+0 / +3 / +4 / +5`) và tổng **Gold** (kèm tổng Gold khi tự nâng phôi `R3 / R4 / R5`).
@@ -52,6 +56,7 @@
 
 ### ✨ Features
 - **Complete 2,358-Stage Drop Database:** Search every **Hero Fragment**, **Hero Card**, **Equipment**, and **Material/Prop** across **Normal**, **Hard / Elite**, and **Nightmare (SSS)** with Map location, daily runs, stamina, level requirement, EXP, Gold, and one-click formatted list copy.
+- **Full Hero Codex (230 Heroes / 499 Star Forms, 2★–8★):** Inspect **Base Stats & Growth** (`HP`, `ATK`, `DEF`, `Magic`, `SP`, `Crit`, `Dodge`, `Hit`, `Block`, `Tough`, `Parry`), **Skills** (`Ultimate`, `Talent`, `Normal` with exact ally/enemy scopes), **Awaken Passives (1–10)**, and **Fate Bonds (1–6)**. Includes instant star-form switching, clickable Fate partner links, star/career filtering, stat sorting, and one-click info copy.
 - **Cross-Server & Per-Server Rankings:** Browse top players by **Combat Power**, **Level**, or **VIP** across **All Servers** or any individual server (`Magic`, `LUCY`, `WENDY`, `MAVIS`, `ZEREF`), featuring **7★ original Leader avatars** in 7★ frames plus live player & 24h active counts.
 - **Exact Upgrade Resource Calculator:**
   - **Advance (7★, Max +25):** Step-by-step `+0 → +25` breakdown of raw `7★` fodder cards, direct `+0 / +3 / +4 / +5` materials, and total **Gold** (including optional fodder-build Gold).
