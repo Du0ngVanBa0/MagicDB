@@ -1,29 +1,64 @@
-import { useState } from 'react';
-import { Sidebar } from './components/layout/Sidebar';
+import { useCallback, useEffect, useState } from 'react';
+import { Sidebar, type AppRoute } from './components/layout/Sidebar';
 import { TopBar } from './components/layout/TopBar';
 import { AppPrefsProvider } from './i18n/I18nContext';
 import { useI18n } from './i18n/useI18n';
+import { CalculatorPage } from './pages/CalculatorPage';
 import { DropLookupPage } from './pages/DropLookupPage';
+import { RankingsPage } from './pages/RankingsPage';
 import type { ItemKind } from './types/drops';
+
+function parseHashRoute(): AppRoute {
+  if (window.location.hash.startsWith('#/rankings')) return 'rankings';
+  if (window.location.hash.startsWith('#/calculator')) return 'calculator';
+  return 'drops';
+}
 
 function AppShell() {
   const { t } = useI18n();
+  const [activeRoute, setActiveRoute] = useState<AppRoute>(parseHashRoute);
   const [activeKind, setActiveKind] = useState<ItemKind>(7);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+
+  useEffect(() => {
+    const onHashChange = () => setActiveRoute(parseHashRoute());
+    window.addEventListener('hashchange', onHashChange);
+    return () => window.removeEventListener('hashchange', onHashChange);
+  }, []);
+
+  const handleSelectRoute = useCallback((route: AppRoute) => {
+    const targetHash =
+      route === 'rankings'
+        ? '#/rankings'
+        : route === 'calculator'
+          ? '#/calculator'
+          : '#/';
+    if (window.location.hash !== targetHash) {
+      window.location.hash = targetHash;
+    }
+    setActiveRoute(route);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, []);
 
   return (
     <div className="min-h-dvh bg-canvas text-text-primary">
       <TopBar onOpenMobileMenu={() => setMobileMenuOpen(true)} />
 
       <Sidebar
-        activeKind={activeKind}
-        onSelectKind={setActiveKind}
+        activeRoute={activeRoute}
+        onSelectRoute={handleSelectRoute}
         mobileOpen={mobileMenuOpen}
         onCloseMobile={() => setMobileMenuOpen(false)}
       />
 
       <main className="mx-auto max-w-screen-xl px-3 pb-12 pt-20 sm:px-6 md:pl-22">
-        <DropLookupPage kind={activeKind} onKindChange={setActiveKind} />
+        {activeRoute === 'rankings' ? (
+          <RankingsPage />
+        ) : activeRoute === 'calculator' ? (
+          <CalculatorPage />
+        ) : (
+          <DropLookupPage kind={activeKind} onKindChange={setActiveKind} />
+        )}
 
         <footer className="mt-10 border-t border-border pt-6 text-center text-xs text-text-muted">
           <p>{t('footerNote')}</p>

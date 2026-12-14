@@ -1,48 +1,46 @@
 import {
+  Calculator,
   Compass,
+  Database,
   ExternalLink,
-  Gem,
-  Layers,
-  Shield,
-  Sparkles,
-  Users,
+  Globe,
+  Trophy,
   X,
 } from 'lucide-react';
 import { useI18n } from '../../i18n/useI18n';
-import type { ItemKind } from '../../types/drops';
+import { DiscordIcon, FacebookIcon } from '../ui/BrandIcons';
+
+export type AppRoute = 'drops' | 'rankings' | 'calculator';
 
 interface SidebarProps {
-  activeKind: ItemKind;
-  onSelectKind: (kind: ItemKind) => void;
+  activeRoute: AppRoute;
+  onSelectRoute: (route: AppRoute) => void;
   mobileOpen: boolean;
   onCloseMobile: () => void;
 }
 
-interface NavEntry {
-  id: string;
-  kind: ItemKind;
-  labelKey: 'navFragments' | 'navHeroes' | 'navEquipment' | 'navProps' | 'navDropDb';
-  icon: typeof Sparkles;
+interface MainNavItem {
+  route: AppRoute;
+  labelKey: 'navDropDb' | 'navRankings' | 'navCalculator';
+  icon: typeof Database;
 }
 
-const CATEGORY_NAV: NavEntry[] = [
-  { id: 'frags', kind: 7, labelKey: 'navFragments', icon: Sparkles },
-  { id: 'heroes', kind: 4, labelKey: 'navHeroes', icon: Users },
-  { id: 'equips', kind: 5, labelKey: 'navEquipment', icon: Shield },
-  { id: 'props', kind: 6, labelKey: 'navProps', icon: Gem },
-  { id: 'all', kind: 0, labelKey: 'navDropDb', icon: Layers },
+const MAIN_NAV: MainNavItem[] = [
+  { route: 'drops', labelKey: 'navDropDb', icon: Database },
+  { route: 'rankings', labelKey: 'navRankings', icon: Trophy },
+  { route: 'calculator', labelKey: 'navCalculator', icon: Calculator },
 ];
 
 export function Sidebar({
-  activeKind,
-  onSelectKind,
+  activeRoute,
+  onSelectRoute,
   mobileOpen,
   onCloseMobile,
 }: SidebarProps) {
   const { t } = useI18n();
 
-  const handlePick = (kind: ItemKind) => {
-    onSelectKind(kind);
+  const handlePick = (route: AppRoute) => {
+    onSelectRoute(route);
     onCloseMobile();
   };
 
@@ -77,17 +75,17 @@ export function Sidebar({
 
         <nav className="flex flex-1 flex-col gap-1 overflow-y-auto overflow-x-hidden py-3">
           <div className="flex h-6 shrink-0 items-center overflow-hidden whitespace-nowrap px-[22px] text-[11px] font-bold uppercase tracking-wider text-text-muted opacity-100 transition-opacity duration-150 md:opacity-0 md:group-hover/nav:opacity-100">
-            {t('navSectionCategories')}
+            {t('navSectionMain')}
           </div>
 
-          {CATEGORY_NAV.map((item) => {
+          {MAIN_NAV.map((item) => {
             const Icon = item.icon;
-            const active = activeKind === item.kind;
+            const active = activeRoute === item.route;
             return (
               <button
-                key={item.id}
+                key={item.route}
                 type="button"
-                onClick={() => handlePick(item.kind)}
+                onClick={() => handlePick(item.route)}
                 title={t(item.labelKey)}
                 className={`flex h-11 w-full shrink-0 cursor-pointer items-center gap-3.5 overflow-hidden px-[22px] text-left text-sm font-semibold transition-colors duration-150 ${
                   active
@@ -110,6 +108,62 @@ export function Sidebar({
           </div>
 
           <a
+            href="https://magiconline.net/"
+            target="_blank"
+            rel="noreferrer"
+            title={t('navOfficialSite')}
+            className="flex h-11 w-full shrink-0 items-center gap-3.5 overflow-hidden px-[22px] text-sm font-semibold text-text-secondary transition-colors duration-150 hover:bg-surface-hover hover:text-text-primary"
+          >
+            <Globe className="h-5 w-5 shrink-0 text-accent" />
+            <span className="flex flex-1 items-center justify-between truncate whitespace-nowrap opacity-100 transition-opacity duration-150 md:opacity-0 md:group-hover/nav:opacity-100">
+              <span>{t('navOfficialSite')}</span>
+              <ExternalLink className="h-3.5 w-3.5 shrink-0 opacity-70" />
+            </span>
+          </a>
+
+          <a
+            href="https://discord.gg/K62z2BYvgK"
+            target="_blank"
+            rel="noreferrer"
+            title={t('navDiscordOfficial')}
+            className="flex h-11 w-full shrink-0 items-center gap-3.5 overflow-hidden px-[22px] text-sm font-semibold text-text-secondary transition-colors duration-150 hover:bg-surface-hover hover:text-text-primary"
+          >
+            <DiscordIcon className="h-5 w-5 shrink-0 text-accent" />
+            <span className="flex flex-1 items-center justify-between truncate whitespace-nowrap opacity-100 transition-opacity duration-150 md:opacity-0 md:group-hover/nav:opacity-100">
+              <span>{t('navDiscordOfficial')}</span>
+              <ExternalLink className="h-3.5 w-3.5 shrink-0 opacity-70" />
+            </span>
+          </a>
+
+          <a
+            href="https://discord.gg/ZbvXq8Y6AX"
+            target="_blank"
+            rel="noreferrer"
+            title={t('navDiscordVn')}
+            className="flex h-11 w-full shrink-0 items-center gap-3.5 overflow-hidden px-[22px] text-sm font-semibold text-text-secondary transition-colors duration-150 hover:bg-surface-hover hover:text-text-primary"
+          >
+            <DiscordIcon className="h-5 w-5 shrink-0 text-accent" />
+            <span className="flex flex-1 items-center justify-between truncate whitespace-nowrap opacity-100 transition-opacity duration-150 md:opacity-0 md:group-hover/nav:opacity-100">
+              <span>{t('navDiscordVn')}</span>
+              <ExternalLink className="h-3.5 w-3.5 shrink-0 opacity-70" />
+            </span>
+          </a>
+
+          <a
+            href="https://www.facebook.com/groups/dragon.mage.community"
+            target="_blank"
+            rel="noreferrer"
+            title={t('navFacebookGroup')}
+            className="flex h-11 w-full shrink-0 items-center gap-3.5 overflow-hidden px-[22px] text-sm font-semibold text-text-secondary transition-colors duration-150 hover:bg-surface-hover hover:text-text-primary"
+          >
+            <FacebookIcon className="h-5 w-5 shrink-0 text-accent" />
+            <span className="flex flex-1 items-center justify-between truncate whitespace-nowrap opacity-100 transition-opacity duration-150 md:opacity-0 md:group-hover/nav:opacity-100">
+              <span>{t('navFacebookGroup')}</span>
+              <ExternalLink className="h-3.5 w-3.5 shrink-0 opacity-70" />
+            </span>
+          </a>
+
+          <a
             href="https://github.com/Du0ngVanBa0/MagicOnline-AssetStudio/releases"
             target="_blank"
             rel="noreferrer"
@@ -125,7 +179,7 @@ export function Sidebar({
         </nav>
 
         <div className="flex h-10 shrink-0 items-center justify-center overflow-hidden border-t border-border px-2">
-          <div className="truncate whitespace-nowrap font-mono text-[10px] font-semibold text-text-muted">
+          <div className="truncate whitespace-nowrap text-[10px] font-semibold text-text-muted">
             <span className="md:group-hover/nav:hidden">♥ DVB</span>
             <span className="hidden md:group-hover/nav:inline">{t('footerAuthor')}</span>
           </div>

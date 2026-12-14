@@ -5,9 +5,10 @@ import { useI18n } from '../../i18n/useI18n';
 interface SearchInputProps {
   value: string;
   onChange: (next: string) => void;
+  placeholder?: string;
 }
 
-export function SearchInput({ value, onChange }: SearchInputProps) {
+export function SearchInput({ value, onChange, placeholder }: SearchInputProps) {
   const { t } = useI18n();
   const inputRef = useRef<HTMLInputElement>(null);
 
@@ -34,7 +35,7 @@ export function SearchInput({ value, onChange }: SearchInputProps) {
         type="text"
         value={value}
         onChange={(e) => onChange(e.target.value)}
-        placeholder={t('searchPlaceholder')}
+        placeholder={placeholder ?? t('searchPlaceholder')}
         className="h-11 w-full rounded-xl border border-border bg-surface pl-10 pr-16 text-sm text-text-primary placeholder:text-text-muted transition-colors duration-150 focus:border-accent focus:outline-none"
       />
       {value ? (
