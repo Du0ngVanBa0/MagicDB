@@ -134,16 +134,25 @@ export function HeroAwakenRelations({
                       <span className="text-text-muted">
                         {t('heroFateDeployPrefix')}:
                       </span>
-                      {(r.partners ?? []).map((p) => (
-                        <button
-                          key={p.roleId}
-                          type="button"
-                          onClick={() => onJumpRole(p.roleId)}
-                          className="cursor-pointer rounded-md border border-border bg-surface px-2 py-0.5 text-xs font-semibold text-text-primary transition-colors duration-150 hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-accent"
-                        >
-                          {p.name}
-                        </button>
-                      ))}
+                      {(r.partners ?? []).map((p) =>
+                        p.roleId > 0 ? (
+                          <button
+                            key={p.roleId}
+                            type="button"
+                            onClick={() => onJumpRole(p.roleId)}
+                            className="cursor-pointer rounded-md border border-border bg-surface px-2 py-0.5 text-xs font-semibold text-text-primary transition-colors duration-150 hover:border-accent hover:text-accent focus-visible:outline-2 focus-visible:outline-accent"
+                          >
+                            {p.name}
+                          </button>
+                        ) : (
+                          <span
+                            key={p.name}
+                            className="rounded-md border border-dashed border-border bg-surface/60 px-2 py-0.5 text-xs font-semibold text-text-muted"
+                          >
+                            {p.name}
+                          </span>
+                        ),
+                      )}
                     </div>
                   )}
                 </div>
