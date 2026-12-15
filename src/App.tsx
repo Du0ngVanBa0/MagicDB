@@ -7,12 +7,14 @@ import { CalculatorPage } from './pages/CalculatorPage';
 import { DropLookupPage } from './pages/DropLookupPage';
 import { HeroesPage } from './pages/HeroesPage';
 import { RankingsPage } from './pages/RankingsPage';
+import { SkinsPage } from './pages/SkinsPage';
 import type { ItemKind } from './types/drops';
 
 function parseHashRoute(): AppRoute {
   if (window.location.hash.startsWith('#/heroes')) return 'heroes';
   if (window.location.hash.startsWith('#/rankings')) return 'rankings';
   if (window.location.hash.startsWith('#/calculator')) return 'calculator';
+  if (window.location.hash.startsWith('#/skins')) return 'skins';
   return 'drops';
 }
 
@@ -36,7 +38,9 @@ function AppShell() {
           ? '#/rankings'
           : route === 'calculator'
             ? '#/calculator'
-            : '#/';
+            : route === 'skins'
+              ? '#/skins'
+              : '#/';
     if (window.location.hash !== targetHash) {
       window.location.hash = targetHash;
     }
@@ -62,6 +66,8 @@ function AppShell() {
           <RankingsPage />
         ) : activeRoute === 'calculator' ? (
           <CalculatorPage />
+        ) : activeRoute === 'skins' ? (
+          <SkinsPage />
         ) : (
           <DropLookupPage kind={activeKind} onKindChange={setActiveKind} />
         )}

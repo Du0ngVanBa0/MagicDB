@@ -10,6 +10,7 @@ export interface TranslationDict {
   navHeroesCodex: string;
   navRankings: string;
   navCalculator: string;
+  navSkinGallery: string;
   navOfficialSite: string;
   navDiscordOfficial: string;
   navDiscordVn: string;
@@ -233,6 +234,28 @@ export interface TranslationDict {
   heroScope16: string;
   heroScope17: string;
   heroScope18: string;
+  skinsTitle: string;
+  skinsSubtitle: string;
+  skinsSectionTab: string;
+  skinsUnit: string;
+  skinsColCustom: string;
+  skinsColAlternate: string;
+  skinsBadgeCustom: string;
+  skinsBadgeAlternate: string;
+  skinsSearchPlaceholder: string;
+  skinsEmptyTitle: string;
+  skinsEmptyDesc: string;
+  skinsPreviewBtn: string;
+  skinsDownloadBig: string;
+  skinsDownloadFace: string;
+  skinsDownloaded: string;
+  skinsFullBodyLabel: string;
+  skinsAvatarLabel: string;
+  skinsGuideTitle: string;
+  skinsGuideDesc: string;
+  skinsStudioBannerTitle: string;
+  skinsStudioBannerDesc: string;
+  skinsOpenStudioCta: string;
 }
 
 export const TRANSLATIONS: Record<Locale, TranslationDict> = {
@@ -246,6 +269,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     navHeroesCodex: 'Hero Info',
     navRankings: 'Rankings',
     navCalculator: 'Upgrade Calculator',
+    navSkinGallery: 'Skin Gallery',
     navOfficialSite: 'Official Website',
     navDiscordOfficial: 'Official Discord',
     navDiscordVn: 'Vietnam Discord',
@@ -469,6 +493,28 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     heroScope16: 'Same-Column Allies',
     heroScope17: 'Allies',
     heroScope18: 'Back Row First',
+    skinsTitle: 'Mod Skin Reference Gallery',
+    skinsSubtitle: 'Browse Du0ngVanBa0 custom modded skins and alternate hero illustrations. Download crisp PNGs in one click to customize your game with Asset Studio.',
+    skinsSectionTab: 'Reference Library',
+    skinsUnit: 'skins',
+    skinsColCustom: 'Du0ngVanBa0 Mod',
+    skinsColAlternate: 'Alternate Art',
+    skinsBadgeCustom: 'MOD',
+    skinsBadgeAlternate: 'ALT',
+    skinsSearchPlaceholder: 'Search hero name or filename (e.g. Natsu, Erza, nazi6)...',
+    skinsEmptyTitle: 'No matching skins found',
+    skinsEmptyDesc: 'Try switching collections or searching another hero name.',
+    skinsPreviewBtn: 'Preview',
+    skinsDownloadBig: 'Download Full Body (.png)',
+    skinsDownloadFace: 'Download Avatar (.png)',
+    skinsDownloaded: 'Downloaded!',
+    skinsFullBodyLabel: 'Full Body',
+    skinsAvatarLabel: 'Squad Avatar',
+    skinsGuideTitle: 'How to apply this skin',
+    skinsGuideDesc: 'Download the PNG above, open MagicOnline Asset Studio on PC, select the hero in the Assets tab, drag & drop the PNG onto the editor canvas, click Save, and export your signed APK.',
+    skinsStudioBannerTitle: 'Ready to mod skins into your game?',
+    skinsStudioBannerDesc: 'Pick any reference PNG below and apply it in seconds with MagicOnline Asset Studio (PC) — 1:1 live preview, built-in cropper, and 1-click APK export.',
+    skinsOpenStudioCta: 'Download Asset Studio (PC)',
   },
   vi: {
     brandTitle: 'MagicDB',
@@ -480,6 +526,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     navHeroesCodex: 'Thông Tin Tướng',
     navRankings: 'Bảng Xếp Hạng',
     navCalculator: 'Tính Tài Nguyên',
+    navSkinGallery: 'Kho Ảnh Mod',
     navOfficialSite: 'Trang Chủ Game',
     navDiscordOfficial: 'Discord Chính Thức',
     navDiscordVn: 'Discord Cộng Đồng VN',
@@ -703,5 +750,27 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     heroScope16: 'Đồng đội cùng hàng dọc',
     heroScope17: 'Đồng đội',
     heroScope18: 'Ưu tiên hàng sau',
+    skinsTitle: 'Kho Ảnh Tham Khảo Mod Skin',
+    skinsSubtitle: 'Tổng hợp bộ skin mod chọn lọc của Du0ngVanBa0 cùng kho ảnh tướng phong cách khác. Bấm tải ngay ảnh PNG sắc nét để dùng trực tiếp trên Asset Studio.',
+    skinsSectionTab: 'Thư Viện Ảnh Tham Khảo',
+    skinsUnit: 'ảnh',
+    skinsColCustom: 'Du0ngVanBa0 Mod',
+    skinsColAlternate: 'Kho Tham Khảo',
+    skinsBadgeCustom: 'MOD',
+    skinsBadgeAlternate: 'ALT',
+    skinsSearchPlaceholder: 'Tìm tên tướng hoặc tên file (VD: Natsu, Erza, nazi6)...',
+    skinsEmptyTitle: 'Không tìm thấy ảnh phù hợp',
+    skinsEmptyDesc: 'Hãy thử đổi bộ sưu tập hoặc tìm bằng tên tướng khác.',
+    skinsPreviewBtn: 'Xem ảnh',
+    skinsDownloadBig: 'Tải Ảnh Toàn Thân (.png)',
+    skinsDownloadFace: 'Tải Avatar (.png)',
+    skinsDownloaded: 'Đã tải xuống!',
+    skinsFullBodyLabel: 'Toàn Thân (Full Body)',
+    skinsAvatarLabel: 'Avatar Đội Hình',
+    skinsGuideTitle: 'Cách dùng ảnh này để mod skin',
+    skinsGuideDesc: 'Bấm tải file PNG phía trên, mở MagicOnline Asset Studio trên máy tính, chọn tướng cần thay ở tab Tài Nguyên, kéo thả ảnh PNG vừa tải vào khung chỉnh sửa → Lưu → Xuất APK.',
+    skinsStudioBannerTitle: 'Muốn áp dụng ngay các ảnh skin này vào game?',
+    skinsStudioBannerDesc: 'Tải ảnh PNG từ kho bên dưới và dùng cùng MagicOnline Asset Studio (PC) — xem trước thẻ tướng 1:1, cắt ảnh trực tiếp và xuất APK 1 bấm.',
+    skinsOpenStudioCta: 'Tải Asset Studio (PC)',
   },
 };

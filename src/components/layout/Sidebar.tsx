@@ -4,6 +4,7 @@ import {
   Database,
   ExternalLink,
   Globe,
+  Palette,
   Trophy,
   Users,
   X,
@@ -11,7 +12,7 @@ import {
 import { useI18n } from '../../i18n/useI18n';
 import { DiscordIcon, FacebookIcon } from '../ui/BrandIcons';
 
-export type AppRoute = 'drops' | 'heroes' | 'rankings' | 'calculator';
+export type AppRoute = 'drops' | 'heroes' | 'rankings' | 'calculator' | 'skins';
 
 interface SidebarProps {
   activeRoute: AppRoute;
@@ -22,8 +23,9 @@ interface SidebarProps {
 
 interface MainNavItem {
   route: AppRoute;
-  labelKey: 'navDropDb' | 'navHeroesCodex' | 'navRankings' | 'navCalculator';
+  labelKey: 'navDropDb' | 'navHeroesCodex' | 'navRankings' | 'navCalculator' | 'navSkinGallery';
   icon: typeof Database;
+  badge?: string;
 }
 
 const MAIN_NAV: MainNavItem[] = [
@@ -31,6 +33,7 @@ const MAIN_NAV: MainNavItem[] = [
   { route: 'heroes', labelKey: 'navHeroesCodex', icon: Users },
   { route: 'rankings', labelKey: 'navRankings', icon: Trophy },
   { route: 'calculator', labelKey: 'navCalculator', icon: Calculator },
+  { route: 'skins', labelKey: 'navSkinGallery', icon: Palette, badge: 'MOD' },
 ];
 
 export function Sidebar({
@@ -95,9 +98,25 @@ export function Sidebar({
                     : 'text-text-secondary hover:bg-surface-hover hover:text-text-primary'
                 }`}
               >
-                <Icon className="h-5 w-5 shrink-0" />
-                <span className="truncate whitespace-nowrap opacity-100 transition-opacity duration-150 md:opacity-0 md:group-hover/nav:opacity-100">
-                  {t(item.labelKey)}
+                <span className="relative shrink-0">
+                  <Icon className="h-5 w-5" />
+                  {item.badge && !active && (
+                    <span className="absolute -right-1 -top-1 h-2 w-2 rounded-full bg-accent" />
+                  )}
+                </span>
+                <span className="flex flex-1 items-center justify-between gap-2 truncate whitespace-nowrap opacity-100 transition-opacity duration-150 md:opacity-0 md:group-hover/nav:opacity-100">
+                  <span className="truncate">{t(item.labelKey)}</span>
+                  {item.badge && (
+                    <span
+                      className={`rounded px-1.5 py-0.5 text-[9px] font-extrabold uppercase tracking-wider ${
+                        active
+                          ? 'bg-canvas/20 text-text-inverse'
+                          : 'bg-accent-soft text-accent'
+                      }`}
+                    >
+                      {item.badge}
+                    </span>
+                  )}
                 </span>
               </button>
             );
