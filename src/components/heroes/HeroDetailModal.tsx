@@ -33,10 +33,12 @@ export function HeroDetailModal({
 }: HeroDetailModalProps) {
   const { t } = useI18n();
   const [copied, setCopied] = useState(false);
+  const [evolvePlus, setEvolvePlus] = useState(0);
   const scrollRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
     setCopied(false);
+    setEvolvePlus(0);
     scrollRef.current?.scrollTo({ top: 0 });
   }, [hero?.id]);
 
@@ -59,7 +61,7 @@ export function HeroDetailModal({
   const handleCopy = async () => {
     try {
       await navigator.clipboard.writeText(
-        formatHeroPlainText(hero, careerLabel),
+        formatHeroPlainText(hero, careerLabel, evolvePlus),
       );
       setCopied(true);
       setTimeout(() => setCopied(false), 1800);
@@ -196,8 +198,16 @@ export function HeroDetailModal({
               </p>
             )}
 
-          <HeroSkillsSection hero={hero} />
-          <HeroAwakenRelations hero={hero} onJumpRole={onJumpRole} />
+          <HeroSkillsSection
+            hero={hero}
+            evolvePlus={evolvePlus}
+            onChangeEvolvePlus={setEvolvePlus}
+          />
+          <HeroAwakenRelations
+            hero={hero}
+            evolvePlus={evolvePlus}
+            onJumpRole={onJumpRole}
+          />
         </div>
       </div>
     </div>

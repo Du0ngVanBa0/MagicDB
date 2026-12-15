@@ -8,6 +8,7 @@ import type { HeroFullEntry } from '../../types/heroes';
 
 interface HeroAwakenRelationsProps {
   hero: HeroFullEntry;
+  evolvePlus: number;
   onJumpRole: (roleId: number) => void;
 }
 
@@ -22,6 +23,7 @@ function getAwakenTypeLabel(
 
 export function HeroAwakenRelations({
   hero,
+  evolvePlus,
   onJumpRole,
 }: HeroAwakenRelationsProps) {
   const { t } = useI18n();
@@ -41,7 +43,7 @@ export function HeroAwakenRelations({
         ) : (
           <div className="divide-y divide-border/70 overflow-hidden rounded-xl border border-border bg-canvas">
             {hero.awakens.map((a) => {
-              const unlocked = a.star <= hero.star;
+              const unlocked = hero.star * 10 + evolvePlus >= a.rawLv;
               return (
                 <div key={`${a.slot}-${a.id}`} className="p-3">
                   <div className="flex flex-wrap items-center gap-1.5">

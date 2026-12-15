@@ -186,6 +186,7 @@ export interface TranslationDict {
   heroAwakenShort: string;
   heroFateShort: string;
   heroFormsLabel: string;
+  heroEvolveLabel: string;
   heroDetailHint: string;
   heroCopyInfo: string;
   heroSecStats: string;
@@ -421,6 +422,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     heroAwakenShort: 'Awaken',
     heroFateShort: 'Fate',
     heroFormsLabel: 'Star Forms',
+    heroEvolveLabel: 'Evolve',
     heroDetailHint: 'Full stats, skills, Awaken & Fate bonds',
     heroCopyInfo: 'Copy Info',
     heroSecStats: 'Base Stats & Growth',
@@ -654,6 +656,7 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     heroAwakenShort: 'Awake',
     heroFateShort: 'Duyên',
     heroFormsLabel: 'Bậc sao',
+    heroEvolveLabel: 'Evolve',
     heroDetailHint: 'Chỉ số, kỹ năng, Awake & Kích duyên',
     heroCopyInfo: 'Sao chép',
     heroSecStats: 'Chỉ Số Cơ Bản & Tăng Trưởng',

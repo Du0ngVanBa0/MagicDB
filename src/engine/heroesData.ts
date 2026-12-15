@@ -193,18 +193,26 @@ export function formatStatusTag(
   return meta.length > 0 ? `${effect} (${meta.join(' · ')})` : effect;
 }
 
-export function formatGrowPerLv(rawGrow: number): string {
-  if (rawGrow % 10 === 0) return `${(rawGrow / 10).toLocaleString()}/lv`;
-  return `${(rawGrow / 10).toLocaleString(undefined, { minimumFractionDigits: 1, maximumFractionDigits: 1 })}/lv`;
+export function formatGrowPerLv(rawGrow: number, evolvePlus = 0): string {
+  const clamped = Math.max(0, Math.min(4, Math.trunc(evolvePlus)));
+  const scaled = rawGrow * (6 + clamped);
+  const val = scaled / 100;
+  const maxFrac = scaled % 100 === 0 ? 0 : scaled % 10 === 0 ? 1 : 2;
+  return `${val.toLocaleString(undefined, {
+    minimumFractionDigits: 0,
+    maximumFractionDigits: maxFrac,
+  })}/lv`;
 }
 
 export function formatHeroPlainText(
   hero: HeroFullEntry,
   careerLabel: string,
+  evolvePlus = 0,
 ): string {
   const lines: string[] = [];
+  const plusTag = evolvePlus > 0 ? ` +${evolvePlus}` : '';
   lines.push(
-    `${hero.name} (${hero.star}★ | ${hero.quality || '-'} | ${careerLabel})`,
+    `${hero.name} (${hero.star}★${plusTag} | ${hero.quality || '-'} | ${careerLabel})`,
   );
   lines.push(
     `ID: ${hero.id} | RoleID: ${hero.roleId} | ${hero.minStar}★-${hero.maxStar}★${hero.race ? ` | ${hero.race}` : ''}`,
@@ -214,7 +222,7 @@ export function formatHeroPlainText(
   }
   lines.push('');
   lines.push(
-    `HP: ${hero.hp.toLocaleString()} (+${formatGrowPerLv(hero.hpGrow)}) | ATK: ${hero.atk.toLocaleString()} (+${formatGrowPerLv(hero.atkGrow)}) | DEF: ${hero.def.toLocaleString()} (+${formatGrowPerLv(hero.defGrow)}) | Magic: ${hero.mp.toLocaleString()} (+${formatGrowPerLv(hero.mpGrow)})`,
+    `HP: ${hero.hp.toLocaleString()} (+${formatGrowPerLv(hero.hpGrow, evolvePlus)}) | ATK: ${hero.atk.toLocaleString()} (+${formatGrowPerLv(hero.atkGrow, evolvePlus)}) | DEF: ${hero.def.toLocaleString()} (+${formatGrowPerLv(hero.defGrow, evolvePlus)}) | Magic: ${hero.mp.toLocaleString()} (+${formatGrowPerLv(hero.mpGrow, evolvePlus)})`,
   );
   if (hero.ultimate) {
     const u = hero.ultimate;

@@ -10,58 +10,73 @@ import type { HeroFullEntry } from '../../types/heroes';
 
 interface HeroSkillsSectionProps {
   hero: HeroFullEntry;
+  evolvePlus: number;
+  onChangeEvolvePlus: (plus: number) => void;
 }
 
-function getScopeLabel(
-  scope: number,
-  party: number,
-  t: (k: keyof TranslationDict) => string,
-): string {
+const EVOLVE_STEPS = [0, 1, 2, 3, 4] as const;
+
+function getScopeLabel(scope: number, party: number, t: (k: keyof TranslationDict) => string) {
   const key = getHeroScopeKey(scope, party);
   return key ? t(key) : scope > 0 ? `#${scope}` : '';
 }
 
-function getUltTypeTag(
-  skillType: number,
-  t: (k: keyof TranslationDict) => string,
-): { label: string; cls: string } | null {
-  if (skillType === 2) {
-    return { label: t('heroSkillTypeHeal'), cls: 'bg-mode-normal-soft text-mode-normal' };
-  }
-  if (skillType === 3) {
-    return { label: t('heroSkillTypeBuff'), cls: 'bg-accent-soft text-accent' };
-  }
-  if (skillType === 4) {
-    return { label: t('heroSkillTypeControl'), cls: 'bg-mode-sss-soft text-mode-sss' };
-  }
+function getUltTypeTag(skillType: number, t: (k: keyof TranslationDict) => string) {
+  if (skillType === 2) return { label: t('heroSkillTypeHeal'), cls: 'bg-mode-normal-soft text-mode-normal' };
+  if (skillType === 3) return { label: t('heroSkillTypeBuff'), cls: 'bg-accent-soft text-accent' };
+  if (skillType === 4) return { label: t('heroSkillTypeControl'), cls: 'bg-mode-sss-soft text-mode-sss' };
   return null;
 }
 
-export function HeroSkillsSection({ hero }: HeroSkillsSectionProps) {
+export function HeroSkillsSection({ hero, evolvePlus, onChangeEvolvePlus }: HeroSkillsSectionProps) {
   const { t } = useI18n();
-
-  const secondaryStats: string[] = [];
-  if (hero.sp > 0) secondaryStats.push(`SP ${hero.sp}`);
-  if (hero.crit > 0) secondaryStats.push(`Crit ${formatPermille(hero.crit)}`);
-  if (hero.dodge > 0) secondaryStats.push(`Dodge ${formatPermille(hero.dodge)}`);
-  if (hero.hit > 0) secondaryStats.push(`Hit ${formatPermille(hero.hit)}`);
-  if (hero.block > 0) secondaryStats.push(`Block ${formatPermille(hero.block)}`);
-  if (hero.tough > 0) secondaryStats.push(`Tough ${formatPermille(hero.tough)}`);
-  if (hero.parry > 0) secondaryStats.push(`Parry ${formatPermille(hero.parry)}`);
+  const secondaryStats = [
+    hero.sp > 0 ? `SP ${hero.sp}` : '',
+    hero.crit > 0 ? `Crit ${formatPermille(hero.crit)}` : '',
+    hero.dodge > 0 ? `Dodge ${formatPermille(hero.dodge)}` : '',
+    hero.hit > 0 ? `Hit ${formatPermille(hero.hit)}` : '',
+    hero.block > 0 ? `Block ${formatPermille(hero.block)}` : '',
+    hero.tough > 0 ? `Tough ${formatPermille(hero.tough)}` : '',
+    hero.parry > 0 ? `Parry ${formatPermille(hero.parry)}` : '',
+  ].filter(Boolean);
 
   const ult = hero.ultimate;
   const ultTypeTag = ult ? getUltTypeTag(ult.skillType, t) : null;
   const ultStatus =
-    ult && ult.statusEffect && ult.statusChance > 0
+    ult?.statusEffect && ult.statusChance > 0
       ? formatStatusTag(ult.statusEffect, ult.statusChance, ult.statusRound)
       : '';
 
   return (
     <div className="space-y-4">
       <section className="space-y-2">
-        <h3 className="text-[11px] font-extrabold uppercase tracking-wider text-text-muted">
-          {t('heroSecStats')}
-        </h3>
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <h3 className="text-[11px] font-extrabold uppercase tracking-wider text-text-muted">
+            {t('heroSecStats')}
+          </h3>
+          <div className="flex items-center gap-1">
+            <span className="text-[11px] font-bold text-text-muted">
+              {t('heroEvolveLabel')}:
+            </span>
+            {EVOLVE_STEPS.map((step) => {
+              const active = step === evolvePlus;
+              return (
+                <button
+                  key={step}
+                  type="button"
+                  onClick={() => onChangeEvolvePlus(step)}
+                  className={`inline-flex h-6 min-w-[30px] cursor-pointer items-center justify-center rounded-md border px-1.5 font-mono text-[11px] font-bold transition-colors duration-150 focus-visible:outline-2 focus-visible:outline-accent ${
+                    active
+                      ? 'border-accent bg-accent text-text-inverse'
+                      : 'border-border bg-canvas text-text-secondary hover:border-border-hover hover:text-text-primary'
+                  }`}
+                >
+                  +{step}
+                </button>
+              );
+            })}
+          </div>
+        </div>
         <div className="grid grid-cols-2 gap-2">
           {[
             { label: 'HP', val: hero.hp, grow: hero.hpGrow, cls: 'text-rarity-2' },
@@ -74,7 +89,7 @@ export function HeroSkillsSection({ hero }: HeroSkillsSectionProps) {
               <div className="mt-0.5 font-mono text-sm font-bold text-text-primary">
                 {s.val.toLocaleString()}{' '}
                 <span className="text-xs font-semibold text-text-secondary">
-                  (+{formatGrowPerLv(s.grow)})
+                  (+{formatGrowPerLv(s.grow, evolvePlus)})
                 </span>
               </div>
             </div>
@@ -84,10 +99,7 @@ export function HeroSkillsSection({ hero }: HeroSkillsSectionProps) {
         {secondaryStats.length > 0 && (
           <div className="flex flex-wrap gap-1.5">
             {secondaryStats.map((pill) => (
-              <span
-                key={pill}
-                className="rounded-lg border border-border bg-canvas px-2 py-1 font-mono text-[11px] font-semibold text-text-secondary"
-              >
+              <span key={pill} className="rounded-lg border border-border bg-canvas px-2 py-1 font-mono text-[11px] font-semibold text-text-secondary">
                 {pill}
               </span>
             ))}
@@ -106,9 +118,7 @@ export function HeroSkillsSection({ hero }: HeroSkillsSectionProps) {
               <span className="rounded-md bg-mode-hard-soft px-2 py-0.5 text-[10px] font-extrabold uppercase text-mode-hard">
                 {t('heroSkillUltimate')}
               </span>
-              <span className="text-sm font-extrabold text-text-primary">
-                {ult.name}
-              </span>
+              <span className="text-sm font-extrabold text-text-primary">{ult.name}</span>
             </div>
             <div className="mt-1.5 flex flex-wrap gap-1.5 font-mono text-[11px]">
               {hero.sp > 0 && (
@@ -129,8 +139,7 @@ export function HeroSkillsSection({ hero }: HeroSkillsSectionProps) {
                       : 'bg-surface text-rarity-5'
                   }`}
                 >
-                  {ult.skillType === 2 ? t('heroSkillTypeHeal') : 'DMG'}{' '}
-                  {ult.base}%
+                  {ult.skillType === 2 ? t('heroSkillTypeHeal') : 'DMG'} {ult.base}%
                 </span>
               )}
               {ult.skillType !== 3 && (
@@ -149,11 +158,7 @@ export function HeroSkillsSection({ hero }: HeroSkillsSectionProps) {
                 </span>
               )}
             </div>
-            {ult.desc && (
-              <p className="mt-2 text-xs leading-relaxed text-text-secondary">
-                {ult.desc}
-              </p>
-            )}
+            {ult.desc && <p className="mt-2 text-xs leading-relaxed text-text-secondary">{ult.desc}</p>}
           </div>
         )}
 
@@ -163,9 +168,7 @@ export function HeroSkillsSection({ hero }: HeroSkillsSectionProps) {
               <span className="rounded-md bg-accent-soft px-2 py-0.5 text-[10px] font-extrabold uppercase text-accent">
                 {t('heroSkillTalent')}
               </span>
-              <span className="text-sm font-extrabold text-text-primary">
-                {hero.talent.name}
-              </span>
+              <span className="text-sm font-extrabold text-text-primary">{hero.talent.name}</span>
             </div>
             <div className="mt-1.5 flex flex-wrap gap-1.5 font-mono text-[11px]">
               {hero.talent.chance > 0 && (
@@ -187,11 +190,7 @@ export function HeroSkillsSection({ hero }: HeroSkillsSectionProps) {
                 </span>
               )}
             </div>
-            {hero.talent.desc && (
-              <p className="mt-2 text-xs leading-relaxed text-text-secondary">
-                {hero.talent.desc}
-              </p>
-            )}
+            {hero.talent.desc && <p className="mt-2 text-xs leading-relaxed text-text-secondary">{hero.talent.desc}</p>}
           </div>
         )}
 
@@ -201,18 +200,12 @@ export function HeroSkillsSection({ hero }: HeroSkillsSectionProps) {
               <span className="rounded-md bg-surface-elevated px-2 py-0.5 text-[10px] font-extrabold uppercase text-text-secondary">
                 {t('heroSkillNormal')}
               </span>
-              <span className="text-sm font-bold text-text-primary">
-                {hero.normal.name}
-              </span>
+              <span className="text-sm font-bold text-text-primary">{hero.normal.name}</span>
               <span className="rounded bg-rarity-6/12 px-2 py-0.5 font-mono text-[11px] font-bold text-rarity-6">
                 {t('heroScaleAtk')}
               </span>
             </div>
-            {hero.normal.desc && (
-              <p className="mt-1.5 text-xs leading-relaxed text-text-secondary">
-                {hero.normal.desc}
-              </p>
-            )}
+            {hero.normal.desc && <p className="mt-1.5 text-xs leading-relaxed text-text-secondary">{hero.normal.desc}</p>}
           </div>
         )}
       </section>
