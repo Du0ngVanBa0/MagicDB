@@ -1,6 +1,16 @@
 {
   "notifications": [
     {
+      "id": "2026-12-16-skins-10-pack2",
+      "date": "2026-12-16",
+      "titleVi": "Cập nhật Kho Ảnh Mod (+10 skin mới)",
+      "titleEn": "Mod Skin Gallery Updated (+10 New Skins)",
+      "bodyVi": "Vừa bổ sung thêm 10 ảnh mod mới vào kho (Erza ×3, Anna, Gray, Lucy, Mavis, Meredy, C.Lucy, C.Juvia). Bấm để xem và tải ngay!",
+      "bodyEn": "Just added 10 new modded artworks to the Skin Gallery (Erza ×3, Anna, Gray, Lucy, Mavis, Meredy, C.Lucy, C.Juvia). Click to browse & download!",
+      "targetRoute": "skins",
+      "targetAppAction": "open_skin_gallery"
+    },
+    {
       "id": "2026-12-16-skins-22-classic",
       "date": "2026-12-16",
       "titleVi": "Cập nhật Kho Ảnh Mod (+22 ảnh mới)",
