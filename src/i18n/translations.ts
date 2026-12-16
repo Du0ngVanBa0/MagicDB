@@ -20,6 +20,7 @@ export interface TranslationDict {
   navEquipment: string;
   navProps: string;
   navStudio: string;
+  navModApk: string;
   navSectionMain: string;
   navSectionCategories: string;
   navSectionTools: string;
@@ -256,6 +257,7 @@ export interface TranslationDict {
   skinsStudioBannerTitle: string;
   skinsStudioBannerDesc: string;
   skinsOpenStudioCta: string;
+  skinsOpenApkCta: string;
   skinsSortNewest: string;
   skinsSortNameDesc: string;
   notifTitle: string;
@@ -287,7 +289,8 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     navHeroes: 'Hero Cards',
     navEquipment: 'Equipment',
     navProps: 'Props & Materials',
-    navStudio: 'Asset Studio (PC)',
+    navStudio: 'Mod Game (PC)',
+    navModApk: 'Mod Game (APK)',
     navSectionMain: 'Database',
     navSectionCategories: 'Quick Filters',
     navSectionTools: 'Community',
@@ -523,7 +526,8 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     skinsGuideDesc: 'Download the PNG above, open MagicOnline Asset Studio on PC, select the hero in the Assets tab, drag & drop the PNG onto the editor canvas, click Save, and export your signed APK.',
     skinsStudioBannerTitle: 'Ready to mod skins into your game?',
     skinsStudioBannerDesc: 'Pick any reference PNG below and apply it in seconds with MagicOnline Asset Studio (PC) — 1:1 live preview, built-in cropper, and 1-click APK export.',
-    skinsOpenStudioCta: 'Download Asset Studio (PC)',
+    skinsOpenStudioCta: 'Mod Game (PC)',
+    skinsOpenApkCta: 'Mod Game (APK)',
     skinsSortNewest: 'New → Old',
     skinsSortNameDesc: 'Name (Z → A)',
     notifTitle: 'Notifications',
@@ -553,7 +557,8 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     navHeroes: 'Tướng Nguyên Con',
     navEquipment: 'Trang Bị',
     navProps: 'Đạo Cụ & Nguyên Liệu',
-    navStudio: 'Asset Studio (PC)',
+    navStudio: 'Mod Game (PC)',
+    navModApk: 'Mod Game (APK)',
     navSectionMain: 'Cơ Sở Dữ Liệu',
     navSectionCategories: 'Lọc Nhanh',
     navSectionTools: 'Cộng Đồng',
@@ -789,7 +794,8 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     skinsGuideDesc: 'Bấm tải file PNG phía trên, mở MagicOnline Asset Studio trên máy tính, chọn tướng cần thay ở tab Tài Nguyên, kéo thả ảnh PNG vừa tải vào khung chỉnh sửa → Lưu → Xuất APK.',
     skinsStudioBannerTitle: 'Muốn áp dụng ngay các ảnh skin này vào game?',
     skinsStudioBannerDesc: 'Tải ảnh PNG từ kho bên dưới và dùng cùng MagicOnline Asset Studio (PC) — xem trước thẻ tướng 1:1, cắt ảnh trực tiếp và xuất APK 1 bấm.',
-    skinsOpenStudioCta: 'Tải Asset Studio (PC)',
+    skinsOpenStudioCta: 'Mod Game (PC)',
+    skinsOpenApkCta: 'Mod Game (APK)',
     skinsSortNewest: 'Mới → Cũ',
     skinsSortNameDesc: 'Tên (Z → A)',
     notifTitle: 'Thông báo',

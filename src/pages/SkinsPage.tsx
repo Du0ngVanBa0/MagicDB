@@ -1,5 +1,6 @@
-import { ExternalLink, Palette } from 'lucide-react';
+import { ExternalLink, Monitor, Palette, Smartphone } from 'lucide-react';
 import { useEffect, useMemo, useState } from 'react';
+import { MOD_APK_DOWNLOAD_URL, MOD_PC_DOWNLOAD_URL } from '../config/appLinks';
 import { SkinCard } from '../components/skins/SkinCard';
 import { SkinFilterBar } from '../components/skins/SkinFilterBar';
 import { SkinPreviewModal } from '../components/skins/SkinPreviewModal';
@@ -71,18 +72,30 @@ export function SkinsPage() {
           title={t('skinsSectionTab')}
           icon={<Palette className="h-4 w-4" />}
           headerRight={
-            <div className="flex items-center gap-2.5">
+            <div className="flex flex-wrap items-center justify-end gap-2">
               <span className="font-mono text-xs font-bold text-text-secondary">
                 {filtered.length.toLocaleString()} {t('skinsUnit')}
               </span>
               <a
-                href="https://github.com/Du0ngVanBa0/MagicOnline-AssetStudio/releases/latest"
+                href={MOD_PC_DOWNLOAD_URL}
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex h-7 items-center gap-1 rounded-lg bg-accent px-2.5 text-[11px] font-extrabold text-text-inverse transition-colors duration-150 hover:bg-accent-hover"
               >
+                <Monitor className="h-3 w-3 shrink-0" />
                 <span className="hidden sm:inline">{t('skinsOpenStudioCta')}</span>
-                <span className="sm:hidden">Studio</span>
+                <span className="sm:hidden">PC</span>
+                <ExternalLink className="h-3 w-3 shrink-0" />
+              </a>
+              <a
+                href={MOD_APK_DOWNLOAD_URL}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex h-7 items-center gap-1 rounded-lg border border-accent/50 bg-accent-soft px-2.5 text-[11px] font-extrabold text-accent transition-colors duration-150 hover:bg-accent hover:text-text-inverse"
+              >
+                <Smartphone className="h-3 w-3 shrink-0" />
+                <span className="hidden sm:inline">{t('skinsOpenApkCta')}</span>
+                <span className="sm:hidden">APK</span>
                 <ExternalLink className="h-3 w-3 shrink-0" />
               </a>
             </div>

@@ -1,6 +1,16 @@
 {
   "notifications": [
     {
+      "id": "2026-12-16-skins-2-natsu-erza",
+      "date": "2026-12-16",
+      "titleVi": "Cập nhật Kho Ảnh Mod (+2 skin mới: Natsu & Erza)",
+      "titleEn": "Mod Skin Gallery Updated (+2 New Skins: Natsu & Erza)",
+      "bodyVi": "Vừa bổ sung thêm 2 skin mới cực nét cho Natsu và Erza (đã tách nền trong suốt kèm Avatar). Bấm để xem và tải ngay!",
+      "bodyEn": "Just added 2 crisp new transparent skins for Natsu and Erza (with matching Avatars). Click to preview & download!",
+      "targetRoute": "skins",
+      "targetAppAction": "open_skin_gallery"
+    },
+    {
       "id": "2026-12-16-skins-10-pack2",
       "date": "2026-12-16",
       "titleVi": "Cập nhật Kho Ảnh Mod (+10 skin mới)",
