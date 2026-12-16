@@ -67,9 +67,16 @@ export function SkinPreviewModal({ skin, onClose }: SkinPreviewModalProps) {
         {/* Header */}
         <div className="flex items-start justify-between gap-3 border-b border-border p-4 sm:p-5">
           <div className="min-w-0">
-            <h2 className="truncate text-base font-extrabold text-text-primary sm:text-lg">
-              {skin.name}
-            </h2>
+            <div className="flex flex-wrap items-center gap-2">
+              <h2 className="truncate text-base font-extrabold text-text-primary sm:text-lg">
+                {skin.name}
+              </h2>
+              {skin.isNew && (
+                <span className="rounded-md bg-mode-sss px-1.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-text-inverse">
+                  NEW
+                </span>
+              )}
+            </div>
             <p className="mt-1 font-mono text-xs text-text-muted">
               images/bigFace/{skin.fileKey} · {skin.w}×{skin.h}
             </p>

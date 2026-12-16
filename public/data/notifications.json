@@ -1,0 +1,14 @@
+{
+  "notifications": [
+    {
+      "id": "2026-12-16-skins-22-classic",
+      "date": "2026-12-16",
+      "titleVi": "Cập nhật Kho Ảnh Mod (+22 ảnh mới)",
+      "titleEn": "Mod Skin Gallery Updated (+22 Skins)",
+      "bodyVi": "Vừa cập nhật thêm 22 ảnh từ game gốc vào kho mod (Brandish, Laxus, Gray, Natsu, Lucy, Zeref, Erza, Wendy, Mavis...). Bấm để xem và tải ngay!",
+      "bodyEn": "Just added 22 classic original game artworks to the Mod Skin Gallery (Brandish, Laxus, Gray, Natsu, Lucy, Zeref, Erza, Wendy, Mavis...). Click to browse & download!",
+      "targetRoute": "skins",
+      "targetAppAction": "open_skin_gallery"
+    }
+  ]
+}

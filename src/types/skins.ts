@@ -12,6 +12,7 @@ export interface SkinRefEntry {
   hasFace: boolean;
   big: string;
   face: string;
+  isNew?: boolean;
 }
 
 export interface SkinsDataset {

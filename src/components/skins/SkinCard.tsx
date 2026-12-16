@@ -58,6 +58,12 @@ export const SkinCard = memo(function SkinCard({
           className="h-full w-full object-cover object-top"
         />
 
+        {skin.isNew && (
+          <span className="absolute left-2 top-2 rounded-md bg-mode-sss px-1.5 py-0.5 text-[10px] font-extrabold uppercase tracking-wider text-text-inverse shadow-sm">
+            NEW
+          </span>
+        )}
+
         {/* Mini avatar preview corner */}
         {skin.hasFace && skin.face && (
           <div className="absolute bottom-2 right-2 h-11 w-11 overflow-hidden rounded-lg border-2 border-surface bg-canvas shadow-md">

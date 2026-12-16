@@ -12,7 +12,7 @@ export function loadSkinsDataset(): Promise<SkinsDataset> {
   return cachedPromise;
 }
 
-export type SkinSortMode = 'name_asc' | 'name_desc';
+export type SkinSortMode = 'newest' | 'name_asc' | 'name_desc';
 
 export function filterAndSortSkins(
   skins: SkinRefEntry[],
@@ -26,6 +26,11 @@ export function filterAndSortSkins(
     ? skins.filter((s) => `${s.name} ${s.fileKey}`.toLowerCase().includes(q))
     : [...skins];
   list.sort((a, b) => {
+    if (opts.sort === 'newest') {
+      const na = a.isNew ? 1 : 0;
+      const nb = b.isNew ? 1 : 0;
+      if (na !== nb) return nb - na;
+    }
     const cmp = a.name.localeCompare(b.name, undefined, { sensitivity: 'base' });
     if (cmp !== 0) return opts.sort === 'name_desc' ? -cmp : cmp;
     return a.id.localeCompare(b.id);

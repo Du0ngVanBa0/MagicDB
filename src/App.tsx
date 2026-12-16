@@ -50,7 +50,10 @@ function AppShell() {
 
   return (
     <div className="min-h-dvh bg-canvas text-text-primary">
-      <TopBar onOpenMobileMenu={() => setMobileMenuOpen(true)} />
+      <TopBar
+        onOpenMobileMenu={() => setMobileMenuOpen(true)}
+        onSelectRoute={handleSelectRoute}
+      />
 
       <Sidebar
         activeRoute={activeRoute}

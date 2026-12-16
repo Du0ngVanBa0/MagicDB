@@ -1,6 +1,7 @@
-import { ArrowDownAZ, ArrowUpZA, Search, X } from 'lucide-react';
+import { ArrowDownUp, Search, X } from 'lucide-react';
 import type { SkinSortMode } from '../../engine/skinsData';
 import { useI18n } from '../../i18n/useI18n';
+import { SelectDropdown } from '../ui/SelectDropdown';
 
 interface SkinFilterBarProps {
   query: string;
@@ -40,31 +41,17 @@ export function SkinFilterBar({
         )}
       </div>
 
-      <div className="flex shrink-0 items-center gap-1.5">
-        <button
-          type="button"
-          onClick={() => onSortChange('name_asc')}
-          className={`inline-flex h-9 cursor-pointer items-center gap-1.5 rounded-xl border px-3 text-xs font-bold transition-colors duration-150 ${
-            sort === 'name_asc'
-              ? 'border-accent bg-accent text-text-inverse'
-              : 'border-border bg-canvas text-text-secondary hover:border-border-hover hover:text-text-primary'
-          }`}
-        >
-          <ArrowDownAZ className="h-4 w-4 shrink-0" />
-          <span>A → Z</span>
-        </button>
-        <button
-          type="button"
-          onClick={() => onSortChange('name_desc')}
-          className={`inline-flex h-9 cursor-pointer items-center gap-1.5 rounded-xl border px-3 text-xs font-bold transition-colors duration-150 ${
-            sort === 'name_desc'
-              ? 'border-accent bg-accent text-text-inverse'
-              : 'border-border bg-canvas text-text-secondary hover:border-border-hover hover:text-text-primary'
-          }`}
-        >
-          <ArrowUpZA className="h-4 w-4 shrink-0" />
-          <span>Z → A</span>
-        </button>
+      <div className="shrink-0">
+        <SelectDropdown<SkinSortMode>
+          value={sort}
+          onChange={onSortChange}
+          icon={<ArrowDownUp className="h-3.5 w-3.5" />}
+          options={[
+            { value: 'newest', label: t('skinsSortNewest') },
+            { value: 'name_asc', label: t('sortNameAsc') },
+            { value: 'name_desc', label: t('skinsSortNameDesc') },
+          ]}
+        />
       </div>
     </div>
   );

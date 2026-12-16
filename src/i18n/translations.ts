@@ -256,6 +256,15 @@ export interface TranslationDict {
   skinsStudioBannerTitle: string;
   skinsStudioBannerDesc: string;
   skinsOpenStudioCta: string;
+  skinsSortNewest: string;
+  skinsSortNameDesc: string;
+  notifTitle: string;
+  notifUnread: string;
+  notifRead: string;
+  notifMarkAllRead: string;
+  notifMarkRead: string;
+  notifMarkUnread: string;
+  notifEmpty: string;
 }
 
 export const TRANSLATIONS: Record<Locale, TranslationDict> = {
@@ -515,6 +524,15 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     skinsStudioBannerTitle: 'Ready to mod skins into your game?',
     skinsStudioBannerDesc: 'Pick any reference PNG below and apply it in seconds with MagicOnline Asset Studio (PC) — 1:1 live preview, built-in cropper, and 1-click APK export.',
     skinsOpenStudioCta: 'Download Asset Studio (PC)',
+    skinsSortNewest: 'New → Old',
+    skinsSortNameDesc: 'Name (Z → A)',
+    notifTitle: 'Notifications',
+    notifUnread: 'Unread',
+    notifRead: 'Read',
+    notifMarkAllRead: 'Mark all read',
+    notifMarkRead: 'Mark read',
+    notifMarkUnread: 'Mark unread',
+    notifEmpty: 'No notifications yet.',
   },
   vi: {
     brandTitle: 'MagicDB',
@@ -772,5 +790,14 @@ export const TRANSLATIONS: Record<Locale, TranslationDict> = {
     skinsStudioBannerTitle: 'Muốn áp dụng ngay các ảnh skin này vào game?',
     skinsStudioBannerDesc: 'Tải ảnh PNG từ kho bên dưới và dùng cùng MagicOnline Asset Studio (PC) — xem trước thẻ tướng 1:1, cắt ảnh trực tiếp và xuất APK 1 bấm.',
     skinsOpenStudioCta: 'Tải Asset Studio (PC)',
+    skinsSortNewest: 'Mới → Cũ',
+    skinsSortNameDesc: 'Tên (Z → A)',
+    notifTitle: 'Thông báo',
+    notifUnread: 'Chưa đọc',
+    notifRead: 'Đã đọc',
+    notifMarkAllRead: 'Đọc tất cả',
+    notifMarkRead: 'Đánh dấu đã đọc',
+    notifMarkUnread: 'Đánh dấu chưa đọc',
+    notifEmpty: 'Chưa có thông báo nào.',
   },
 };

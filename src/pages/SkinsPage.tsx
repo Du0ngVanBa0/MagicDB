@@ -19,7 +19,7 @@ export function SkinsPage() {
   const [error, setError] = useState<string | null>(null);
 
   const [query, setQuery] = useState('');
-  const [sort, setSort] = useState<SkinSortMode>('name_asc');
+  const [sort, setSort] = useState<SkinSortMode>('newest');
   const [page, setPage] = useState(1);
   const [pageSize, setPageSize] = useState(24);
   const [selected, setSelected] = useState<SkinRefEntry | null>(null);
