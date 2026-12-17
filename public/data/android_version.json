@@ -1,8 +1,8 @@
 {
-  "version": "1.0.0",
-  "apkUrl": "https://github.com/Du0ngVanBa0/MagicOnline-ModAndroid/releases/download/v1.0.0/MagicOnline-ModStudio-Android-v1.0.0.apk",
+  "version": "1.0.1",
+  "apkUrl": "https://github.com/Du0ngVanBa0/MagicOnline-ModAndroid/releases/download/v1.0.1/MagicOnline-ModStudio-Android-v1.0.1.apk",
   "fallbackUrl": "https://github.com/Du0ngVanBa0/MagicOnline-ModAndroid/releases/latest",
-  "notesVi": "Phiên bản đầu tiên của MagicOnline Mod Android: Mod Skin cảm ứng 1:1 (có vạch cắt đáy thẻ y=647, Fit/Fill/1:1, ngưỡng tách nền đen), Kho 257+ skin, Playlist BGM, Tra cứu Tướng & Ải rơi, xuất & ký APK trực tiếp trên điện thoại.",
-  "notesEn": "Initial release of MagicOnline Mod Android: 1:1 touch skin editor (plaque guide y=647, Fit/Fill/1:1, black-BG threshold), 257+ skin gallery, BGM playlist, Hero & Drop database, direct on-device APK export & signing.",
+  "notesVi": "Cập nhật v1.0.1: Đồng bộ Kho Ảnh Mod 289+ skin (+32 skin nhân vật mới từ FTM kèm nhãn NEW) & sửa toàn diện đóng gói + ký số APK trên mọi đời Android.",
+  "notesEn": "Update v1.0.1: Synced 289+ Mod Skin Gallery (+32 new FTM character skins tagged NEW) & universal APK export/signing across all Android versions.",
   "forceUpdate": true
 }

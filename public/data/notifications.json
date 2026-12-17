@@ -1,6 +1,16 @@
 {
   "notifications": [
     {
+      "id": "2026-12-18-skins-32-ftm",
+      "date": "2026-12-18",
+      "category": "skins",
+      "targetTab": "skins",
+      "titleVi": "Cập nhật +32 skin mod nhân vật mới (Selene, Ignia, Natsu, END, Gray, Erza...)",
+      "titleEn": "Added +32 new character mod skins (Selene, Ignia, Natsu, END, Gray, Erza...)",
+      "bodyVi": "Kho Ảnh Mod vừa bổ sung 32 skin nhân vật mới cực nét kèm nhãn NEW (tổng 289 skin). Nhấn để xem và tải PNG hoặc áp dụng 1 chạm!",
+      "bodyEn": "Mod Skin Gallery updated with 32 crisp new character skins tagged NEW (289 skins total). Click to preview, download PNG, or apply in 1 click!"
+    },
+    {
       "id": "2026-12-16-skins-2-natsu-erza",
       "date": "2026-12-16",
       "titleVi": "Cập nhật Kho Ảnh Mod (+2 skin mới: Natsu & Erza)",
