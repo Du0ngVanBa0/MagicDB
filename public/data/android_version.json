@@ -1,8 +1,8 @@
 {
-  "version": "1.0.1",
-  "apkUrl": "https://github.com/Du0ngVanBa0/MagicOnline-ModAndroid/releases/download/v1.0.1/MagicOnline-ModStudio-Android-v1.0.1.apk",
+  "version": "1.0.2",
+  "apkUrl": "https://github.com/Du0ngVanBa0/MagicOnline-ModAndroid/releases/download/v1.0.2/MagicOnline-ModStudio-Android-v1.0.2.apk",
   "fallbackUrl": "https://github.com/Du0ngVanBa0/MagicOnline-ModAndroid/releases/latest",
-  "notesVi": "Cập nhật v1.0.1: Đồng bộ Kho Ảnh Mod 289+ skin (+32 skin nhân vật mới từ FTM kèm nhãn NEW) & sửa toàn diện đóng gói + ký số APK trên mọi đời Android.",
-  "notesEn": "Update v1.0.1: Synced 289+ Mod Skin Gallery (+32 new FTM character skins tagged NEW) & universal APK export/signing across all Android versions.",
+  "notesVi": "Cập nhật v1.0.2:\n• Tách riêng từng bậc sao (5★, 6★, 7★) cho Misaki.\n• Tab Avatar (100×100): Tải lên tự do, thêm nút \"Từ chân dung\" để lấy ảnh nét từ Chân dung và tự zoom căn mặt.\n• Đổi nhãn \"Tải lên / Upload\" trực quan, hộp thoại cập nhật hiển thị đúng ngôn ngữ app và cuộn đầy đủ.",
+  "notesEn": "Update v1.0.2:\n• Split Misaki into individual star entries (5★, 6★, 7★).\n• Avatar (100×100) tab: Free Upload + \"From portrait\" button to pull high-res portrait and zoom clearly on the face.\n• Clearer \"Upload\" label & language-aware scrollable Update dialog.",
   "forceUpdate": true
 }
