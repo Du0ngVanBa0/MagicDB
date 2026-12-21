@@ -1,8 +1,8 @@
 {
-  "version": "1.0.7",
-  "apkUrl": "https://github.com/Du0ngVanBa0/MagicOnline-ModAndroid/releases/download/v1.0.7/MagicOnline-ModStudio-Android-v1.0.7.apk",
+  "version": "1.0.8",
+  "apkUrl": "https://github.com/Du0ngVanBa0/MagicOnline-ModAndroid/releases/download/v1.0.8/MagicOnline-ModStudio-Android-v1.0.8.apk",
   "fallbackUrl": "https://github.com/Du0ngVanBa0/MagicOnline-ModAndroid/releases/latest",
-  "notesVi": "Cập nhật v1.0.7:\n• Sửa lỗi cài đặt APK (Error code: -18) trên máy Vivo/Android bằng PackageInstaller Session & đường dẫn công khai Downloads/MagicOnlineMod.",
-  "notesEn": "Update v1.0.7:\n• Fixed APK installation path error (Error code: -18) on Vivo/Android devices using PackageInstaller Session & public Downloads/MagicOnlineMod URI fallback.",
+  "notesVi": "Cập nhật v1.0.8:\n• Sửa khởi chạy PackageInstaller.Session từ Activity đang mở & phát hiện xung đột chữ ký với bản Magic Online gốc kèm nút gỡ cài đặt nhanh.",
+  "notesEn": "Update v1.0.8:\n• Launch PackageInstaller.Session confirmation from the active foreground Activity & detect signature conflicts with the official Magic Online app with a 1-tap Uninstall prompt.",
   "forceUpdate": true
 }
