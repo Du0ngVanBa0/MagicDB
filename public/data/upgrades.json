@@ -1,1 +1,2848 @@
-{"evolveStars":[{"star":2,"topLevel":20,"updateGrowLevel":5,"updateTopCount":4,"updateTopLevelGold":30000,"updateStarGold":150000,"starCharacterCount":2,"combineFragmentCount":10,"combineGold":2000,"decomposeShards":0},{"star":3,"topLevel":40,"updateGrowLevel":5,"updateTopCount":4,"updateTopLevelGold":100000,"updateStarGold":500000,"starCharacterCount":2,"combineFragmentCount":20,"combineGold":5000,"decomposeShards":0},{"star":4,"topLevel":60,"updateGrowLevel":5,"updateTopCount":4,"updateTopLevelGold":200000,"updateStarGold":1000000,"starCharacterCount":2,"combineFragmentCount":30,"combineGold":20000,"decomposeShards":30},{"star":5,"topLevel":80,"updateGrowLevel":5,"updateTopCount":4,"updateTopLevelGold":1000000,"updateStarGold":5000000,"starCharacterCount":2,"combineFragmentCount":60,"combineGold":50000,"decomposeShards":360},{"star":6,"topLevel":100,"updateGrowLevel":5,"updateTopCount":4,"updateTopLevelGold":2000000,"updateStarGold":40000000,"starCharacterCount":3,"combineFragmentCount":100,"combineGold":100000,"decomposeShards":400},{"star":7,"topLevel":125,"updateGrowLevel":5,"updateTopCount":4,"updateTopLevelGold":8000000,"updateStarGold":0,"starCharacterCount":3,"combineFragmentCount":160,"combineGold":200000,"decomposeShards":400}],"equipStars":[{"star":2,"expRatios":[100,100,150],"updateGold":1000,"combineGold":5000,"decompose":0},{"star":3,"expRatios":[100,100,150],"updateGold":2000,"combineGold":10000,"decompose":10},{"star":4,"expRatios":[120,120,200],"updateGold":3000,"combineGold":20000,"decompose":50},{"star":5,"expRatios":[180,180,250],"updateGold":4000,"combineGold":50000,"decompose":200},{"star":6,"expRatios":[250,250,300],"updateGold":5000,"combineGold":100000,"decompose":1000},{"star":7,"expRatios":[400,400,500],"updateGold":8000,"combineGold":500000,"decompose":2000}],"magicTalents":[{"id":1,"name":"LIFE","stat":"HP","isTenthPct":false,"levels":[{"level":1,"gold":1000000,"stones":100,"reqLv":46,"val":1120},{"level":2,"gold":1100000,"stones":120,"reqLv":46,"val":1680},{"level":3,"gold":1200000,"stones":140,"reqLv":47,"val":2240},{"level":4,"gold":1300000,"stones":160,"reqLv":47,"val":2800},{"level":5,"gold":1400000,"stones":180,"reqLv":48,"val":3360},{"level":6,"gold":1500000,"stones":200,"reqLv":48,"val":3920},{"level":7,"gold":1600000,"stones":220,"reqLv":49,"val":4480},{"level":8,"gold":1700000,"stones":240,"reqLv":49,"val":5040},{"level":9,"gold":1800000,"stones":260,"reqLv":50,"val":5600},{"level":10,"gold":1900000,"stones":280,"reqLv":50,"val":6160},{"level":11,"gold":5000000,"stones":2000,"reqLv":51,"val":6720},{"level":12,"gold":6000000,"stones":2800,"reqLv":51,"val":7280},{"level":13,"gold":8000000,"stones":3600,"reqLv":52,"val":7840},{"level":14,"gold":10000000,"stones":4400,"reqLv":52,"val":8400},{"level":15,"gold":20000000,"stones":5200,"reqLv":53,"val":9960},{"level":16,"gold":30000000,"stones":6000,"reqLv":53,"val":11520},{"level":17,"gold":40000000,"stones":6800,"reqLv":54,"val":13080},{"level":18,"gold":50000000,"stones":7600,"reqLv":54,"val":14640},{"level":19,"gold":60000000,"stones":8400,"reqLv":55,"val":16200},{"level":20,"gold":70000000,"stones":9200,"reqLv":55,"val":17760}]},{"id":2,"name":"Defense","stat":"DEF","isTenthPct":false,"levels":[{"level":1,"gold":2000000,"stones":300,"reqLv":51,"val":70},{"level":2,"gold":2100000,"stones":320,"reqLv":51,"val":105},{"level":3,"gold":2200000,"stones":340,"reqLv":52,"val":140},{"level":4,"gold":2300000,"stones":360,"reqLv":52,"val":175},{"level":5,"gold":2400000,"stones":380,"reqLv":53,"val":210},{"level":6,"gold":2500000,"stones":400,"reqLv":53,"val":245},{"level":7,"gold":2600000,"stones":420,"reqLv":54,"val":280},{"level":8,"gold":2700000,"stones":440,"reqLv":54,"val":315},{"level":9,"gold":2800000,"stones":460,"reqLv":55,"val":350},{"level":10,"gold":2900000,"stones":480,"reqLv":55,"val":385},{"level":11,"gold":10000000,"stones":2000,"reqLv":56,"val":420},{"level":12,"gold":20000000,"stones":2800,"reqLv":56,"val":555},{"level":13,"gold":30000000,"stones":3600,"reqLv":57,"val":790},{"level":14,"gold":40000000,"stones":4400,"reqLv":57,"val":1025},{"level":15,"gold":50000000,"stones":5200,"reqLv":58,"val":1560},{"level":16,"gold":60000000,"stones":6200,"reqLv":58,"val":1800},{"level":17,"gold":70000000,"stones":7200,"reqLv":59,"val":2040},{"level":18,"gold":80000000,"stones":8200,"reqLv":59,"val":2280},{"level":19,"gold":90000000,"stones":9200,"reqLv":60,"val":2520},{"level":20,"gold":100000000,"stones":10200,"reqLv":60,"val":2760}]},{"id":3,"name":"Attack","stat":"ATK","isTenthPct":false,"levels":[{"level":1,"gold":3000000,"stones":500,"reqLv":56,"val":210},{"level":2,"gold":3200000,"stones":520,"reqLv":56,"val":315},{"level":3,"gold":3400000,"stones":540,"reqLv":57,"val":420},{"level":4,"gold":3600000,"stones":560,"reqLv":57,"val":525},{"level":5,"gold":3800000,"stones":580,"reqLv":58,"val":630},{"level":6,"gold":4000000,"stones":600,"reqLv":58,"val":735},{"level":7,"gold":4200000,"stones":620,"reqLv":59,"val":840},{"level":8,"gold":4400000,"stones":640,"reqLv":59,"val":945},{"level":9,"gold":4600000,"stones":660,"reqLv":60,"val":1050},{"level":10,"gold":4800000,"stones":680,"reqLv":60,"val":1155},{"level":11,"gold":20000000,"stones":3000,"reqLv":61,"val":1555},{"level":12,"gold":40000000,"stones":5000,"reqLv":61,"val":1955},{"level":13,"gold":60000000,"stones":7000,"reqLv":62,"val":2355},{"level":14,"gold":80000000,"stones":9000,"reqLv":62,"val":2755},{"level":15,"gold":100000000,"stones":11000,"reqLv":63,"val":3155},{"level":16,"gold":120000000,"stones":13000,"reqLv":63,"val":3555},{"level":17,"gold":140000000,"stones":15000,"reqLv":64,"val":3955},{"level":18,"gold":160000000,"stones":17000,"reqLv":64,"val":4355},{"level":19,"gold":180000000,"stones":19000,"reqLv":65,"val":4755},{"level":20,"gold":200000000,"stones":21000,"reqLv":65,"val":5155}]},{"id":4,"name":"Magic","stat":"MP","isTenthPct":false,"levels":[{"level":1,"gold":5000000,"stones":700,"reqLv":61,"val":210},{"level":2,"gold":5200000,"stones":720,"reqLv":61,"val":315},{"level":3,"gold":5400000,"stones":740,"reqLv":62,"val":420},{"level":4,"gold":5600000,"stones":760,"reqLv":62,"val":525},{"level":5,"gold":5800000,"stones":780,"reqLv":63,"val":630},{"level":6,"gold":6000000,"stones":800,"reqLv":63,"val":735},{"level":7,"gold":6200000,"stones":820,"reqLv":64,"val":840},{"level":8,"gold":6400000,"stones":840,"reqLv":64,"val":945},{"level":9,"gold":6600000,"stones":860,"reqLv":65,"val":1050},{"level":10,"gold":6800000,"stones":880,"reqLv":65,"val":1155},{"level":11,"gold":30000000,"stones":3000,"reqLv":66,"val":1555},{"level":12,"gold":50000000,"stones":5000,"reqLv":66,"val":1955},{"level":13,"gold":70000000,"stones":7000,"reqLv":67,"val":2355},{"level":14,"gold":90000000,"stones":9000,"reqLv":67,"val":2755},{"level":15,"gold":110000000,"stones":11000,"reqLv":68,"val":3155},{"level":16,"gold":130000000,"stones":14000,"reqLv":68,"val":3555},{"level":17,"gold":150000000,"stones":17000,"reqLv":69,"val":3955},{"level":18,"gold":170000000,"stones":20000,"reqLv":69,"val":4355},{"level":19,"gold":190000000,"stones":23000,"reqLv":70,"val":4755},{"level":20,"gold":210000000,"stones":26000,"reqLv":70,"val":5155}]},{"id":5,"name":"Violent","stat":"Crit","isTenthPct":true,"levels":[{"level":1,"gold":7000000,"stones":900,"reqLv":66,"val":20},{"level":2,"gold":7400000,"stones":920,"reqLv":66,"val":30},{"level":3,"gold":7800000,"stones":940,"reqLv":67,"val":40},{"level":4,"gold":8200000,"stones":960,"reqLv":67,"val":50},{"level":5,"gold":8600000,"stones":980,"reqLv":68,"val":60},{"level":6,"gold":9000000,"stones":1000,"reqLv":68,"val":70},{"level":7,"gold":9400000,"stones":1020,"reqLv":69,"val":80},{"level":8,"gold":9800000,"stones":1040,"reqLv":69,"val":90},{"level":9,"gold":10200000,"stones":1060,"reqLv":70,"val":100},{"level":10,"gold":10600000,"stones":1080,"reqLv":70,"val":110},{"level":11,"gold":30000000,"stones":3000,"reqLv":71,"val":125},{"level":12,"gold":50000000,"stones":5000,"reqLv":71,"val":140},{"level":13,"gold":70000000,"stones":7000,"reqLv":72,"val":155},{"level":14,"gold":90000000,"stones":9000,"reqLv":72,"val":170},{"level":15,"gold":110000000,"stones":11000,"reqLv":73,"val":185},{"level":16,"gold":130000000,"stones":15000,"reqLv":73,"val":200},{"level":17,"gold":150000000,"stones":19000,"reqLv":74,"val":215},{"level":18,"gold":170000000,"stones":23000,"reqLv":74,"val":230},{"level":19,"gold":190000000,"stones":27000,"reqLv":75,"val":245},{"level":20,"gold":210000000,"stones":31000,"reqLv":75,"val":260}]},{"id":6,"name":"Tough","stat":"Tenacity","isTenthPct":true,"levels":[{"level":1,"gold":11000000,"stones":1100,"reqLv":71,"val":20},{"level":2,"gold":11400000,"stones":1120,"reqLv":71,"val":30},{"level":3,"gold":11800000,"stones":1140,"reqLv":72,"val":40},{"level":4,"gold":12200000,"stones":1160,"reqLv":72,"val":50},{"level":5,"gold":12600000,"stones":1180,"reqLv":73,"val":60},{"level":6,"gold":13000000,"stones":1200,"reqLv":73,"val":70},{"level":7,"gold":13400000,"stones":1220,"reqLv":74,"val":80},{"level":8,"gold":13800000,"stones":1240,"reqLv":74,"val":90},{"level":9,"gold":14200000,"stones":1260,"reqLv":75,"val":100},{"level":10,"gold":14600000,"stones":1280,"reqLv":75,"val":110},{"level":11,"gold":30000000,"stones":3000,"reqLv":76,"val":120},{"level":12,"gold":50000000,"stones":5000,"reqLv":76,"val":130},{"level":13,"gold":70000000,"stones":7000,"reqLv":77,"val":140},{"level":14,"gold":90000000,"stones":9000,"reqLv":77,"val":150},{"level":15,"gold":110000000,"stones":11000,"reqLv":78,"val":160},{"level":16,"gold":130000000,"stones":16000,"reqLv":78,"val":170},{"level":17,"gold":150000000,"stones":21000,"reqLv":79,"val":180},{"level":18,"gold":170000000,"stones":26000,"reqLv":79,"val":190},{"level":19,"gold":190000000,"stones":31000,"reqLv":80,"val":200},{"level":20,"gold":210000000,"stones":36000,"reqLv":80,"val":210}]},{"id":7,"name":"Dodge","stat":"Dodge","isTenthPct":true,"levels":[{"level":1,"gold":15000000,"stones":1300,"reqLv":76,"val":20},{"level":2,"gold":16000000,"stones":1320,"reqLv":76,"val":30},{"level":3,"gold":17000000,"stones":1340,"reqLv":77,"val":40},{"level":4,"gold":18000000,"stones":1360,"reqLv":77,"val":50},{"level":5,"gold":19000000,"stones":1380,"reqLv":78,"val":60},{"level":6,"gold":20000000,"stones":1400,"reqLv":78,"val":70},{"level":7,"gold":21000000,"stones":1420,"reqLv":79,"val":80},{"level":8,"gold":22000000,"stones":1440,"reqLv":79,"val":90},{"level":9,"gold":23000000,"stones":1460,"reqLv":80,"val":100},{"level":10,"gold":24000000,"stones":1480,"reqLv":80,"val":110},{"level":11,"gold":30000000,"stones":3000,"reqLv":81,"val":120},{"level":12,"gold":50000000,"stones":5000,"reqLv":81,"val":130},{"level":13,"gold":70000000,"stones":7000,"reqLv":82,"val":140},{"level":14,"gold":90000000,"stones":9000,"reqLv":82,"val":150},{"level":15,"gold":110000000,"stones":11000,"reqLv":83,"val":160},{"level":16,"gold":130000000,"stones":16000,"reqLv":83,"val":170},{"level":17,"gold":150000000,"stones":21000,"reqLv":84,"val":180},{"level":18,"gold":170000000,"stones":26000,"reqLv":84,"val":190},{"level":19,"gold":190000000,"stones":31000,"reqLv":85,"val":200},{"level":20,"gold":210000000,"stones":36000,"reqLv":85,"val":210}]},{"id":8,"name":"Hit","stat":"Hit","isTenthPct":true,"levels":[{"level":1,"gold":25000000,"stones":1500,"reqLv":81,"val":20},{"level":2,"gold":26000000,"stones":1520,"reqLv":81,"val":30},{"level":3,"gold":27000000,"stones":1540,"reqLv":82,"val":40},{"level":4,"gold":28000000,"stones":1560,"reqLv":82,"val":50},{"level":5,"gold":29000000,"stones":1580,"reqLv":83,"val":60},{"level":6,"gold":30000000,"stones":1600,"reqLv":83,"val":70},{"level":7,"gold":31000000,"stones":1620,"reqLv":84,"val":80},{"level":8,"gold":32000000,"stones":1640,"reqLv":84,"val":90},{"level":9,"gold":33000000,"stones":1660,"reqLv":85,"val":100},{"level":10,"gold":34000000,"stones":1680,"reqLv":85,"val":110},{"level":11,"gold":40000000,"stones":3000,"reqLv":86,"val":120},{"level":12,"gold":60000000,"stones":5000,"reqLv":86,"val":130},{"level":13,"gold":80000000,"stones":7000,"reqLv":87,"val":140},{"level":14,"gold":100000000,"stones":9000,"reqLv":87,"val":150},{"level":15,"gold":120000000,"stones":11000,"reqLv":88,"val":160},{"level":16,"gold":140000000,"stones":17000,"reqLv":88,"val":190},{"level":17,"gold":160000000,"stones":23000,"reqLv":89,"val":220},{"level":18,"gold":180000000,"stones":29000,"reqLv":89,"val":250},{"level":19,"gold":200000000,"stones":35000,"reqLv":90,"val":280},{"level":20,"gold":220000000,"stones":41000,"reqLv":90,"val":310}]},{"id":9,"name":"Parry","stat":"Block","isTenthPct":true,"levels":[{"level":1,"gold":36000000,"stones":1700,"reqLv":86,"val":20},{"level":2,"gold":38000000,"stones":1720,"reqLv":86,"val":30},{"level":3,"gold":40000000,"stones":1740,"reqLv":87,"val":40},{"level":4,"gold":42000000,"stones":1760,"reqLv":87,"val":50},{"level":5,"gold":44000000,"stones":1780,"reqLv":88,"val":60},{"level":6,"gold":46000000,"stones":1800,"reqLv":88,"val":70},{"level":7,"gold":48000000,"stones":1820,"reqLv":89,"val":80},{"level":8,"gold":50000000,"stones":1840,"reqLv":89,"val":90},{"level":9,"gold":52000000,"stones":1860,"reqLv":90,"val":100},{"level":10,"gold":54000000,"stones":1880,"reqLv":90,"val":110},{"level":11,"gold":60000000,"stones":3000,"reqLv":91,"val":120},{"level":12,"gold":80000000,"stones":5000,"reqLv":91,"val":130},{"level":13,"gold":100000000,"stones":7000,"reqLv":92,"val":140},{"level":14,"gold":120000000,"stones":9000,"reqLv":92,"val":150},{"level":15,"gold":140000000,"stones":11000,"reqLv":93,"val":160},{"level":16,"gold":160000000,"stones":17000,"reqLv":93,"val":170},{"level":17,"gold":180000000,"stones":23000,"reqLv":94,"val":180},{"level":18,"gold":200000000,"stones":29000,"reqLv":94,"val":190},{"level":19,"gold":220000000,"stones":35000,"reqLv":95,"val":200},{"level":20,"gold":240000000,"stones":41000,"reqLv":95,"val":210}]},{"id":10,"name":"Penetrate","stat":"Penetrate","isTenthPct":true,"levels":[{"level":1,"gold":56000000,"stones":1900,"reqLv":91,"val":20},{"level":2,"gold":58000000,"stones":1920,"reqLv":91,"val":30},{"level":3,"gold":60000000,"stones":1940,"reqLv":92,"val":40},{"level":4,"gold":62000000,"stones":1960,"reqLv":92,"val":50},{"level":5,"gold":64000000,"stones":1980,"reqLv":93,"val":60},{"level":6,"gold":66000000,"stones":2000,"reqLv":93,"val":70},{"level":7,"gold":68000000,"stones":2020,"reqLv":94,"val":80},{"level":8,"gold":70000000,"stones":2040,"reqLv":94,"val":90},{"level":9,"gold":72000000,"stones":2060,"reqLv":95,"val":100},{"level":10,"gold":74000000,"stones":2080,"reqLv":95,"val":110},{"level":11,"gold":90000000,"stones":3000,"reqLv":96,"val":125},{"level":12,"gold":110000000,"stones":5000,"reqLv":96,"val":140},{"level":13,"gold":130000000,"stones":7000,"reqLv":97,"val":155},{"level":14,"gold":150000000,"stones":9000,"reqLv":97,"val":170},{"level":15,"gold":170000000,"stones":11000,"reqLv":98,"val":185},{"level":16,"gold":190000000,"stones":18000,"reqLv":98,"val":215},{"level":17,"gold":210000000,"stones":25000,"reqLv":99,"val":245},{"level":18,"gold":230000000,"stones":32000,"reqLv":99,"val":275},{"level":19,"gold":250000000,"stones":39000,"reqLv":100,"val":305},{"level":20,"gold":270000000,"stones":46000,"reqLv":100,"val":335}]},{"id":11,"name":"EXP","stat":"EXP","isTenthPct":true,"levels":[{"level":1,"gold":76000000,"stones":2100,"reqLv":96,"val":50},{"level":2,"gold":78000000,"stones":2120,"reqLv":96,"val":100},{"level":3,"gold":80000000,"stones":2140,"reqLv":97,"val":150},{"level":4,"gold":82000000,"stones":2160,"reqLv":97,"val":200},{"level":5,"gold":84000000,"stones":2180,"reqLv":98,"val":250},{"level":6,"gold":86000000,"stones":2200,"reqLv":98,"val":300},{"level":7,"gold":88000000,"stones":2220,"reqLv":99,"val":350},{"level":8,"gold":90000000,"stones":2240,"reqLv":99,"val":400},{"level":9,"gold":92000000,"stones":2260,"reqLv":100,"val":450},{"level":10,"gold":94000000,"stones":2280,"reqLv":100,"val":500},{"level":11,"gold":100000000,"stones":3000,"reqLv":101,"val":550},{"level":12,"gold":120000000,"stones":5000,"reqLv":101,"val":600},{"level":13,"gold":140000000,"stones":7000,"reqLv":102,"val":650},{"level":14,"gold":160000000,"stones":9000,"reqLv":102,"val":700},{"level":15,"gold":180000000,"stones":11000,"reqLv":103,"val":750},{"level":16,"gold":200000000,"stones":13000,"reqLv":103,"val":800},{"level":17,"gold":220000000,"stones":15000,"reqLv":104,"val":850},{"level":18,"gold":240000000,"stones":17000,"reqLv":104,"val":900},{"level":19,"gold":260000000,"stones":19000,"reqLv":105,"val":950},{"level":20,"gold":280000000,"stones":21000,"reqLv":105,"val":1000}]},{"id":12,"name":"Attack Gain","stat":"ATK %","isTenthPct":true,"levels":[{"level":1,"gold":96000000,"stones":2300,"reqLv":101,"val":90},{"level":2,"gold":98000000,"stones":2320,"reqLv":101,"val":120},{"level":3,"gold":100000000,"stones":2340,"reqLv":102,"val":150},{"level":4,"gold":110000000,"stones":2360,"reqLv":102,"val":180},{"level":5,"gold":120000000,"stones":2380,"reqLv":103,"val":210},{"level":6,"gold":130000000,"stones":2400,"reqLv":103,"val":240},{"level":7,"gold":140000000,"stones":2420,"reqLv":104,"val":270},{"level":8,"gold":150000000,"stones":2440,"reqLv":104,"val":300},{"level":9,"gold":160000000,"stones":2460,"reqLv":105,"val":330},{"level":10,"gold":170000000,"stones":2480,"reqLv":105,"val":360},{"level":11,"gold":200000000,"stones":3000,"reqLv":106,"val":390},{"level":12,"gold":220000000,"stones":6000,"reqLv":106,"val":420},{"level":13,"gold":240000000,"stones":9000,"reqLv":107,"val":450},{"level":14,"gold":260000000,"stones":12000,"reqLv":107,"val":480},{"level":15,"gold":280000000,"stones":15000,"reqLv":108,"val":510},{"level":16,"gold":300000000,"stones":23000,"reqLv":108,"val":540},{"level":17,"gold":320000000,"stones":31000,"reqLv":109,"val":570},{"level":18,"gold":340000000,"stones":39000,"reqLv":109,"val":600},{"level":19,"gold":360000000,"stones":47000,"reqLv":110,"val":630},{"level":20,"gold":380000000,"stones":55000,"reqLv":110,"val":660}]},{"id":13,"name":"Defense Gain","stat":"DEF %","isTenthPct":true,"levels":[{"level":1,"gold":180000000,"stones":2500,"reqLv":106,"val":90},{"level":2,"gold":190000000,"stones":2520,"reqLv":106,"val":120},{"level":3,"gold":200000000,"stones":2540,"reqLv":107,"val":150},{"level":4,"gold":210000000,"stones":2560,"reqLv":107,"val":180},{"level":5,"gold":220000000,"stones":2580,"reqLv":108,"val":210},{"level":6,"gold":230000000,"stones":2600,"reqLv":108,"val":240},{"level":7,"gold":240000000,"stones":2620,"reqLv":109,"val":270},{"level":8,"gold":250000000,"stones":2640,"reqLv":109,"val":300},{"level":9,"gold":260000000,"stones":2660,"reqLv":110,"val":330},{"level":10,"gold":270000000,"stones":2680,"reqLv":110,"val":360},{"level":11,"gold":300000000,"stones":4000,"reqLv":111,"val":390},{"level":12,"gold":320000000,"stones":7000,"reqLv":111,"val":420},{"level":13,"gold":340000000,"stones":10000,"reqLv":112,"val":450},{"level":14,"gold":360000000,"stones":13000,"reqLv":112,"val":480},{"level":15,"gold":380000000,"stones":16000,"reqLv":113,"val":510},{"level":16,"gold":400000000,"stones":25000,"reqLv":113,"val":540},{"level":17,"gold":420000000,"stones":34000,"reqLv":114,"val":570},{"level":18,"gold":440000000,"stones":43000,"reqLv":114,"val":600},{"level":19,"gold":460000000,"stones":52000,"reqLv":115,"val":630},{"level":20,"gold":480000000,"stones":61000,"reqLv":115,"val":660}]},{"id":14,"name":"Life Gain","stat":"HP %","isTenthPct":true,"levels":[{"level":1,"gold":280000000,"stones":2700,"reqLv":111,"val":90},{"level":2,"gold":290000000,"stones":2720,"reqLv":111,"val":120},{"level":3,"gold":300000000,"stones":2740,"reqLv":112,"val":150},{"level":4,"gold":310000000,"stones":2760,"reqLv":112,"val":180},{"level":5,"gold":320000000,"stones":2780,"reqLv":113,"val":210},{"level":6,"gold":330000000,"stones":2800,"reqLv":113,"val":240},{"level":7,"gold":340000000,"stones":2820,"reqLv":114,"val":270},{"level":8,"gold":350000000,"stones":2840,"reqLv":114,"val":300},{"level":9,"gold":360000000,"stones":2860,"reqLv":115,"val":330},{"level":10,"gold":370000000,"stones":2880,"reqLv":115,"val":360},{"level":11,"gold":380000000,"stones":4000,"reqLv":116,"val":390},{"level":12,"gold":390000000,"stones":7000,"reqLv":116,"val":420},{"level":13,"gold":400000000,"stones":10000,"reqLv":117,"val":450},{"level":14,"gold":410000000,"stones":13000,"reqLv":117,"val":480},{"level":15,"gold":420000000,"stones":16000,"reqLv":118,"val":510},{"level":16,"gold":430000000,"stones":25000,"reqLv":118,"val":540},{"level":17,"gold":440000000,"stones":34000,"reqLv":119,"val":570},{"level":18,"gold":450000000,"stones":43000,"reqLv":119,"val":600},{"level":19,"gold":460000000,"stones":52000,"reqLv":120,"val":630},{"level":20,"gold":470000000,"stones":61000,"reqLv":120,"val":660}]},{"id":15,"name":"Magic Gain","stat":"MP %","isTenthPct":true,"levels":[{"level":1,"gold":300000000,"stones":2900,"reqLv":116,"val":90},{"level":2,"gold":310000000,"stones":2920,"reqLv":116,"val":120},{"level":3,"gold":320000000,"stones":2940,"reqLv":117,"val":150},{"level":4,"gold":330000000,"stones":2960,"reqLv":117,"val":180},{"level":5,"gold":340000000,"stones":2980,"reqLv":118,"val":210},{"level":6,"gold":350000000,"stones":3000,"reqLv":118,"val":240},{"level":7,"gold":360000000,"stones":3020,"reqLv":119,"val":270},{"level":8,"gold":370000000,"stones":3040,"reqLv":119,"val":300},{"level":9,"gold":380000000,"stones":3060,"reqLv":120,"val":330},{"level":10,"gold":390000000,"stones":3080,"reqLv":120,"val":360},{"level":11,"gold":400000000,"stones":5000,"reqLv":121,"val":390},{"level":12,"gold":410000000,"stones":8000,"reqLv":121,"val":420},{"level":13,"gold":420000000,"stones":11000,"reqLv":122,"val":450},{"level":14,"gold":430000000,"stones":14000,"reqLv":122,"val":480},{"level":15,"gold":440000000,"stones":17000,"reqLv":123,"val":510},{"level":16,"gold":450000000,"stones":27000,"reqLv":123,"val":540},{"level":17,"gold":460000000,"stones":37000,"reqLv":124,"val":570},{"level":18,"gold":470000000,"stones":47000,"reqLv":124,"val":600},{"level":19,"gold":480000000,"stones":57000,"reqLv":125,"val":630},{"level":20,"gold":490000000,"stones":67000,"reqLv":125,"val":660}]}],"advance7Gold":[15440000,24656000,39401000,62994000,100743000,161120000,257760000,300000000,300000000,300000000,300000000,300000000,300000000,300000000,300000000,300000000,300000000,300000000,300000000,300000000,300000000,300000000,300000000,300000000,300000000],"refine":{"5":[{"rank":1,"stones":150,"gold":310000},{"rank":2,"stones":300,"gold":630000},{"rank":3,"stones":450,"gold":950000},{"rank":4,"stones":600,"gold":1260000},{"rank":5,"stones":750,"gold":1580000},{"rank":6,"stones":910,"gold":1900000},{"rank":7,"stones":1060,"gold":2220000},{"rank":8,"stones":1210,"gold":2530000},{"rank":9,"stones":1360,"gold":2850000}],"6":[{"rank":1,"stones":280,"gold":630000},{"rank":2,"stones":570,"gold":1270000},{"rank":3,"stones":860,"gold":1900000},{"rank":4,"stones":1150,"gold":2540000},{"rank":5,"stones":1440,"gold":3170000},{"rank":6,"stones":1730,"gold":3810000},{"rank":7,"stones":2020,"gold":4440000},{"rank":8,"stones":2310,"gold":5080000},{"rank":9,"stones":2590,"gold":5710000}],"7":[{"rank":1,"stones":2800,"gold":6300000},{"rank":2,"stones":5700,"gold":12700000},{"rank":3,"stones":8600,"gold":19000000},{"rank":4,"stones":11000,"gold":25400000},{"rank":5,"stones":14000,"gold":31700000},{"rank":6,"stones":17000,"gold":38100000},{"rank":7,"stones":20000,"gold":44400000},{"rank":8,"stones":23000,"gold":50800000},{"rank":9,"stones":25000,"gold":57100000}],"magicPerUnlock":{"stones":28000,"gold":63500000,"count":5}},"equip7Items":[{"id":11160001,"type":1,"name":"Sacred Ring","viName":"Nhẫn Thánh (HP)","icon":"equip7_ring.webp","statLabel":"HP","baseStat":5000,"growStat":1500,"magics":[{"slot":5,"id":500015,"en":"10% +Crit","vi":"+10% Tỉ lệ Bạo Kích"},{"slot":4,"id":500014,"en":"20% +Crit","vi":"+20% Tỉ lệ Bạo Kích"},{"slot":3,"id":500013,"en":"30% +Crit","vi":"+30% Tỉ lệ Bạo Kích"},{"slot":2,"id":500012,"en":"50% +Crit","vi":"+50% Tỉ lệ Bạo Kích"},{"slot":1,"id":500011,"en":"100% +Crit","vi":"+100% Tỉ lệ Bạo Kích"}]},{"id":11260001,"type":2,"name":"Sacred Sword","viName":"Kiếm Thánh (ATK)","icon":"equip7_sword.webp","statLabel":"ATK","baseStat":1000,"growStat":300,"magics":[{"slot":5,"id":500020,"en":"Increase 20% Crit damage","vi":"+20% Sát thương Bạo Kích"},{"slot":4,"id":500019,"en":"Increase 40% Crit damage","vi":"+40% Sát thương Bạo Kích"},{"slot":3,"id":500018,"en":"Ignore block","vi":"Bỏ qua Chặn Đòn"},{"slot":2,"id":500017,"en":"Ignore dodge","vi":"Bỏ qua Né Tránh"},{"slot":1,"id":500016,"en":"Ignore dodge and block","vi":"Bỏ qua Né Tránh & Chặn Đòn"}]},{"id":11360001,"type":3,"name":"Sacred Armor","viName":"Giáp Thánh (DEF)","icon":"equip7_armor.webp","statLabel":"DEF","baseStat":300,"growStat":100,"magics":[{"slot":5,"id":500025,"en":"Immunity to Unphysical attack","vi":"Miễn sát thương Phép (Phi vật lý)"},{"slot":4,"id":500024,"en":"Immunity to Forbidden magic","vi":"Miễn Cấm Thuật"},{"slot":3,"id":500023,"en":"Immunity to Frozen","vi":"Miễn Đóng Băng"},{"slot":2,"id":500022,"en":"Immunity to Stun","vi":"Miễn Choáng"},{"slot":1,"id":500021,"en":"Immunity to Debuff","vi":"Miễn toàn bộ Hiệu ứng bất lợi (Debuff)"}]}],"evolveCrystals":{"5":[2600,3250,3900,4550,5200],"6":[9330,11660,13990,16320,18660],"7":[27450,34310,41170,48040,0]},"evolveCopies":{"4":[0,0,0,0,1],"5":[1,1,1,1,2],"6":[1,1,1,1,3],"7":[1,1,1,1,0]}}
+{
+  "evolveStars": [
+    {
+      "star": 2,
+      "topLevel": 20,
+      "updateGrowLevel": 5,
+      "updateTopCount": 4,
+      "updateTopLevelGold": 30000,
+      "updateStarGold": 150000,
+      "starCharacterCount": 2,
+      "combineFragmentCount": 10,
+      "combineGold": 2000,
+      "decomposeShards": 0
+    },
+    {
+      "star": 3,
+      "topLevel": 40,
+      "updateGrowLevel": 5,
+      "updateTopCount": 4,
+      "updateTopLevelGold": 100000,
+      "updateStarGold": 500000,
+      "starCharacterCount": 2,
+      "combineFragmentCount": 20,
+      "combineGold": 5000,
+      "decomposeShards": 0
+    },
+    {
+      "star": 4,
+      "topLevel": 60,
+      "updateGrowLevel": 5,
+      "updateTopCount": 4,
+      "updateTopLevelGold": 200000,
+      "updateStarGold": 1000000,
+      "starCharacterCount": 2,
+      "combineFragmentCount": 30,
+      "combineGold": 20000,
+      "decomposeShards": 30
+    },
+    {
+      "star": 5,
+      "topLevel": 80,
+      "updateGrowLevel": 5,
+      "updateTopCount": 4,
+      "updateTopLevelGold": 1000000,
+      "updateStarGold": 5000000,
+      "starCharacterCount": 2,
+      "combineFragmentCount": 60,
+      "combineGold": 50000,
+      "decomposeShards": 360
+    },
+    {
+      "star": 6,
+      "topLevel": 100,
+      "updateGrowLevel": 5,
+      "updateTopCount": 4,
+      "updateTopLevelGold": 2000000,
+      "updateStarGold": 40000000,
+      "starCharacterCount": 3,
+      "combineFragmentCount": 100,
+      "combineGold": 100000,
+      "decomposeShards": 400
+    },
+    {
+      "star": 7,
+      "topLevel": 125,
+      "updateGrowLevel": 5,
+      "updateTopCount": 4,
+      "updateTopLevelGold": 8000000,
+      "updateStarGold": 0,
+      "starCharacterCount": 3,
+      "combineFragmentCount": 160,
+      "combineGold": 200000,
+      "decomposeShards": 400
+    }
+  ],
+  "equipStars": [
+    {
+      "star": 2,
+      "expRatios": [
+        100,
+        100,
+        150
+      ],
+      "updateGold": 1000,
+      "combineGold": 5000,
+      "decompose": 0
+    },
+    {
+      "star": 3,
+      "expRatios": [
+        100,
+        100,
+        150
+      ],
+      "updateGold": 2000,
+      "combineGold": 10000,
+      "decompose": 10
+    },
+    {
+      "star": 4,
+      "expRatios": [
+        120,
+        120,
+        200
+      ],
+      "updateGold": 3000,
+      "combineGold": 20000,
+      "decompose": 50
+    },
+    {
+      "star": 5,
+      "expRatios": [
+        180,
+        180,
+        250
+      ],
+      "updateGold": 4000,
+      "combineGold": 50000,
+      "decompose": 200
+    },
+    {
+      "star": 6,
+      "expRatios": [
+        250,
+        250,
+        300
+      ],
+      "updateGold": 5000,
+      "combineGold": 100000,
+      "decompose": 1000
+    },
+    {
+      "star": 7,
+      "expRatios": [
+        400,
+        400,
+        500
+      ],
+      "updateGold": 8000,
+      "combineGold": 500000,
+      "decompose": 2000
+    }
+  ],
+  "magicTalents": [
+    {
+      "id": 1,
+      "name": "LIFE",
+      "stat": "HP",
+      "isTenthPct": false,
+      "levels": [
+        {
+          "level": 1,
+          "gold": 1000000,
+          "stones": 100,
+          "reqLv": 46,
+          "val": 1120
+        },
+        {
+          "level": 2,
+          "gold": 1100000,
+          "stones": 120,
+          "reqLv": 46,
+          "val": 1680
+        },
+        {
+          "level": 3,
+          "gold": 1200000,
+          "stones": 140,
+          "reqLv": 47,
+          "val": 2240
+        },
+        {
+          "level": 4,
+          "gold": 1300000,
+          "stones": 160,
+          "reqLv": 47,
+          "val": 2800
+        },
+        {
+          "level": 5,
+          "gold": 1400000,
+          "stones": 180,
+          "reqLv": 48,
+          "val": 3360
+        },
+        {
+          "level": 6,
+          "gold": 1500000,
+          "stones": 200,
+          "reqLv": 48,
+          "val": 3920
+        },
+        {
+          "level": 7,
+          "gold": 1600000,
+          "stones": 220,
+          "reqLv": 49,
+          "val": 4480
+        },
+        {
+          "level": 8,
+          "gold": 1700000,
+          "stones": 240,
+          "reqLv": 49,
+          "val": 5040
+        },
+        {
+          "level": 9,
+          "gold": 1800000,
+          "stones": 260,
+          "reqLv": 50,
+          "val": 5600
+        },
+        {
+          "level": 10,
+          "gold": 1900000,
+          "stones": 280,
+          "reqLv": 50,
+          "val": 6160
+        },
+        {
+          "level": 11,
+          "gold": 5000000,
+          "stones": 2000,
+          "reqLv": 51,
+          "val": 6720
+        },
+        {
+          "level": 12,
+          "gold": 6000000,
+          "stones": 2800,
+          "reqLv": 51,
+          "val": 7280
+        },
+        {
+          "level": 13,
+          "gold": 8000000,
+          "stones": 3600,
+          "reqLv": 52,
+          "val": 7840
+        },
+        {
+          "level": 14,
+          "gold": 10000000,
+          "stones": 4400,
+          "reqLv": 52,
+          "val": 8400
+        },
+        {
+          "level": 15,
+          "gold": 20000000,
+          "stones": 5200,
+          "reqLv": 53,
+          "val": 9960
+        },
+        {
+          "level": 16,
+          "gold": 30000000,
+          "stones": 6000,
+          "reqLv": 53,
+          "val": 11520
+        },
+        {
+          "level": 17,
+          "gold": 40000000,
+          "stones": 6800,
+          "reqLv": 54,
+          "val": 13080
+        },
+        {
+          "level": 18,
+          "gold": 50000000,
+          "stones": 7600,
+          "reqLv": 54,
+          "val": 14640
+        },
+        {
+          "level": 19,
+          "gold": 60000000,
+          "stones": 8400,
+          "reqLv": 55,
+          "val": 16200
+        },
+        {
+          "level": 20,
+          "gold": 70000000,
+          "stones": 9200,
+          "reqLv": 55,
+          "val": 17760
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Defense",
+      "stat": "DEF",
+      "isTenthPct": false,
+      "levels": [
+        {
+          "level": 1,
+          "gold": 2000000,
+          "stones": 300,
+          "reqLv": 51,
+          "val": 70
+        },
+        {
+          "level": 2,
+          "gold": 2100000,
+          "stones": 320,
+          "reqLv": 51,
+          "val": 105
+        },
+        {
+          "level": 3,
+          "gold": 2200000,
+          "stones": 340,
+          "reqLv": 52,
+          "val": 140
+        },
+        {
+          "level": 4,
+          "gold": 2300000,
+          "stones": 360,
+          "reqLv": 52,
+          "val": 175
+        },
+        {
+          "level": 5,
+          "gold": 2400000,
+          "stones": 380,
+          "reqLv": 53,
+          "val": 210
+        },
+        {
+          "level": 6,
+          "gold": 2500000,
+          "stones": 400,
+          "reqLv": 53,
+          "val": 245
+        },
+        {
+          "level": 7,
+          "gold": 2600000,
+          "stones": 420,
+          "reqLv": 54,
+          "val": 280
+        },
+        {
+          "level": 8,
+          "gold": 2700000,
+          "stones": 440,
+          "reqLv": 54,
+          "val": 315
+        },
+        {
+          "level": 9,
+          "gold": 2800000,
+          "stones": 460,
+          "reqLv": 55,
+          "val": 350
+        },
+        {
+          "level": 10,
+          "gold": 2900000,
+          "stones": 480,
+          "reqLv": 55,
+          "val": 385
+        },
+        {
+          "level": 11,
+          "gold": 10000000,
+          "stones": 2000,
+          "reqLv": 56,
+          "val": 420
+        },
+        {
+          "level": 12,
+          "gold": 20000000,
+          "stones": 2800,
+          "reqLv": 56,
+          "val": 555
+        },
+        {
+          "level": 13,
+          "gold": 30000000,
+          "stones": 3600,
+          "reqLv": 57,
+          "val": 790
+        },
+        {
+          "level": 14,
+          "gold": 40000000,
+          "stones": 4400,
+          "reqLv": 57,
+          "val": 1025
+        },
+        {
+          "level": 15,
+          "gold": 50000000,
+          "stones": 5200,
+          "reqLv": 58,
+          "val": 1560
+        },
+        {
+          "level": 16,
+          "gold": 60000000,
+          "stones": 6200,
+          "reqLv": 58,
+          "val": 1800
+        },
+        {
+          "level": 17,
+          "gold": 70000000,
+          "stones": 7200,
+          "reqLv": 59,
+          "val": 2040
+        },
+        {
+          "level": 18,
+          "gold": 80000000,
+          "stones": 8200,
+          "reqLv": 59,
+          "val": 2280
+        },
+        {
+          "level": 19,
+          "gold": 90000000,
+          "stones": 9200,
+          "reqLv": 60,
+          "val": 2520
+        },
+        {
+          "level": 20,
+          "gold": 100000000,
+          "stones": 10200,
+          "reqLv": 60,
+          "val": 2760
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Attack",
+      "stat": "ATK",
+      "isTenthPct": false,
+      "levels": [
+        {
+          "level": 1,
+          "gold": 3000000,
+          "stones": 500,
+          "reqLv": 56,
+          "val": 210
+        },
+        {
+          "level": 2,
+          "gold": 3200000,
+          "stones": 520,
+          "reqLv": 56,
+          "val": 315
+        },
+        {
+          "level": 3,
+          "gold": 3400000,
+          "stones": 540,
+          "reqLv": 57,
+          "val": 420
+        },
+        {
+          "level": 4,
+          "gold": 3600000,
+          "stones": 560,
+          "reqLv": 57,
+          "val": 525
+        },
+        {
+          "level": 5,
+          "gold": 3800000,
+          "stones": 580,
+          "reqLv": 58,
+          "val": 630
+        },
+        {
+          "level": 6,
+          "gold": 4000000,
+          "stones": 600,
+          "reqLv": 58,
+          "val": 735
+        },
+        {
+          "level": 7,
+          "gold": 4200000,
+          "stones": 620,
+          "reqLv": 59,
+          "val": 840
+        },
+        {
+          "level": 8,
+          "gold": 4400000,
+          "stones": 640,
+          "reqLv": 59,
+          "val": 945
+        },
+        {
+          "level": 9,
+          "gold": 4600000,
+          "stones": 660,
+          "reqLv": 60,
+          "val": 1050
+        },
+        {
+          "level": 10,
+          "gold": 4800000,
+          "stones": 680,
+          "reqLv": 60,
+          "val": 1155
+        },
+        {
+          "level": 11,
+          "gold": 20000000,
+          "stones": 3000,
+          "reqLv": 61,
+          "val": 1555
+        },
+        {
+          "level": 12,
+          "gold": 40000000,
+          "stones": 5000,
+          "reqLv": 61,
+          "val": 1955
+        },
+        {
+          "level": 13,
+          "gold": 60000000,
+          "stones": 7000,
+          "reqLv": 62,
+          "val": 2355
+        },
+        {
+          "level": 14,
+          "gold": 80000000,
+          "stones": 9000,
+          "reqLv": 62,
+          "val": 2755
+        },
+        {
+          "level": 15,
+          "gold": 100000000,
+          "stones": 11000,
+          "reqLv": 63,
+          "val": 3155
+        },
+        {
+          "level": 16,
+          "gold": 120000000,
+          "stones": 13000,
+          "reqLv": 63,
+          "val": 3555
+        },
+        {
+          "level": 17,
+          "gold": 140000000,
+          "stones": 15000,
+          "reqLv": 64,
+          "val": 3955
+        },
+        {
+          "level": 18,
+          "gold": 160000000,
+          "stones": 17000,
+          "reqLv": 64,
+          "val": 4355
+        },
+        {
+          "level": 19,
+          "gold": 180000000,
+          "stones": 19000,
+          "reqLv": 65,
+          "val": 4755
+        },
+        {
+          "level": 20,
+          "gold": 200000000,
+          "stones": 21000,
+          "reqLv": 65,
+          "val": 5155
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Magic",
+      "stat": "MP",
+      "isTenthPct": false,
+      "levels": [
+        {
+          "level": 1,
+          "gold": 5000000,
+          "stones": 700,
+          "reqLv": 61,
+          "val": 210
+        },
+        {
+          "level": 2,
+          "gold": 5200000,
+          "stones": 720,
+          "reqLv": 61,
+          "val": 315
+        },
+        {
+          "level": 3,
+          "gold": 5400000,
+          "stones": 740,
+          "reqLv": 62,
+          "val": 420
+        },
+        {
+          "level": 4,
+          "gold": 5600000,
+          "stones": 760,
+          "reqLv": 62,
+          "val": 525
+        },
+        {
+          "level": 5,
+          "gold": 5800000,
+          "stones": 780,
+          "reqLv": 63,
+          "val": 630
+        },
+        {
+          "level": 6,
+          "gold": 6000000,
+          "stones": 800,
+          "reqLv": 63,
+          "val": 735
+        },
+        {
+          "level": 7,
+          "gold": 6200000,
+          "stones": 820,
+          "reqLv": 64,
+          "val": 840
+        },
+        {
+          "level": 8,
+          "gold": 6400000,
+          "stones": 840,
+          "reqLv": 64,
+          "val": 945
+        },
+        {
+          "level": 9,
+          "gold": 6600000,
+          "stones": 860,
+          "reqLv": 65,
+          "val": 1050
+        },
+        {
+          "level": 10,
+          "gold": 6800000,
+          "stones": 880,
+          "reqLv": 65,
+          "val": 1155
+        },
+        {
+          "level": 11,
+          "gold": 30000000,
+          "stones": 3000,
+          "reqLv": 66,
+          "val": 1555
+        },
+        {
+          "level": 12,
+          "gold": 50000000,
+          "stones": 5000,
+          "reqLv": 66,
+          "val": 1955
+        },
+        {
+          "level": 13,
+          "gold": 70000000,
+          "stones": 7000,
+          "reqLv": 67,
+          "val": 2355
+        },
+        {
+          "level": 14,
+          "gold": 90000000,
+          "stones": 9000,
+          "reqLv": 67,
+          "val": 2755
+        },
+        {
+          "level": 15,
+          "gold": 110000000,
+          "stones": 11000,
+          "reqLv": 68,
+          "val": 3155
+        },
+        {
+          "level": 16,
+          "gold": 130000000,
+          "stones": 14000,
+          "reqLv": 68,
+          "val": 3555
+        },
+        {
+          "level": 17,
+          "gold": 150000000,
+          "stones": 17000,
+          "reqLv": 69,
+          "val": 3955
+        },
+        {
+          "level": 18,
+          "gold": 170000000,
+          "stones": 20000,
+          "reqLv": 69,
+          "val": 4355
+        },
+        {
+          "level": 19,
+          "gold": 190000000,
+          "stones": 23000,
+          "reqLv": 70,
+          "val": 4755
+        },
+        {
+          "level": 20,
+          "gold": 210000000,
+          "stones": 26000,
+          "reqLv": 70,
+          "val": 5155
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Violent",
+      "stat": "Crit",
+      "isTenthPct": true,
+      "levels": [
+        {
+          "level": 1,
+          "gold": 7000000,
+          "stones": 900,
+          "reqLv": 66,
+          "val": 20
+        },
+        {
+          "level": 2,
+          "gold": 7400000,
+          "stones": 920,
+          "reqLv": 66,
+          "val": 30
+        },
+        {
+          "level": 3,
+          "gold": 7800000,
+          "stones": 940,
+          "reqLv": 67,
+          "val": 40
+        },
+        {
+          "level": 4,
+          "gold": 8200000,
+          "stones": 960,
+          "reqLv": 67,
+          "val": 50
+        },
+        {
+          "level": 5,
+          "gold": 8600000,
+          "stones": 980,
+          "reqLv": 68,
+          "val": 60
+        },
+        {
+          "level": 6,
+          "gold": 9000000,
+          "stones": 1000,
+          "reqLv": 68,
+          "val": 70
+        },
+        {
+          "level": 7,
+          "gold": 9400000,
+          "stones": 1020,
+          "reqLv": 69,
+          "val": 80
+        },
+        {
+          "level": 8,
+          "gold": 9800000,
+          "stones": 1040,
+          "reqLv": 69,
+          "val": 90
+        },
+        {
+          "level": 9,
+          "gold": 10200000,
+          "stones": 1060,
+          "reqLv": 70,
+          "val": 100
+        },
+        {
+          "level": 10,
+          "gold": 10600000,
+          "stones": 1080,
+          "reqLv": 70,
+          "val": 110
+        },
+        {
+          "level": 11,
+          "gold": 30000000,
+          "stones": 3000,
+          "reqLv": 71,
+          "val": 125
+        },
+        {
+          "level": 12,
+          "gold": 50000000,
+          "stones": 5000,
+          "reqLv": 71,
+          "val": 140
+        },
+        {
+          "level": 13,
+          "gold": 70000000,
+          "stones": 7000,
+          "reqLv": 72,
+          "val": 155
+        },
+        {
+          "level": 14,
+          "gold": 90000000,
+          "stones": 9000,
+          "reqLv": 72,
+          "val": 170
+        },
+        {
+          "level": 15,
+          "gold": 110000000,
+          "stones": 11000,
+          "reqLv": 73,
+          "val": 185
+        },
+        {
+          "level": 16,
+          "gold": 130000000,
+          "stones": 15000,
+          "reqLv": 73,
+          "val": 200
+        },
+        {
+          "level": 17,
+          "gold": 150000000,
+          "stones": 19000,
+          "reqLv": 74,
+          "val": 215
+        },
+        {
+          "level": 18,
+          "gold": 170000000,
+          "stones": 23000,
+          "reqLv": 74,
+          "val": 230
+        },
+        {
+          "level": 19,
+          "gold": 190000000,
+          "stones": 27000,
+          "reqLv": 75,
+          "val": 245
+        },
+        {
+          "level": 20,
+          "gold": 210000000,
+          "stones": 31000,
+          "reqLv": 75,
+          "val": 260
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Tough",
+      "stat": "Tenacity",
+      "isTenthPct": true,
+      "levels": [
+        {
+          "level": 1,
+          "gold": 11000000,
+          "stones": 1100,
+          "reqLv": 71,
+          "val": 20
+        },
+        {
+          "level": 2,
+          "gold": 11400000,
+          "stones": 1120,
+          "reqLv": 71,
+          "val": 30
+        },
+        {
+          "level": 3,
+          "gold": 11800000,
+          "stones": 1140,
+          "reqLv": 72,
+          "val": 40
+        },
+        {
+          "level": 4,
+          "gold": 12200000,
+          "stones": 1160,
+          "reqLv": 72,
+          "val": 50
+        },
+        {
+          "level": 5,
+          "gold": 12600000,
+          "stones": 1180,
+          "reqLv": 73,
+          "val": 60
+        },
+        {
+          "level": 6,
+          "gold": 13000000,
+          "stones": 1200,
+          "reqLv": 73,
+          "val": 70
+        },
+        {
+          "level": 7,
+          "gold": 13400000,
+          "stones": 1220,
+          "reqLv": 74,
+          "val": 80
+        },
+        {
+          "level": 8,
+          "gold": 13800000,
+          "stones": 1240,
+          "reqLv": 74,
+          "val": 90
+        },
+        {
+          "level": 9,
+          "gold": 14200000,
+          "stones": 1260,
+          "reqLv": 75,
+          "val": 100
+        },
+        {
+          "level": 10,
+          "gold": 14600000,
+          "stones": 1280,
+          "reqLv": 75,
+          "val": 110
+        },
+        {
+          "level": 11,
+          "gold": 30000000,
+          "stones": 3000,
+          "reqLv": 76,
+          "val": 120
+        },
+        {
+          "level": 12,
+          "gold": 50000000,
+          "stones": 5000,
+          "reqLv": 76,
+          "val": 130
+        },
+        {
+          "level": 13,
+          "gold": 70000000,
+          "stones": 7000,
+          "reqLv": 77,
+          "val": 140
+        },
+        {
+          "level": 14,
+          "gold": 90000000,
+          "stones": 9000,
+          "reqLv": 77,
+          "val": 150
+        },
+        {
+          "level": 15,
+          "gold": 110000000,
+          "stones": 11000,
+          "reqLv": 78,
+          "val": 160
+        },
+        {
+          "level": 16,
+          "gold": 130000000,
+          "stones": 16000,
+          "reqLv": 78,
+          "val": 170
+        },
+        {
+          "level": 17,
+          "gold": 150000000,
+          "stones": 21000,
+          "reqLv": 79,
+          "val": 180
+        },
+        {
+          "level": 18,
+          "gold": 170000000,
+          "stones": 26000,
+          "reqLv": 79,
+          "val": 190
+        },
+        {
+          "level": 19,
+          "gold": 190000000,
+          "stones": 31000,
+          "reqLv": 80,
+          "val": 200
+        },
+        {
+          "level": 20,
+          "gold": 210000000,
+          "stones": 36000,
+          "reqLv": 80,
+          "val": 210
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "name": "Dodge",
+      "stat": "Dodge",
+      "isTenthPct": true,
+      "levels": [
+        {
+          "level": 1,
+          "gold": 15000000,
+          "stones": 1300,
+          "reqLv": 76,
+          "val": 20
+        },
+        {
+          "level": 2,
+          "gold": 16000000,
+          "stones": 1320,
+          "reqLv": 76,
+          "val": 30
+        },
+        {
+          "level": 3,
+          "gold": 17000000,
+          "stones": 1340,
+          "reqLv": 77,
+          "val": 40
+        },
+        {
+          "level": 4,
+          "gold": 18000000,
+          "stones": 1360,
+          "reqLv": 77,
+          "val": 50
+        },
+        {
+          "level": 5,
+          "gold": 19000000,
+          "stones": 1380,
+          "reqLv": 78,
+          "val": 60
+        },
+        {
+          "level": 6,
+          "gold": 20000000,
+          "stones": 1400,
+          "reqLv": 78,
+          "val": 70
+        },
+        {
+          "level": 7,
+          "gold": 21000000,
+          "stones": 1420,
+          "reqLv": 79,
+          "val": 80
+        },
+        {
+          "level": 8,
+          "gold": 22000000,
+          "stones": 1440,
+          "reqLv": 79,
+          "val": 90
+        },
+        {
+          "level": 9,
+          "gold": 23000000,
+          "stones": 1460,
+          "reqLv": 80,
+          "val": 100
+        },
+        {
+          "level": 10,
+          "gold": 24000000,
+          "stones": 1480,
+          "reqLv": 80,
+          "val": 110
+        },
+        {
+          "level": 11,
+          "gold": 30000000,
+          "stones": 3000,
+          "reqLv": 81,
+          "val": 120
+        },
+        {
+          "level": 12,
+          "gold": 50000000,
+          "stones": 5000,
+          "reqLv": 81,
+          "val": 130
+        },
+        {
+          "level": 13,
+          "gold": 70000000,
+          "stones": 7000,
+          "reqLv": 82,
+          "val": 140
+        },
+        {
+          "level": 14,
+          "gold": 90000000,
+          "stones": 9000,
+          "reqLv": 82,
+          "val": 150
+        },
+        {
+          "level": 15,
+          "gold": 110000000,
+          "stones": 11000,
+          "reqLv": 83,
+          "val": 160
+        },
+        {
+          "level": 16,
+          "gold": 130000000,
+          "stones": 16000,
+          "reqLv": 83,
+          "val": 170
+        },
+        {
+          "level": 17,
+          "gold": 150000000,
+          "stones": 21000,
+          "reqLv": 84,
+          "val": 180
+        },
+        {
+          "level": 18,
+          "gold": 170000000,
+          "stones": 26000,
+          "reqLv": 84,
+          "val": 190
+        },
+        {
+          "level": 19,
+          "gold": 190000000,
+          "stones": 31000,
+          "reqLv": 85,
+          "val": 200
+        },
+        {
+          "level": 20,
+          "gold": 210000000,
+          "stones": 36000,
+          "reqLv": 85,
+          "val": 210
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "name": "Hit",
+      "stat": "Hit",
+      "isTenthPct": true,
+      "levels": [
+        {
+          "level": 1,
+          "gold": 25000000,
+          "stones": 1500,
+          "reqLv": 81,
+          "val": 20
+        },
+        {
+          "level": 2,
+          "gold": 26000000,
+          "stones": 1520,
+          "reqLv": 81,
+          "val": 30
+        },
+        {
+          "level": 3,
+          "gold": 27000000,
+          "stones": 1540,
+          "reqLv": 82,
+          "val": 40
+        },
+        {
+          "level": 4,
+          "gold": 28000000,
+          "stones": 1560,
+          "reqLv": 82,
+          "val": 50
+        },
+        {
+          "level": 5,
+          "gold": 29000000,
+          "stones": 1580,
+          "reqLv": 83,
+          "val": 60
+        },
+        {
+          "level": 6,
+          "gold": 30000000,
+          "stones": 1600,
+          "reqLv": 83,
+          "val": 70
+        },
+        {
+          "level": 7,
+          "gold": 31000000,
+          "stones": 1620,
+          "reqLv": 84,
+          "val": 80
+        },
+        {
+          "level": 8,
+          "gold": 32000000,
+          "stones": 1640,
+          "reqLv": 84,
+          "val": 90
+        },
+        {
+          "level": 9,
+          "gold": 33000000,
+          "stones": 1660,
+          "reqLv": 85,
+          "val": 100
+        },
+        {
+          "level": 10,
+          "gold": 34000000,
+          "stones": 1680,
+          "reqLv": 85,
+          "val": 110
+        },
+        {
+          "level": 11,
+          "gold": 40000000,
+          "stones": 3000,
+          "reqLv": 86,
+          "val": 120
+        },
+        {
+          "level": 12,
+          "gold": 60000000,
+          "stones": 5000,
+          "reqLv": 86,
+          "val": 130
+        },
+        {
+          "level": 13,
+          "gold": 80000000,
+          "stones": 7000,
+          "reqLv": 87,
+          "val": 140
+        },
+        {
+          "level": 14,
+          "gold": 100000000,
+          "stones": 9000,
+          "reqLv": 87,
+          "val": 150
+        },
+        {
+          "level": 15,
+          "gold": 120000000,
+          "stones": 11000,
+          "reqLv": 88,
+          "val": 160
+        },
+        {
+          "level": 16,
+          "gold": 140000000,
+          "stones": 17000,
+          "reqLv": 88,
+          "val": 190
+        },
+        {
+          "level": 17,
+          "gold": 160000000,
+          "stones": 23000,
+          "reqLv": 89,
+          "val": 220
+        },
+        {
+          "level": 18,
+          "gold": 180000000,
+          "stones": 29000,
+          "reqLv": 89,
+          "val": 250
+        },
+        {
+          "level": 19,
+          "gold": 200000000,
+          "stones": 35000,
+          "reqLv": 90,
+          "val": 280
+        },
+        {
+          "level": 20,
+          "gold": 220000000,
+          "stones": 41000,
+          "reqLv": 90,
+          "val": 310
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "name": "Parry",
+      "stat": "Block",
+      "isTenthPct": true,
+      "levels": [
+        {
+          "level": 1,
+          "gold": 36000000,
+          "stones": 1700,
+          "reqLv": 86,
+          "val": 20
+        },
+        {
+          "level": 2,
+          "gold": 38000000,
+          "stones": 1720,
+          "reqLv": 86,
+          "val": 30
+        },
+        {
+          "level": 3,
+          "gold": 40000000,
+          "stones": 1740,
+          "reqLv": 87,
+          "val": 40
+        },
+        {
+          "level": 4,
+          "gold": 42000000,
+          "stones": 1760,
+          "reqLv": 87,
+          "val": 50
+        },
+        {
+          "level": 5,
+          "gold": 44000000,
+          "stones": 1780,
+          "reqLv": 88,
+          "val": 60
+        },
+        {
+          "level": 6,
+          "gold": 46000000,
+          "stones": 1800,
+          "reqLv": 88,
+          "val": 70
+        },
+        {
+          "level": 7,
+          "gold": 48000000,
+          "stones": 1820,
+          "reqLv": 89,
+          "val": 80
+        },
+        {
+          "level": 8,
+          "gold": 50000000,
+          "stones": 1840,
+          "reqLv": 89,
+          "val": 90
+        },
+        {
+          "level": 9,
+          "gold": 52000000,
+          "stones": 1860,
+          "reqLv": 90,
+          "val": 100
+        },
+        {
+          "level": 10,
+          "gold": 54000000,
+          "stones": 1880,
+          "reqLv": 90,
+          "val": 110
+        },
+        {
+          "level": 11,
+          "gold": 60000000,
+          "stones": 3000,
+          "reqLv": 91,
+          "val": 120
+        },
+        {
+          "level": 12,
+          "gold": 80000000,
+          "stones": 5000,
+          "reqLv": 91,
+          "val": 130
+        },
+        {
+          "level": 13,
+          "gold": 100000000,
+          "stones": 7000,
+          "reqLv": 92,
+          "val": 140
+        },
+        {
+          "level": 14,
+          "gold": 120000000,
+          "stones": 9000,
+          "reqLv": 92,
+          "val": 150
+        },
+        {
+          "level": 15,
+          "gold": 140000000,
+          "stones": 11000,
+          "reqLv": 93,
+          "val": 160
+        },
+        {
+          "level": 16,
+          "gold": 160000000,
+          "stones": 17000,
+          "reqLv": 93,
+          "val": 170
+        },
+        {
+          "level": 17,
+          "gold": 180000000,
+          "stones": 23000,
+          "reqLv": 94,
+          "val": 180
+        },
+        {
+          "level": 18,
+          "gold": 200000000,
+          "stones": 29000,
+          "reqLv": 94,
+          "val": 190
+        },
+        {
+          "level": 19,
+          "gold": 220000000,
+          "stones": 35000,
+          "reqLv": 95,
+          "val": 200
+        },
+        {
+          "level": 20,
+          "gold": 240000000,
+          "stones": 41000,
+          "reqLv": 95,
+          "val": 210
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "name": "Penetrate",
+      "stat": "Penetrate",
+      "isTenthPct": true,
+      "levels": [
+        {
+          "level": 1,
+          "gold": 56000000,
+          "stones": 1900,
+          "reqLv": 91,
+          "val": 20
+        },
+        {
+          "level": 2,
+          "gold": 58000000,
+          "stones": 1920,
+          "reqLv": 91,
+          "val": 30
+        },
+        {
+          "level": 3,
+          "gold": 60000000,
+          "stones": 1940,
+          "reqLv": 92,
+          "val": 40
+        },
+        {
+          "level": 4,
+          "gold": 62000000,
+          "stones": 1960,
+          "reqLv": 92,
+          "val": 50
+        },
+        {
+          "level": 5,
+          "gold": 64000000,
+          "stones": 1980,
+          "reqLv": 93,
+          "val": 60
+        },
+        {
+          "level": 6,
+          "gold": 66000000,
+          "stones": 2000,
+          "reqLv": 93,
+          "val": 70
+        },
+        {
+          "level": 7,
+          "gold": 68000000,
+          "stones": 2020,
+          "reqLv": 94,
+          "val": 80
+        },
+        {
+          "level": 8,
+          "gold": 70000000,
+          "stones": 2040,
+          "reqLv": 94,
+          "val": 90
+        },
+        {
+          "level": 9,
+          "gold": 72000000,
+          "stones": 2060,
+          "reqLv": 95,
+          "val": 100
+        },
+        {
+          "level": 10,
+          "gold": 74000000,
+          "stones": 2080,
+          "reqLv": 95,
+          "val": 110
+        },
+        {
+          "level": 11,
+          "gold": 90000000,
+          "stones": 3000,
+          "reqLv": 96,
+          "val": 125
+        },
+        {
+          "level": 12,
+          "gold": 110000000,
+          "stones": 5000,
+          "reqLv": 96,
+          "val": 140
+        },
+        {
+          "level": 13,
+          "gold": 130000000,
+          "stones": 7000,
+          "reqLv": 97,
+          "val": 155
+        },
+        {
+          "level": 14,
+          "gold": 150000000,
+          "stones": 9000,
+          "reqLv": 97,
+          "val": 170
+        },
+        {
+          "level": 15,
+          "gold": 170000000,
+          "stones": 11000,
+          "reqLv": 98,
+          "val": 185
+        },
+        {
+          "level": 16,
+          "gold": 190000000,
+          "stones": 18000,
+          "reqLv": 98,
+          "val": 215
+        },
+        {
+          "level": 17,
+          "gold": 210000000,
+          "stones": 25000,
+          "reqLv": 99,
+          "val": 245
+        },
+        {
+          "level": 18,
+          "gold": 230000000,
+          "stones": 32000,
+          "reqLv": 99,
+          "val": 275
+        },
+        {
+          "level": 19,
+          "gold": 250000000,
+          "stones": 39000,
+          "reqLv": 100,
+          "val": 305
+        },
+        {
+          "level": 20,
+          "gold": 270000000,
+          "stones": 46000,
+          "reqLv": 100,
+          "val": 335
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "name": "EXP",
+      "stat": "EXP",
+      "isTenthPct": true,
+      "levels": [
+        {
+          "level": 1,
+          "gold": 76000000,
+          "stones": 2100,
+          "reqLv": 96,
+          "val": 50
+        },
+        {
+          "level": 2,
+          "gold": 78000000,
+          "stones": 2120,
+          "reqLv": 96,
+          "val": 100
+        },
+        {
+          "level": 3,
+          "gold": 80000000,
+          "stones": 2140,
+          "reqLv": 97,
+          "val": 150
+        },
+        {
+          "level": 4,
+          "gold": 82000000,
+          "stones": 2160,
+          "reqLv": 97,
+          "val": 200
+        },
+        {
+          "level": 5,
+          "gold": 84000000,
+          "stones": 2180,
+          "reqLv": 98,
+          "val": 250
+        },
+        {
+          "level": 6,
+          "gold": 86000000,
+          "stones": 2200,
+          "reqLv": 98,
+          "val": 300
+        },
+        {
+          "level": 7,
+          "gold": 88000000,
+          "stones": 2220,
+          "reqLv": 99,
+          "val": 350
+        },
+        {
+          "level": 8,
+          "gold": 90000000,
+          "stones": 2240,
+          "reqLv": 99,
+          "val": 400
+        },
+        {
+          "level": 9,
+          "gold": 92000000,
+          "stones": 2260,
+          "reqLv": 100,
+          "val": 450
+        },
+        {
+          "level": 10,
+          "gold": 94000000,
+          "stones": 2280,
+          "reqLv": 100,
+          "val": 500
+        },
+        {
+          "level": 11,
+          "gold": 100000000,
+          "stones": 3000,
+          "reqLv": 101,
+          "val": 550
+        },
+        {
+          "level": 12,
+          "gold": 120000000,
+          "stones": 5000,
+          "reqLv": 101,
+          "val": 600
+        },
+        {
+          "level": 13,
+          "gold": 140000000,
+          "stones": 7000,
+          "reqLv": 102,
+          "val": 650
+        },
+        {
+          "level": 14,
+          "gold": 160000000,
+          "stones": 9000,
+          "reqLv": 102,
+          "val": 700
+        },
+        {
+          "level": 15,
+          "gold": 180000000,
+          "stones": 11000,
+          "reqLv": 103,
+          "val": 750
+        },
+        {
+          "level": 16,
+          "gold": 200000000,
+          "stones": 13000,
+          "reqLv": 103,
+          "val": 800
+        },
+        {
+          "level": 17,
+          "gold": 220000000,
+          "stones": 15000,
+          "reqLv": 104,
+          "val": 850
+        },
+        {
+          "level": 18,
+          "gold": 240000000,
+          "stones": 17000,
+          "reqLv": 104,
+          "val": 900
+        },
+        {
+          "level": 19,
+          "gold": 260000000,
+          "stones": 19000,
+          "reqLv": 105,
+          "val": 950
+        },
+        {
+          "level": 20,
+          "gold": 280000000,
+          "stones": 21000,
+          "reqLv": 105,
+          "val": 1000
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "name": "Attack Gain",
+      "stat": "ATK %",
+      "isTenthPct": true,
+      "levels": [
+        {
+          "level": 1,
+          "gold": 96000000,
+          "stones": 2300,
+          "reqLv": 101,
+          "val": 90
+        },
+        {
+          "level": 2,
+          "gold": 98000000,
+          "stones": 2320,
+          "reqLv": 101,
+          "val": 120
+        },
+        {
+          "level": 3,
+          "gold": 100000000,
+          "stones": 2340,
+          "reqLv": 102,
+          "val": 150
+        },
+        {
+          "level": 4,
+          "gold": 110000000,
+          "stones": 2360,
+          "reqLv": 102,
+          "val": 180
+        },
+        {
+          "level": 5,
+          "gold": 120000000,
+          "stones": 2380,
+          "reqLv": 103,
+          "val": 210
+        },
+        {
+          "level": 6,
+          "gold": 130000000,
+          "stones": 2400,
+          "reqLv": 103,
+          "val": 240
+        },
+        {
+          "level": 7,
+          "gold": 140000000,
+          "stones": 2420,
+          "reqLv": 104,
+          "val": 270
+        },
+        {
+          "level": 8,
+          "gold": 150000000,
+          "stones": 2440,
+          "reqLv": 104,
+          "val": 300
+        },
+        {
+          "level": 9,
+          "gold": 160000000,
+          "stones": 2460,
+          "reqLv": 105,
+          "val": 330
+        },
+        {
+          "level": 10,
+          "gold": 170000000,
+          "stones": 2480,
+          "reqLv": 105,
+          "val": 360
+        },
+        {
+          "level": 11,
+          "gold": 200000000,
+          "stones": 3000,
+          "reqLv": 106,
+          "val": 390
+        },
+        {
+          "level": 12,
+          "gold": 220000000,
+          "stones": 6000,
+          "reqLv": 106,
+          "val": 420
+        },
+        {
+          "level": 13,
+          "gold": 240000000,
+          "stones": 9000,
+          "reqLv": 107,
+          "val": 450
+        },
+        {
+          "level": 14,
+          "gold": 260000000,
+          "stones": 12000,
+          "reqLv": 107,
+          "val": 480
+        },
+        {
+          "level": 15,
+          "gold": 280000000,
+          "stones": 15000,
+          "reqLv": 108,
+          "val": 510
+        },
+        {
+          "level": 16,
+          "gold": 300000000,
+          "stones": 23000,
+          "reqLv": 108,
+          "val": 540
+        },
+        {
+          "level": 17,
+          "gold": 320000000,
+          "stones": 31000,
+          "reqLv": 109,
+          "val": 570
+        },
+        {
+          "level": 18,
+          "gold": 340000000,
+          "stones": 39000,
+          "reqLv": 109,
+          "val": 600
+        },
+        {
+          "level": 19,
+          "gold": 360000000,
+          "stones": 47000,
+          "reqLv": 110,
+          "val": 630
+        },
+        {
+          "level": 20,
+          "gold": 380000000,
+          "stones": 55000,
+          "reqLv": 110,
+          "val": 660
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "name": "Defense Gain",
+      "stat": "DEF %",
+      "isTenthPct": true,
+      "levels": [
+        {
+          "level": 1,
+          "gold": 180000000,
+          "stones": 2500,
+          "reqLv": 106,
+          "val": 90
+        },
+        {
+          "level": 2,
+          "gold": 190000000,
+          "stones": 2520,
+          "reqLv": 106,
+          "val": 120
+        },
+        {
+          "level": 3,
+          "gold": 200000000,
+          "stones": 2540,
+          "reqLv": 107,
+          "val": 150
+        },
+        {
+          "level": 4,
+          "gold": 210000000,
+          "stones": 2560,
+          "reqLv": 107,
+          "val": 180
+        },
+        {
+          "level": 5,
+          "gold": 220000000,
+          "stones": 2580,
+          "reqLv": 108,
+          "val": 210
+        },
+        {
+          "level": 6,
+          "gold": 230000000,
+          "stones": 2600,
+          "reqLv": 108,
+          "val": 240
+        },
+        {
+          "level": 7,
+          "gold": 240000000,
+          "stones": 2620,
+          "reqLv": 109,
+          "val": 270
+        },
+        {
+          "level": 8,
+          "gold": 250000000,
+          "stones": 2640,
+          "reqLv": 109,
+          "val": 300
+        },
+        {
+          "level": 9,
+          "gold": 260000000,
+          "stones": 2660,
+          "reqLv": 110,
+          "val": 330
+        },
+        {
+          "level": 10,
+          "gold": 270000000,
+          "stones": 2680,
+          "reqLv": 110,
+          "val": 360
+        },
+        {
+          "level": 11,
+          "gold": 300000000,
+          "stones": 4000,
+          "reqLv": 111,
+          "val": 390
+        },
+        {
+          "level": 12,
+          "gold": 320000000,
+          "stones": 7000,
+          "reqLv": 111,
+          "val": 420
+        },
+        {
+          "level": 13,
+          "gold": 340000000,
+          "stones": 10000,
+          "reqLv": 112,
+          "val": 450
+        },
+        {
+          "level": 14,
+          "gold": 360000000,
+          "stones": 13000,
+          "reqLv": 112,
+          "val": 480
+        },
+        {
+          "level": 15,
+          "gold": 380000000,
+          "stones": 16000,
+          "reqLv": 113,
+          "val": 510
+        },
+        {
+          "level": 16,
+          "gold": 400000000,
+          "stones": 25000,
+          "reqLv": 113,
+          "val": 540
+        },
+        {
+          "level": 17,
+          "gold": 420000000,
+          "stones": 34000,
+          "reqLv": 114,
+          "val": 570
+        },
+        {
+          "level": 18,
+          "gold": 440000000,
+          "stones": 43000,
+          "reqLv": 114,
+          "val": 600
+        },
+        {
+          "level": 19,
+          "gold": 460000000,
+          "stones": 52000,
+          "reqLv": 115,
+          "val": 630
+        },
+        {
+          "level": 20,
+          "gold": 480000000,
+          "stones": 61000,
+          "reqLv": 115,
+          "val": 660
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "name": "Life Gain",
+      "stat": "HP %",
+      "isTenthPct": true,
+      "levels": [
+        {
+          "level": 1,
+          "gold": 280000000,
+          "stones": 2700,
+          "reqLv": 111,
+          "val": 90
+        },
+        {
+          "level": 2,
+          "gold": 290000000,
+          "stones": 2720,
+          "reqLv": 111,
+          "val": 120
+        },
+        {
+          "level": 3,
+          "gold": 300000000,
+          "stones": 2740,
+          "reqLv": 112,
+          "val": 150
+        },
+        {
+          "level": 4,
+          "gold": 310000000,
+          "stones": 2760,
+          "reqLv": 112,
+          "val": 180
+        },
+        {
+          "level": 5,
+          "gold": 320000000,
+          "stones": 2780,
+          "reqLv": 113,
+          "val": 210
+        },
+        {
+          "level": 6,
+          "gold": 330000000,
+          "stones": 2800,
+          "reqLv": 113,
+          "val": 240
+        },
+        {
+          "level": 7,
+          "gold": 340000000,
+          "stones": 2820,
+          "reqLv": 114,
+          "val": 270
+        },
+        {
+          "level": 8,
+          "gold": 350000000,
+          "stones": 2840,
+          "reqLv": 114,
+          "val": 300
+        },
+        {
+          "level": 9,
+          "gold": 360000000,
+          "stones": 2860,
+          "reqLv": 115,
+          "val": 330
+        },
+        {
+          "level": 10,
+          "gold": 370000000,
+          "stones": 2880,
+          "reqLv": 115,
+          "val": 360
+        },
+        {
+          "level": 11,
+          "gold": 380000000,
+          "stones": 4000,
+          "reqLv": 116,
+          "val": 390
+        },
+        {
+          "level": 12,
+          "gold": 390000000,
+          "stones": 7000,
+          "reqLv": 116,
+          "val": 420
+        },
+        {
+          "level": 13,
+          "gold": 400000000,
+          "stones": 10000,
+          "reqLv": 117,
+          "val": 450
+        },
+        {
+          "level": 14,
+          "gold": 410000000,
+          "stones": 13000,
+          "reqLv": 117,
+          "val": 480
+        },
+        {
+          "level": 15,
+          "gold": 420000000,
+          "stones": 16000,
+          "reqLv": 118,
+          "val": 510
+        },
+        {
+          "level": 16,
+          "gold": 430000000,
+          "stones": 25000,
+          "reqLv": 118,
+          "val": 540
+        },
+        {
+          "level": 17,
+          "gold": 440000000,
+          "stones": 34000,
+          "reqLv": 119,
+          "val": 570
+        },
+        {
+          "level": 18,
+          "gold": 450000000,
+          "stones": 43000,
+          "reqLv": 119,
+          "val": 600
+        },
+        {
+          "level": 19,
+          "gold": 460000000,
+          "stones": 52000,
+          "reqLv": 120,
+          "val": 630
+        },
+        {
+          "level": 20,
+          "gold": 470000000,
+          "stones": 61000,
+          "reqLv": 120,
+          "val": 660
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "name": "Magic Gain",
+      "stat": "MP %",
+      "isTenthPct": true,
+      "levels": [
+        {
+          "level": 1,
+          "gold": 300000000,
+          "stones": 2900,
+          "reqLv": 116,
+          "val": 90
+        },
+        {
+          "level": 2,
+          "gold": 310000000,
+          "stones": 2920,
+          "reqLv": 116,
+          "val": 120
+        },
+        {
+          "level": 3,
+          "gold": 320000000,
+          "stones": 2940,
+          "reqLv": 117,
+          "val": 150
+        },
+        {
+          "level": 4,
+          "gold": 330000000,
+          "stones": 2960,
+          "reqLv": 117,
+          "val": 180
+        },
+        {
+          "level": 5,
+          "gold": 340000000,
+          "stones": 2980,
+          "reqLv": 118,
+          "val": 210
+        },
+        {
+          "level": 6,
+          "gold": 350000000,
+          "stones": 3000,
+          "reqLv": 118,
+          "val": 240
+        },
+        {
+          "level": 7,
+          "gold": 360000000,
+          "stones": 3020,
+          "reqLv": 119,
+          "val": 270
+        },
+        {
+          "level": 8,
+          "gold": 370000000,
+          "stones": 3040,
+          "reqLv": 119,
+          "val": 300
+        },
+        {
+          "level": 9,
+          "gold": 380000000,
+          "stones": 3060,
+          "reqLv": 120,
+          "val": 330
+        },
+        {
+          "level": 10,
+          "gold": 390000000,
+          "stones": 3080,
+          "reqLv": 120,
+          "val": 360
+        },
+        {
+          "level": 11,
+          "gold": 400000000,
+          "stones": 5000,
+          "reqLv": 121,
+          "val": 390
+        },
+        {
+          "level": 12,
+          "gold": 410000000,
+          "stones": 8000,
+          "reqLv": 121,
+          "val": 420
+        },
+        {
+          "level": 13,
+          "gold": 420000000,
+          "stones": 11000,
+          "reqLv": 122,
+          "val": 450
+        },
+        {
+          "level": 14,
+          "gold": 430000000,
+          "stones": 14000,
+          "reqLv": 122,
+          "val": 480
+        },
+        {
+          "level": 15,
+          "gold": 440000000,
+          "stones": 17000,
+          "reqLv": 123,
+          "val": 510
+        },
+        {
+          "level": 16,
+          "gold": 450000000,
+          "stones": 27000,
+          "reqLv": 123,
+          "val": 540
+        },
+        {
+          "level": 17,
+          "gold": 460000000,
+          "stones": 37000,
+          "reqLv": 124,
+          "val": 570
+        },
+        {
+          "level": 18,
+          "gold": 470000000,
+          "stones": 47000,
+          "reqLv": 124,
+          "val": 600
+        },
+        {
+          "level": 19,
+          "gold": 480000000,
+          "stones": 57000,
+          "reqLv": 125,
+          "val": 630
+        },
+        {
+          "level": 20,
+          "gold": 490000000,
+          "stones": 67000,
+          "reqLv": 125,
+          "val": 660
+        }
+      ]
+    }
+  ],
+  "advance7Gold": [
+    15440000,
+    24656000,
+    39401000,
+    62994000,
+    100743000,
+    161120000,
+    257760000,
+    300000000,
+    300000000,
+    300000000,
+    300000000,
+    300000000,
+    300000000,
+    300000000,
+    300000000,
+    300000000,
+    300000000,
+    300000000,
+    300000000,
+    300000000,
+    300000000,
+    300000000,
+    300000000,
+    300000000,
+    300000000
+  ],
+  "refine": {
+    "5": [
+      {
+        "rank": 1,
+        "stones": 150,
+        "gold": 310000
+      },
+      {
+        "rank": 2,
+        "stones": 300,
+        "gold": 630000
+      },
+      {
+        "rank": 3,
+        "stones": 450,
+        "gold": 950000
+      },
+      {
+        "rank": 4,
+        "stones": 600,
+        "gold": 1260000
+      },
+      {
+        "rank": 5,
+        "stones": 750,
+        "gold": 1580000
+      },
+      {
+        "rank": 6,
+        "stones": 910,
+        "gold": 1900000
+      },
+      {
+        "rank": 7,
+        "stones": 1060,
+        "gold": 2220000
+      },
+      {
+        "rank": 8,
+        "stones": 1210,
+        "gold": 2530000
+      },
+      {
+        "rank": 9,
+        "stones": 1360,
+        "gold": 2850000
+      }
+    ],
+    "6": [
+      {
+        "rank": 1,
+        "stones": 280,
+        "gold": 630000
+      },
+      {
+        "rank": 2,
+        "stones": 570,
+        "gold": 1270000
+      },
+      {
+        "rank": 3,
+        "stones": 860,
+        "gold": 1900000
+      },
+      {
+        "rank": 4,
+        "stones": 1150,
+        "gold": 2540000
+      },
+      {
+        "rank": 5,
+        "stones": 1440,
+        "gold": 3170000
+      },
+      {
+        "rank": 6,
+        "stones": 1730,
+        "gold": 3810000
+      },
+      {
+        "rank": 7,
+        "stones": 2020,
+        "gold": 4440000
+      },
+      {
+        "rank": 8,
+        "stones": 2310,
+        "gold": 5080000
+      },
+      {
+        "rank": 9,
+        "stones": 2590,
+        "gold": 5710000
+      }
+    ],
+    "7": [
+      {
+        "rank": 1,
+        "stones": 2800,
+        "gold": 6300000
+      },
+      {
+        "rank": 2,
+        "stones": 5700,
+        "gold": 12700000
+      },
+      {
+        "rank": 3,
+        "stones": 8600,
+        "gold": 19000000
+      },
+      {
+        "rank": 4,
+        "stones": 11000,
+        "gold": 25400000
+      },
+      {
+        "rank": 5,
+        "stones": 14000,
+        "gold": 31700000
+      },
+      {
+        "rank": 6,
+        "stones": 17000,
+        "gold": 38100000
+      },
+      {
+        "rank": 7,
+        "stones": 20000,
+        "gold": 44400000
+      },
+      {
+        "rank": 8,
+        "stones": 23000,
+        "gold": 50800000
+      },
+      {
+        "rank": 9,
+        "stones": 25000,
+        "gold": 57100000
+      }
+    ],
+    "magicPerUnlock": {
+      "stones": 28000,
+      "gold": 63500000,
+      "count": 5
+    }
+  },
+  "equip7Items": [
+    {
+      "id": 11160001,
+      "type": 1,
+      "name": "Sacred Ring",
+      "viName": "Nhẫn Thánh (HP)",
+      "icon": "equip7_ring.webp",
+      "statLabel": "HP",
+      "baseStat": 5000,
+      "growStat": 1500,
+      "magics": [
+        {
+          "slot": 5,
+          "id": 500015,
+          "en": "10% +Crit",
+          "vi": "+10% Tỉ lệ Bạo Kích"
+        },
+        {
+          "slot": 4,
+          "id": 500014,
+          "en": "20% +Crit",
+          "vi": "+20% Tỉ lệ Bạo Kích"
+        },
+        {
+          "slot": 3,
+          "id": 500013,
+          "en": "30% +Crit",
+          "vi": "+30% Tỉ lệ Bạo Kích"
+        },
+        {
+          "slot": 2,
+          "id": 500012,
+          "en": "50% +Crit",
+          "vi": "+50% Tỉ lệ Bạo Kích"
+        },
+        {
+          "slot": 1,
+          "id": 500011,
+          "en": "100% +Crit",
+          "vi": "+100% Tỉ lệ Bạo Kích"
+        }
+      ]
+    },
+    {
+      "id": 11260001,
+      "type": 2,
+      "name": "Sacred Sword",
+      "viName": "Kiếm Thánh (ATK)",
+      "icon": "equip7_sword.webp",
+      "statLabel": "ATK",
+      "baseStat": 1000,
+      "growStat": 300,
+      "magics": [
+        {
+          "slot": 5,
+          "id": 500020,
+          "en": "Increase 20% Crit damage",
+          "vi": "+20% Sát thương Bạo Kích"
+        },
+        {
+          "slot": 4,
+          "id": 500019,
+          "en": "Increase 40% Crit damage",
+          "vi": "+40% Sát thương Bạo Kích"
+        },
+        {
+          "slot": 3,
+          "id": 500018,
+          "en": "Ignore block",
+          "vi": "Bỏ qua Chặn Đòn"
+        },
+        {
+          "slot": 2,
+          "id": 500017,
+          "en": "Ignore dodge",
+          "vi": "Bỏ qua Né Tránh"
+        },
+        {
+          "slot": 1,
+          "id": 500016,
+          "en": "Ignore dodge and block",
+          "vi": "Bỏ qua Né Tránh & Chặn Đòn"
+        }
+      ]
+    },
+    {
+      "id": 11360001,
+      "type": 3,
+      "name": "Sacred Armor",
+      "viName": "Giáp Thánh (DEF)",
+      "icon": "equip7_armor.webp",
+      "statLabel": "DEF",
+      "baseStat": 300,
+      "growStat": 100,
+      "magics": [
+        {
+          "slot": 5,
+          "id": 500025,
+          "en": "Immunity to Unphysical attack",
+          "vi": "Miễn sát thương Phép (Phi vật lý)"
+        },
+        {
+          "slot": 4,
+          "id": 500024,
+          "en": "Immunity to Forbidden magic",
+          "vi": "Miễn Cấm Thuật"
+        },
+        {
+          "slot": 3,
+          "id": 500023,
+          "en": "Immunity to Frozen",
+          "vi": "Miễn Đóng Băng"
+        },
+        {
+          "slot": 2,
+          "id": 500022,
+          "en": "Immunity to Stun",
+          "vi": "Miễn Choáng"
+        },
+        {
+          "slot": 1,
+          "id": 500021,
+          "en": "Immunity to Debuff",
+          "vi": "Miễn toàn bộ Hiệu ứng bất lợi (Debuff)"
+        }
+      ]
+    },
+    {
+      "id": 11160002,
+      "type": 1,
+      "name": "Celestial Key",
+      "viName": "Chìa Khóa Tinh Linh (HP)",
+      "icon": "equip7_key.webp",
+      "statLabel": "HP",
+      "baseStat": 8000,
+      "growStat": 2400,
+      "magics": [
+        {
+          "slot": 5,
+          "id": 500015,
+          "en": "10% +Crit",
+          "vi": "+10% Tỉ lệ Bạo Kích"
+        },
+        {
+          "slot": 4,
+          "id": 500014,
+          "en": "20% +Crit",
+          "vi": "+20% Tỉ lệ Bạo Kích"
+        },
+        {
+          "slot": 3,
+          "id": 500013,
+          "en": "30% +Crit",
+          "vi": "+30% Tỉ lệ Bạo Kích"
+        },
+        {
+          "slot": 2,
+          "id": 500012,
+          "en": "50% +Crit",
+          "vi": "+50% Tỉ lệ Bạo Kích"
+        },
+        {
+          "slot": 1,
+          "id": 500011,
+          "en": "100% +Crit",
+          "vi": "+100% Tỉ lệ Bạo Kích"
+        }
+      ]
+    },
+    {
+      "id": 11260002,
+      "type": 2,
+      "name": "Divine Dragon Spear",
+      "viName": "Thần Long Thương (ATK)",
+      "icon": "equip7_spear.webp",
+      "statLabel": "ATK",
+      "baseStat": 1600,
+      "growStat": 480,
+      "magics": [
+        {
+          "slot": 5,
+          "id": 500020,
+          "en": "Increase 20% Crit damage",
+          "vi": "+20% Sát thương Bạo Kích"
+        },
+        {
+          "slot": 4,
+          "id": 500019,
+          "en": "Increase 40% Crit damage",
+          "vi": "+40% Sát thương Bạo Kích"
+        },
+        {
+          "slot": 3,
+          "id": 500018,
+          "en": "Ignore block",
+          "vi": "Bỏ qua Chặn Đòn"
+        },
+        {
+          "slot": 2,
+          "id": 500017,
+          "en": "Ignore dodge",
+          "vi": "Bỏ qua Né Tránh"
+        },
+        {
+          "slot": 1,
+          "id": 500016,
+          "en": "Ignore dodge and block",
+          "vi": "Bỏ qua Né Tránh & Chặn Đòn"
+        }
+      ]
+    },
+    {
+      "id": 11360002,
+      "type": 3,
+      "name": "Seraph Aegis",
+      "viName": "Khiên Thiên Sứ (DEF)",
+      "icon": "equip7_aegis.webp",
+      "statLabel": "DEF",
+      "baseStat": 480,
+      "growStat": 160,
+      "magics": [
+        {
+          "slot": 5,
+          "id": 500025,
+          "en": "Immunity to Unphysical attack",
+          "vi": "Miễn sát thương Phép (Phi vật lý)"
+        },
+        {
+          "slot": 4,
+          "id": 500024,
+          "en": "Immunity to Forbidden magic",
+          "vi": "Miễn Cấm Thuật"
+        },
+        {
+          "slot": 3,
+          "id": 500023,
+          "en": "Immunity to Frozen",
+          "vi": "Miễn Đóng Băng"
+        },
+        {
+          "slot": 2,
+          "id": 500022,
+          "en": "Immunity to Stun",
+          "vi": "Miễn Choáng"
+        },
+        {
+          "slot": 1,
+          "id": 500021,
+          "en": "Immunity to Debuff",
+          "vi": "Miễn toàn bộ Hiệu ứng bất lợi (Debuff)"
+        }
+      ]
+    }
+  ],
+  "evolveCrystals": {
+    "5": [
+      2600,
+      3250,
+      3900,
+      4550,
+      5200
+    ],
+    "6": [
+      9330,
+      11660,
+      13990,
+      16320,
+      18660
+    ],
+    "7": [
+      27450,
+      34310,
+      41170,
+      48040,
+      0
+    ]
+  },
+  "evolveCopies": {
+    "4": [
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "5": [
+      1,
+      1,
+      1,
+      1,
+      2
+    ],
+    "6": [
+      1,
+      1,
+      1,
+      1,
+      3
+    ],
+    "7": [
+      1,
+      1,
+      1,
+      1,
+      0
+    ]
+  }
+}

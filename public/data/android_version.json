@@ -1,8 +1,8 @@
 {
-  "version": "1.0.8",
-  "apkUrl": "https://github.com/Du0ngVanBa0/MagicOnline-ModAndroid/releases/download/v1.0.8/MagicOnline-ModStudio-Android-v1.0.8.apk",
+  "version": "1.0.9",
+  "apkUrl": "https://github.com/Du0ngVanBa0/MagicOnline-ModAndroid/releases/download/v1.0.9/MagicOnline-ModStudio-Android-v1.0.9.apk",
   "fallbackUrl": "https://github.com/Du0ngVanBa0/MagicOnline-ModAndroid/releases/latest",
-  "notesVi": "Cập nhật v1.0.8:\n• Sửa khởi chạy PackageInstaller.Session từ Activity đang mở & phát hiện xung đột chữ ký với bản Magic Online gốc kèm nút gỡ cài đặt nhanh.",
-  "notesEn": "Update v1.0.8:\n• Launch PackageInstaller.Session confirmation from the active foreground Activity & detect signature conflicts with the official Magic Online app with a 1-tap Uninstall prompt.",
+  "notesVi": "Cập nhật v1.0.9 (Hot Update v2360):\n• Thêm 2 tướng SS+ mới: Sakura Mavis (5★–7★) và Sakura Erza (5★–7★) cùng toàn bộ ảnh & chỉ số gốc mới.\n• Cập nhật ảnh mới cho Lucy (6★/7★), Natsu (6★/7★), Kiria.\n• Thêm 3 trang bị 7★ mới (Celestial Key, Divine Dragon Spear, Seraph Aegis) vào mục mod Trang bị.\n• Kho Ảnh Mod cập nhật lên 299+ skin kèm nhãn NEW.",
+  "notesEn": "Update v1.0.9 (Hot Update v2360):\n• Added 2 new SS+ heroes: Sakura Mavis (5★–7★) & Sakura Erza (5★–7★) with bundled stock assets & stats.\n• Updated Lucy (6★/7★), Natsu (6★/7★), and Kiria stock portraits.\n• Added 3 new 7★ equipments (Celestial Key, Divine Dragon Spear, Seraph Aegis).\n• Synced 299+ Mod Skin Gallery with NEW badges.",
   "forceUpdate": true
 }

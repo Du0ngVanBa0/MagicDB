@@ -1,6 +1,16 @@
 {
   "notifications": [
     {
+      "id": "2026-12-23-hotupdate-sakura-equip7",
+      "date": "2026-12-23",
+      "category": "skins",
+      "targetTab": "skins",
+      "titleVi": "Hot Update Game (v2360): Thêm Sakura Mavis, Sakura Erza, 3 đồ 7★ mới & cập nhật ảnh Lucy/Natsu/Kiria",
+      "titleEn": "Game Hot Update (v2360): Added Sakura Mavis, Sakura Erza, 3 new 7★ equips & updated Lucy/Natsu/Kiria art",
+      "bodyVi": "Đã đồng bộ dữ liệu game mới nhất: +2 tướng SS+ (Sakura Mavis, Sakura Erza), +3 trang bị 7★ (Celestial Key, Divine Dragon Spear, Seraph Aegis) vào mục Tinh luyện 7★, và +10 ảnh mới/cập nhật vào Kho Ảnh Mod (tổng 299 skin).",
+      "bodyEn": "Synced latest game hot-update: +2 SS+ heroes (Sakura Mavis, Sakura Erza), +3 7★ equipments (Celestial Key, Divine Dragon Spear, Seraph Aegis) in 7★ Refine, and +10 new/updated portraits in Mod Skin Gallery (299 skins total)."
+    },
+    {
       "id": "2026-12-18-skins-32-ftm",
       "date": "2026-12-18",
       "category": "skins",

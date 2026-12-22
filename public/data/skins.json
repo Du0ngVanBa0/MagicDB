@@ -3098,8 +3098,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_ysl_07.png",
-      "face": "./assets/skins/face/ftm_ysl_07.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_ysl_07.png"
     },
     {
       "id": "ftm_ssl_09",
@@ -3111,8 +3110,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_ssl_09.png",
-      "face": "./assets/skins/face/ftm_ssl_09.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_ssl_09.png"
     },
     {
       "id": "ftm_hsl_111",
@@ -3124,8 +3122,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_hsl_111.png",
-      "face": "./assets/skins/face/ftm_hsl_111.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_hsl_111.png"
     },
     {
       "id": "ftm_ysl_112",
@@ -3137,8 +3134,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_ysl_112.png",
-      "face": "./assets/skins/face/ftm_ysl_112.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_ysl_112.png"
     },
     {
       "id": "ftm_nazi6_113",
@@ -3150,8 +3146,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_nazi6_113.png",
-      "face": "./assets/skins/face/ftm_nazi6_113.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_nazi6_113.png"
     },
     {
       "id": "ftm_gelei6_114",
@@ -3163,8 +3158,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_gelei6_114.png",
-      "face": "./assets/skins/face/ftm_gelei6_114.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_gelei6_114.png"
     },
     {
       "id": "ftm_wendi5_115",
@@ -3176,8 +3170,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_wendi5_115.png",
-      "face": "./assets/skins/face/ftm_wendi5_115.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_wendi5_115.png"
     },
     {
       "id": "ftm_milazhen7_116",
@@ -3189,8 +3182,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_milazhen7_116.png",
-      "face": "./assets/skins/face/ftm_milazhen7_116.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_milazhen7_116.png"
     },
     {
       "id": "ftm_fulan_118",
@@ -3202,8 +3194,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_fulan_118.png",
-      "face": "./assets/skins/face/ftm_fulan_118.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_fulan_118.png"
     },
     {
       "id": "ftm_aisaier_119",
@@ -3215,8 +3206,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_aisaier_119.png",
-      "face": "./assets/skins/face/ftm_aisaier_119.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_aisaier_119.png"
     },
     {
       "id": "ftm_makaluofu4_120",
@@ -3228,8 +3218,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_makaluofu4_120.png",
-      "face": "./assets/skins/face/ftm_makaluofu4_120.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_makaluofu4_120.png"
     },
     {
       "id": "ftm_liang1_122",
@@ -3241,8 +3230,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_liang1_122.png",
-      "face": "./assets/skins/face/ftm_liang1_122.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_liang1_122.png"
     },
     {
       "id": "ftm_luoge_124",
@@ -3254,8 +3242,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_luoge_124.png",
-      "face": "./assets/skins/face/ftm_luoge_124.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_luoge_124.png"
     },
     {
       "id": "ftm_nazi4_125",
@@ -3267,8 +3254,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_nazi4_125.png",
-      "face": "./assets/skins/face/ftm_nazi4_125.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_nazi4_125.png"
     },
     {
       "id": "ftm_leibi2_127",
@@ -3280,8 +3266,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_leibi2_127.png",
-      "face": "./assets/skins/face/ftm_leibi2_127.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_leibi2_127.png"
     },
     {
       "id": "ftm_jiajilu2_130",
@@ -3293,8 +3278,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_jiajilu2_130.png",
-      "face": "./assets/skins/face/ftm_jiajilu2_130.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_jiajilu2_130.png"
     },
     {
       "id": "ftm_aibagelin2_131",
@@ -3306,8 +3290,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_aibagelin2_131.png",
-      "face": "./assets/skins/face/ftm_aibagelin2_131.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_aibagelin2_131.png"
     },
     {
       "id": "ftm_kameijia_134",
@@ -3319,8 +3302,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_kameijia_134.png",
-      "face": "./assets/skins/face/ftm_kameijia_134.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_kameijia_134.png"
     },
     {
       "id": "ftm_wendi5_135",
@@ -3332,8 +3314,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_wendi5_135.png",
-      "face": "./assets/skins/face/ftm_wendi5_135.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_wendi5_135.png"
     },
     {
       "id": "ftm_jieliya_136",
@@ -3345,8 +3326,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_jieliya_136.png",
-      "face": "./assets/skins/face/ftm_jieliya_136.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_jieliya_136.png"
     },
     {
       "id": "ftm_wendi4_137",
@@ -3358,8 +3338,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_wendi4_137.png",
-      "face": "./assets/skins/face/ftm_wendi4_137.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_wendi4_137.png"
     },
     {
       "id": "ftm_meibisi2_138",
@@ -3371,8 +3350,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_meibisi2_138.png",
-      "face": "./assets/skins/face/ftm_meibisi2_138.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_meibisi2_138.png"
     },
     {
       "id": "ftm_luxi6_16",
@@ -3384,8 +3362,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_luxi6_16.png",
-      "face": "./assets/skins/face/ftm_luxi6_16.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_luxi6_16.png"
     },
     {
       "id": "ftm_aiersha6_17",
@@ -3397,8 +3374,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_aiersha6_17.png",
-      "face": "./assets/skins/face/ftm_aiersha6_17.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_aiersha6_17.png"
     },
     {
       "id": "ftm_gelei6_18",
@@ -3410,8 +3386,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_gelei6_18.png",
-      "face": "./assets/skins/face/ftm_gelei6_18.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_gelei6_18.png"
     },
     {
       "id": "ftm_milazhen7_20",
@@ -3423,8 +3398,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_milazhen7_20.png",
-      "face": "./assets/skins/face/ftm_milazhen7_20.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_milazhen7_20.png"
     },
     {
       "id": "ftm_jiajilu5_26",
@@ -3436,8 +3410,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_jiajilu5_26.png",
-      "face": "./assets/skins/face/ftm_jiajilu5_26.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_jiajilu5_26.png"
     },
     {
       "id": "ftm_end1_30",
@@ -3449,8 +3422,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_end1_30.png",
-      "face": "./assets/skins/face/ftm_end1_30.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_end1_30.png"
     },
     {
       "id": "ftm_aknlly1_32",
@@ -3462,8 +3434,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_aknlly1_32.png",
-      "face": "./assets/skins/face/ftm_aknlly1_32.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_aknlly1_32.png"
     },
     {
       "id": "ftm_luxi5_52",
@@ -3475,8 +3446,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_luxi5_52.png",
-      "face": "./assets/skins/face/ftm_luxi5_52.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_luxi5_52.png"
     },
     {
       "id": "ftm_nazi4_76",
@@ -3488,8 +3458,7 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_nazi4_76.png",
-      "face": "./assets/skins/face/ftm_nazi4_76.png",
-      "isNew": true
+      "face": "./assets/skins/face/ftm_nazi4_76.png"
     },
     {
       "id": "ftm_bulantishen_88",
@@ -3501,9 +3470,138 @@
       "h": 750,
       "hasFace": true,
       "big": "./assets/skins/big/ftm_bulantishen_88.png",
-      "face": "./assets/skins/face/ftm_bulantishen_88.png",
+      "face": "./assets/skins/face/ftm_bulantishen_88.png"
+    },
+    {
+      "id": "hot_sakura_mavis_7",
+      "name": "Sakura Mavis",
+      "star": 7,
+      "fileKey": "sakura_mavis.png",
+      "collection": "hotupdate",
+      "w": 540,
+      "h": 750,
+      "hasFace": true,
+      "big": "./assets/skins/big/hot_sakura_mavis_7.png",
+      "face": "./assets/skins/face/hot_sakura_mavis_7.png",
+      "isNew": true
+    },
+    {
+      "id": "hot_sakura_mavis_6",
+      "name": "Sakura Mavis",
+      "star": 6,
+      "fileKey": "sakura_mavis6.png",
+      "collection": "hotupdate",
+      "w": 540,
+      "h": 750,
+      "hasFace": true,
+      "big": "./assets/skins/big/hot_sakura_mavis_6.png",
+      "face": "./assets/skins/face/hot_sakura_mavis_6.png",
+      "isNew": true
+    },
+    {
+      "id": "hot_sakura_mavis_5",
+      "name": "Sakura Mavis",
+      "star": 5,
+      "fileKey": "sakura_mavis5.png",
+      "collection": "hotupdate",
+      "w": 540,
+      "h": 750,
+      "hasFace": true,
+      "big": "./assets/skins/big/hot_sakura_mavis_5.png",
+      "face": "./assets/skins/face/hot_sakura_mavis_5.png",
+      "isNew": true
+    },
+    {
+      "id": "hot_sakura_erza_7",
+      "name": "Sakura Erza",
+      "star": 7,
+      "fileKey": "sakura_erza7.png",
+      "collection": "hotupdate",
+      "w": 540,
+      "h": 750,
+      "hasFace": true,
+      "big": "./assets/skins/big/hot_sakura_erza_7.png",
+      "face": "./assets/skins/face/hot_sakura_erza_7.png",
+      "isNew": true
+    },
+    {
+      "id": "hot_sakura_erza_6",
+      "name": "Sakura Erza",
+      "star": 6,
+      "fileKey": "sakura_erza6.png",
+      "collection": "hotupdate",
+      "w": 540,
+      "h": 750,
+      "hasFace": true,
+      "big": "./assets/skins/big/hot_sakura_erza_6.png",
+      "face": "./assets/skins/face/hot_sakura_erza_6.png",
+      "isNew": true
+    },
+    {
+      "id": "hot_sakura_erza_5",
+      "name": "Sakura Erza",
+      "star": 5,
+      "fileKey": "sakura_erza.png",
+      "collection": "hotupdate",
+      "w": 540,
+      "h": 750,
+      "hasFace": true,
+      "big": "./assets/skins/big/hot_sakura_erza_5.png",
+      "face": "./assets/skins/face/hot_sakura_erza_5.png",
+      "isNew": true
+    },
+    {
+      "id": "hot_lucy_7",
+      "name": "Lucy",
+      "star": 7,
+      "fileKey": "luxi6.png",
+      "collection": "hotupdate",
+      "w": 540,
+      "h": 750,
+      "hasFace": true,
+      "big": "./assets/skins/big/hot_lucy_7.png",
+      "face": "./assets/skins/face/hot_lucy_7.png",
+      "isNew": true
+    },
+    {
+      "id": "hot_lucy_6",
+      "name": "Lucy",
+      "star": 6,
+      "fileKey": "luxi5.png",
+      "collection": "hotupdate",
+      "w": 540,
+      "h": 750,
+      "hasFace": true,
+      "big": "./assets/skins/big/hot_lucy_6.png",
+      "face": "./assets/skins/face/hot_lucy_6.png",
+      "isNew": true
+    },
+    {
+      "id": "hot_natsu_7",
+      "name": "Natsu",
+      "star": 7,
+      "fileKey": "nazi6.png",
+      "collection": "hotupdate",
+      "w": 540,
+      "h": 750,
+      "hasFace": true,
+      "big": "./assets/skins/big/hot_natsu_7.png",
+      "face": "./assets/skins/face/hot_natsu_7.png",
+      "isNew": true
+    },
+    {
+      "id": "hot_kiria_7",
+      "name": "Kiria",
+      "star": 7,
+      "fileKey": "kiria.png",
+      "collection": "hotupdate",
+      "w": 540,
+      "h": 750,
+      "hasFace": true,
+      "big": "./assets/skins/big/hot_kiria_7.png",
+      "face": "./assets/skins/face/hot_kiria_7.png",
       "isNew": true
     }
   ],
-  "totalSkins": 289
+  "totalSkins": 299
 }
